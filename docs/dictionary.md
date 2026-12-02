@@ -69,7 +69,9 @@ Multiple collections can reference one definition to avoid maintaining duplicate
 `phrases-social`, `phrases-classroom`, or `phrases-everyday`.
 The former `words-numbers` collection is archived and not offered for learning. Do not add number/date/time examples there; the random number, date and clock drills cover them.
 Shopping themes `bakery`, `kiosk`, `streetMarket` and `supermarket` can overlap.
-Tag existing cards rather than duplicating them. See [Standalone grammar drills](grammar-drills.md)
+Tag existing cards rather than duplicating them. The `weather` theme spans nouns,
+adjectives and adverbs; include seasons, weather conditions and useful forecast
+words such as outside, today and tomorrow without changing their part of speech. See [Standalone grammar drills](grammar-drills.md)
 for the product-only quantity pool and its case forms.
 For grammar exercises, use a `grammar-*` collection ID from the base dictionary.
 Unknown collection IDs produce an error.

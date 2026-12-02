@@ -1070,7 +1070,8 @@
         "adverb"
       ],
       "themes": [
-        "time"
+        "time",
+        "weather"
       ],
       "reviewIdentity": {
         "deckId": "words-descriptions",
@@ -1163,7 +1164,8 @@
         "noun"
       ],
       "themes": [
-        "time"
+        "time",
+        "weather"
       ],
       "answerDisplay": "ο καιρός",
       "explanation": {
@@ -1200,7 +1202,8 @@
         "noun"
       ],
       "themes": [
-        "time"
+        "time",
+        "weather"
       ],
       "answerDisplay": "η ζέστη",
       "explanation": {
@@ -1232,7 +1235,8 @@
         "noun"
       ],
       "themes": [
-        "time"
+        "time",
+        "weather"
       ],
       "answerDisplay": "το κρύο",
       "explanation": {
@@ -1264,7 +1268,8 @@
         "adjective"
       ],
       "themes": [
-        "food"
+        "food",
+        "weather"
       ],
       "reviewIdentity": {
         "deckId": "words-descriptions",
@@ -1628,7 +1633,8 @@
         "noun"
       ],
       "themes": [
-        "time"
+        "time",
+        "weather"
       ],
       "answerDisplay": "ο χειμώνας",
       "explanation": {
@@ -1655,7 +1661,8 @@
         "noun"
       ],
       "themes": [
-        "time"
+        "time",
+        "weather"
       ],
       "answerDisplay": "η άνοιξη",
       "explanation": {
@@ -1682,7 +1689,8 @@
         "noun"
       ],
       "themes": [
-        "time"
+        "time",
+        "weather"
       ],
       "answerDisplay": "το φθινόπωρο",
       "explanation": {
@@ -1898,7 +1906,8 @@
         "adverb"
       ],
       "themes": [
-        "time"
+        "time",
+        "weather"
       ],
       "reviewIdentity": {
         "deckId": "words-descriptions",
@@ -2829,7 +2838,8 @@
         "noun"
       ],
       "themes": [
-        "places"
+        "places",
+        "weather"
       ],
       "answerDisplay": "το σύννεφο"
     },
@@ -2851,7 +2861,8 @@
         "noun"
       ],
       "themes": [
-        "places"
+        "places",
+        "weather"
       ],
       "answerDisplay": "η συννεφιά"
     },
@@ -2873,7 +2884,8 @@
         "noun"
       ],
       "themes": [
-        "places"
+        "places",
+        "weather"
       ],
       "answerDisplay": "ο αέρας"
     },

@@ -1,0 +1,2890 @@
+{
+  "schemaVersion": 1,
+  "addedWeek": "2026-11-30",
+  "words": [
+    {
+      "id": "dec02-labyrinth",
+      "collection": "words-nouns",
+      "greek": "λαβύρινθος",
+      "prompt": {
+        "en": "Maze / labyrinth",
+        "ru": "Лабиринт",
+        "zh": "迷宫"
+      },
+      "pronunciation": {
+        "en": "la-VI-rin-thos",
+        "ru": "ла-ВИ-рин-тос",
+        "zh": "la-VI-rin-thos"
+      },
+      "labels": [
+        "noun"
+      ],
+      "themes": [
+        "classroom"
+      ],
+      "answerDisplay": "ο λαβύρινθος",
+      "explanation": {
+        "en": "ο λαβύρινθος — maze / labyrinth.",
+        "ru": "ο λαβύρινθος — лабиринт.",
+        "zh": "ο λαβύρινθος：迷宫。"
+      }
+    },
+    {
+      "id": "dec02-end",
+      "collection": "words-nouns",
+      "greek": "τέλος",
+      "prompt": {
+        "en": "End / conclusion",
+        "ru": "Конец / завершение",
+        "zh": "结束／结尾"
+      },
+      "pronunciation": {
+        "en": "TE-los",
+        "ru": "ТЭ-лос",
+        "zh": "TE-los"
+      },
+      "labels": [
+        "noun"
+      ],
+      "themes": [
+        "time"
+      ],
+      "answerDisplay": "το τέλος",
+      "explanation": {
+        "en": "το τέλος — end / conclusion.",
+        "ru": "το τέλος — конец / завершение.",
+        "zh": "το τέλος：结束／结尾。"
+      }
+    },
+    {
+      "id": "dec02-apartment",
+      "collection": "words-nouns",
+      "greek": "διαμέρισμα",
+      "prompt": {
+        "en": "Apartment / flat",
+        "ru": "Квартира",
+        "zh": "公寓"
+      },
+      "pronunciation": {
+        "en": "dhia-ME-riz-ma",
+        "ru": "дья-МЭ-риз-ма",
+        "zh": "dhia-ME-riz-ma"
+      },
+      "labels": [
+        "noun"
+      ],
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "το διαμέρισμα",
+      "explanation": {
+        "en": "το διαμέρισμα — apartment / flat.",
+        "ru": "το διαμέρισμα — квартира.",
+        "zh": "το διαμέρισμα：公寓。"
+      }
+    },
+    {
+      "id": "dec02-construction",
+      "collection": "words-nouns",
+      "greek": "οικοδομή",
+      "prompt": {
+        "en": "Building / construction",
+        "ru": "Здание / строительство",
+        "zh": "建筑物／建造"
+      },
+      "pronunciation": {
+        "en": "i-ko-dho-MI",
+        "ru": "и-ко-до-МИ",
+        "zh": "i-ko-dho-MI"
+      },
+      "labels": [
+        "noun"
+      ],
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "η οικοδομή",
+      "explanation": {
+        "en": "η οικοδομή — building / construction.",
+        "ru": "η οικοδομή — здание / строительство.",
+        "zh": "η οικοδομή：建筑物／建造。"
+      }
+    },
+    {
+      "id": "dec02-snake",
+      "collection": "words-nouns",
+      "greek": "φίδι",
+      "prompt": {
+        "en": "Snake",
+        "ru": "Змея",
+        "zh": "蛇"
+      },
+      "pronunciation": {
+        "en": "FI-dhi",
+        "ru": "ФИ-ди",
+        "zh": "FI-dhi"
+      },
+      "labels": [
+        "noun"
+      ],
+      "themes": [
+        "people"
+      ],
+      "answerDisplay": "το φίδι",
+      "explanation": {
+        "en": "το φίδι — snake.",
+        "ru": "το φίδι — змея.",
+        "zh": "το φίδι：蛇。"
+      }
+    },
+    {
+      "id": "dec02-circle",
+      "collection": "words-nouns",
+      "greek": "κύκλος",
+      "prompt": {
+        "en": "Circle / cycle",
+        "ru": "Круг / цикл",
+        "zh": "圆／周期"
+      },
+      "pronunciation": {
+        "en": "KI-klos",
+        "ru": "КИ-клос",
+        "zh": "KI-klos"
+      },
+      "labels": [
+        "noun"
+      ],
+      "themes": [
+        "classroom"
+      ],
+      "answerDisplay": "ο κύκλος",
+      "explanation": {
+        "en": "ο κύκλος — circle / cycle.",
+        "ru": "ο κύκλος — круг / цикл.",
+        "zh": "ο κύκλος：圆／周期。"
+      }
+    },
+    {
+      "id": "dec02-text",
+      "collection": "words-nouns",
+      "greek": "κείμενο",
+      "prompt": {
+        "en": "Text / passage",
+        "ru": "Текст",
+        "zh": "文本／文章"
+      },
+      "pronunciation": {
+        "en": "KI-me-no",
+        "ru": "КИ-мэ-но",
+        "zh": "KI-me-no"
+      },
+      "labels": [
+        "noun"
+      ],
+      "themes": [
+        "classroom"
+      ],
+      "answerDisplay": "το κείμενο",
+      "explanation": {
+        "en": "το κείμενο — text / passage.",
+        "ru": "το κείμενο — текст.",
+        "zh": "το κείμενο：文本／文章。"
+      }
+    },
+    {
+      "id": "dec02-cupboard",
+      "collection": "words-nouns",
+      "greek": "ντουλάπι",
+      "prompt": {
+        "en": "Cupboard / cabinet",
+        "ru": "Шкафчик",
+        "zh": "柜子"
+      },
+      "pronunciation": {
+        "en": "du-LA-pi",
+        "ru": "ду-ЛА-пи",
+        "zh": "du-LA-pi"
+      },
+      "labels": [
+        "noun"
+      ],
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "το ντουλάπι",
+      "explanation": {
+        "en": "το ντουλάπι — cupboard / cabinet.",
+        "ru": "το ντουλάπι — шкафчик.",
+        "zh": "το ντουλάπι：柜子。"
+      }
+    },
+    {
+      "id": "dec02-area",
+      "collection": "words-nouns",
+      "greek": "περιοχή",
+      "prompt": {
+        "en": "Area / region",
+        "ru": "Район / область",
+        "zh": "地区／区域"
+      },
+      "pronunciation": {
+        "en": "pe-ri-o-KHI",
+        "ru": "пэ-ри-о-ХИ",
+        "zh": "pe-ri-o-KHI"
+      },
+      "labels": [
+        "noun"
+      ],
+      "themes": [
+        "places"
+      ],
+      "answerDisplay": "η περιοχή",
+      "explanation": {
+        "en": "η περιοχή — area / region.",
+        "ru": "η περιοχή — район / область.",
+        "zh": "η περιοχή：地区／区域。"
+      }
+    },
+    {
+      "id": "dec02-apartment-building",
+      "collection": "words-nouns",
+      "greek": "πολυκατοικία",
+      "prompt": {
+        "en": "Apartment building / block of flats",
+        "ru": "Многоквартирный дом",
+        "zh": "公寓楼"
+      },
+      "pronunciation": {
+        "en": "po-li-ka-ti-KI-a",
+        "ru": "по-ли-ка-ти-КИ-а",
+        "zh": "po-li-ka-ti-KI-a"
+      },
+      "labels": [
+        "noun"
+      ],
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "η πολυκατοικία",
+      "explanation": {
+        "en": "η πολυκατοικία — apartment building / block of flats.",
+        "ru": "η πολυκατοικία — многоквартирный дом.",
+        "zh": "η πολυκατοικία：公寓楼。"
+      }
+    },
+    {
+      "id": "dec02-floor",
+      "collection": "words-nouns",
+      "greek": "όροφος",
+      "prompt": {
+        "en": "Floor / storey of a building",
+        "ru": "Этаж",
+        "zh": "楼层"
+      },
+      "pronunciation": {
+        "en": "O-ro-fos",
+        "ru": "О-ро-фос",
+        "zh": "O-ro-fos"
+      },
+      "labels": [
+        "noun"
+      ],
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "ο όροφος",
+      "explanation": {
+        "en": "ο όροφος — floor / storey of a building.",
+        "ru": "ο όροφος — этаж.",
+        "zh": "ο όροφος：楼层。"
+      }
+    },
+    {
+      "id": "dec02-balcony",
+      "collection": "words-nouns",
+      "greek": "μπαλκόνι",
+      "prompt": {
+        "en": "Balcony",
+        "ru": "Балкон",
+        "zh": "阳台"
+      },
+      "pronunciation": {
+        "en": "bal-KO-ni",
+        "ru": "бал-КО-ни",
+        "zh": "bal-KO-ni"
+      },
+      "labels": [
+        "noun"
+      ],
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "το μπαλκόνι",
+      "explanation": {
+        "en": "το μπαλκόνι — balcony.",
+        "ru": "το μπαλκόνι — балкон.",
+        "zh": "το μπαλκόνι：阳台。"
+      }
+    },
+    {
+      "id": "dec02-tree",
+      "collection": "words-nouns",
+      "greek": "δέντρο",
+      "prompt": {
+        "en": "Tree",
+        "ru": "Дерево (растение)",
+        "zh": "树"
+      },
+      "pronunciation": {
+        "en": "DHEN-dro",
+        "ru": "ДЭН-дро",
+        "zh": "DHEN-dro"
+      },
+      "labels": [
+        "noun"
+      ],
+      "themes": [
+        "places"
+      ],
+      "answerDisplay": "το δέντρο",
+      "explanation": {
+        "en": "το δέντρο — tree.",
+        "ru": "το δέντρο — дерево (растение).",
+        "zh": "το δέντρο：树。"
+      },
+      "alternatives": [
+        "δένδρο",
+        "το δένδρο"
+      ]
+    },
+    {
+      "id": "dec02-courtyard",
+      "collection": "words-nouns",
+      "greek": "αυλή",
+      "prompt": {
+        "en": "Courtyard / yard",
+        "ru": "Двор",
+        "zh": "院子"
+      },
+      "pronunciation": {
+        "en": "av-LI",
+        "ru": "ав-ЛИ",
+        "zh": "av-LI"
+      },
+      "labels": [
+        "noun"
+      ],
+      "themes": [
+        "home",
+        "classroom"
+      ],
+      "answerDisplay": "η αυλή",
+      "explanation": {
+        "en": "η αυλή — courtyard / yard.",
+        "ru": "η αυλή — двор.",
+        "zh": "η αυλή：院子。"
+      }
+    },
+    {
+      "id": "dec02-toilet",
+      "collection": "words-nouns",
+      "greek": "τουαλέτα",
+      "prompt": {
+        "en": "Toilet / restroom",
+        "ru": "Туалет",
+        "zh": "厕所／洗手间"
+      },
+      "pronunciation": {
+        "en": "tu-a-LE-ta",
+        "ru": "ту-а-ЛЭ-та",
+        "zh": "tu-a-LE-ta"
+      },
+      "labels": [
+        "noun"
+      ],
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "η τουαλέτα",
+      "explanation": {
+        "en": "η τουαλέτα — toilet / restroom.",
+        "ru": "η τουαλέτα — туалет.",
+        "zh": "η τουαλέτα：厕所／洗手间。"
+      }
+    },
+    {
+      "id": "dec02-connection",
+      "collection": "words-nouns",
+      "greek": "σύνδεση",
+      "prompt": {
+        "en": "Connection / phone contract",
+        "ru": "Соединение / подключение телефона",
+        "zh": "连接／手机合约"
+      },
+      "pronunciation": {
+        "en": "SIN-dhe-si",
+        "ru": "СИН-дэ-си",
+        "zh": "SIN-dhe-si"
+      },
+      "labels": [
+        "noun"
+      ],
+      "themes": [
+        "phone"
+      ],
+      "answerDisplay": "η σύνδεση",
+      "explanation": {
+        "en": "η σύνδεση — connection / phone contract.",
+        "ru": "η σύνδεση — соединение / подключение телефона.",
+        "zh": "η σύνδεση：连接／手机合约。"
+      }
+    },
+    {
+      "id": "dec02-prepaid-phone",
+      "collection": "words-nouns",
+      "greek": "καρτοκινητό",
+      "prompt": {
+        "en": "Prepaid mobile phone",
+        "ru": "Мобильный телефон с предоплатой",
+        "zh": "预付费手机"
+      },
+      "pronunciation": {
+        "en": "kar-to-ki-ni-TO",
+        "ru": "кар-то-ки-ни-ТО",
+        "zh": "kar-to-ki-ni-TO"
+      },
+      "labels": [
+        "noun"
+      ],
+      "themes": [
+        "phone"
+      ],
+      "answerDisplay": "το καρτοκινητό",
+      "explanation": {
+        "en": "το καρτοκινητό — prepaid mobile phone.",
+        "ru": "το καρτοκινητό — мобильный телефон с предоплатой.",
+        "zh": "το καρτοκινητό：预付费手机。"
+      }
+    },
+    {
+      "id": "dec02-brand",
+      "collection": "words-nouns",
+      "greek": "μάρκα",
+      "prompt": {
+        "en": "Brand / make",
+        "ru": "Марка / бренд",
+        "zh": "品牌"
+      },
+      "pronunciation": {
+        "en": "MAR-ka",
+        "ru": "МАР-ка",
+        "zh": "MAR-ka"
+      },
+      "labels": [
+        "noun"
+      ],
+      "themes": [
+        "phone",
+        "home"
+      ],
+      "answerDisplay": "η μάρκα",
+      "explanation": {
+        "en": "η μάρκα — brand / make.",
+        "ru": "η μάρκα — марка / бренд.",
+        "zh": "η μάρκα：品牌。"
+      }
+    },
+    {
+      "id": "dec02-model",
+      "collection": "words-nouns",
+      "greek": "μοντέλο",
+      "prompt": {
+        "en": "Model (product or person)",
+        "ru": "Модель",
+        "zh": "型号／模特"
+      },
+      "pronunciation": {
+        "en": "mon-DE-lo",
+        "ru": "мон-ДЭ-ло",
+        "zh": "mon-DE-lo"
+      },
+      "labels": [
+        "noun"
+      ],
+      "themes": [
+        "phone",
+        "home"
+      ],
+      "answerDisplay": "το μοντέλο",
+      "explanation": {
+        "en": "το μοντέλο — model (product or person).",
+        "ru": "το μοντέλο — модель.",
+        "zh": "το μοντέλο：型号／模特。"
+      }
+    },
+    {
+      "id": "dec02-signature",
+      "collection": "words-nouns",
+      "greek": "υπογραφή",
+      "prompt": {
+        "en": "Signature",
+        "ru": "Подпись",
+        "zh": "签名"
+      },
+      "pronunciation": {
+        "en": "i-po-ghra-FI",
+        "ru": "и-по-гра-ФИ",
+        "zh": "i-po-ghra-FI"
+      },
+      "labels": [
+        "noun"
+      ],
+      "themes": [
+        "phone"
+      ],
+      "answerDisplay": "η υπογραφή",
+      "explanation": {
+        "en": "η υπογραφή — signature.",
+        "ru": "η υπογραφή — подпись.",
+        "zh": "η υπογραφή：签名。"
+      }
+    },
+    {
+      "id": "dec02-warranty",
+      "collection": "words-nouns",
+      "greek": "εγγύηση",
+      "prompt": {
+        "en": "Guarantee / warranty",
+        "ru": "Гарантия",
+        "zh": "保证／保修"
+      },
+      "pronunciation": {
+        "en": "en-GHI-i-si",
+        "ru": "эн-ГИ-и-си",
+        "zh": "en-GHI-i-si"
+      },
+      "labels": [
+        "noun"
+      ],
+      "themes": [
+        "phone"
+      ],
+      "answerDisplay": "η εγγύηση",
+      "explanation": {
+        "en": "η εγγύηση — guarantee / warranty.",
+        "ru": "η εγγύηση — гарантия.",
+        "zh": "η εγγύηση：保证／保修。"
+      }
+    },
+    {
+      "id": "dec02-opinion",
+      "collection": "words-nouns",
+      "greek": "γνώμη",
+      "prompt": {
+        "en": "Opinion / view",
+        "ru": "Мнение",
+        "zh": "意见／看法"
+      },
+      "pronunciation": {
+        "en": "GHNO-mi",
+        "ru": "ГНО-ми",
+        "zh": "GHNO-mi"
+      },
+      "labels": [
+        "noun"
+      ],
+      "themes": [
+        "conversation"
+      ],
+      "answerDisplay": "η γνώμη",
+      "explanation": {
+        "en": "η γνώμη — opinion / view.",
+        "ru": "η γνώμη — мнение.",
+        "zh": "η γνώμη：意见／看法。"
+      }
+    },
+    {
+      "id": "dec02-news",
+      "collection": "words-nouns",
+      "greek": "νέα",
+      "prompt": {
+        "en": "News / updates",
+        "ru": "Новости",
+        "zh": "消息／近况"
+      },
+      "pronunciation": {
+        "en": "NE-a",
+        "ru": "НЭ-а",
+        "zh": "NE-a"
+      },
+      "labels": [
+        "noun"
+      ],
+      "themes": [
+        "conversation"
+      ],
+      "answerDisplay": "τα νέα",
+      "explanation": {
+        "en": "τα νέα — news / updates.",
+        "ru": "τα νέα — новости.",
+        "zh": "τα νέα：消息／近况。"
+      }
+    },
+    {
+      "id": "dec02-hip-hop",
+      "collection": "words-nouns",
+      "greek": "χιπ χοπ",
+      "prompt": {
+        "en": "Hip-hop",
+        "ru": "Хип-хоп",
+        "zh": "嘻哈音乐"
+      },
+      "pronunciation": {
+        "en": "khip KHOP",
+        "ru": "хип ХОП",
+        "zh": "khip KHOP"
+      },
+      "labels": [
+        "noun"
+      ],
+      "themes": [
+        "conversation"
+      ],
+      "answerDisplay": "το χιπ χοπ",
+      "explanation": {
+        "en": "το χιπ χοπ — hip-hop.",
+        "ru": "το χιπ χοπ — хип-хоп.",
+        "zh": "το χιπ χοπ：嘻哈音乐。"
+      }
+    },
+    {
+      "id": "dec02-camcorder",
+      "collection": "words-nouns",
+      "greek": "βιντεοκάμερα",
+      "prompt": {
+        "en": "Camcorder / video camera",
+        "ru": "Видеокамера",
+        "zh": "摄像机"
+      },
+      "pronunciation": {
+        "en": "vin-de-o-KA-me-ra",
+        "ru": "вин-дэ-о-КА-мэ-ра",
+        "zh": "vin-de-o-KA-me-ra"
+      },
+      "labels": [
+        "noun"
+      ],
+      "themes": [
+        "phone"
+      ],
+      "answerDisplay": "η βιντεοκάμερα",
+      "explanation": {
+        "en": "η βιντεοκάμερα — camcorder / video camera.",
+        "ru": "η βιντεοκάμερα — видеокамера.",
+        "zh": "η βιντεοκάμερα：摄像机。"
+      }
+    },
+    {
+      "id": "dec02-help",
+      "collection": "words-nouns",
+      "greek": "βοήθεια",
+      "prompt": {
+        "en": "Help / assistance",
+        "ru": "Помощь",
+        "zh": "帮助"
+      },
+      "pronunciation": {
+        "en": "vo-I-thi-a",
+        "ru": "во-И-ти-а",
+        "zh": "vo-I-thi-a"
+      },
+      "labels": [
+        "noun"
+      ],
+      "themes": [
+        "conversation"
+      ],
+      "answerDisplay": "η βοήθεια",
+      "explanation": {
+        "en": "η βοήθεια — help / assistance.",
+        "ru": "η βοήθεια — помощь.",
+        "zh": "η βοήθεια：帮助。"
+      }
+    },
+    {
+      "id": "dec02-trousers",
+      "collection": "words-nouns",
+      "greek": "παντελόνι",
+      "prompt": {
+        "en": "Trousers / a pair of pants",
+        "ru": "Брюки",
+        "zh": "裤子"
+      },
+      "pronunciation": {
+        "en": "pan-de-LO-ni",
+        "ru": "пан-дэ-ЛО-ни",
+        "zh": "pan-de-LO-ni"
+      },
+      "labels": [
+        "noun"
+      ],
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "το παντελόνι",
+      "explanation": {
+        "en": "το παντελόνι — trousers / a pair of pants.",
+        "ru": "το παντελόνι — брюки.",
+        "zh": "το παντελόνι：裤子。"
+      }
+    },
+    {
+      "id": "dec02-jeans",
+      "collection": "words-nouns",
+      "greek": "τζιν",
+      "prompt": {
+        "en": "Jeans / denim",
+        "ru": "Джинсы / джинсовая ткань",
+        "zh": "牛仔裤／牛仔布"
+      },
+      "pronunciation": {
+        "en": "dzin",
+        "ru": "дзин",
+        "zh": "dzin"
+      },
+      "labels": [
+        "noun"
+      ],
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "το τζιν",
+      "explanation": {
+        "en": "το τζιν — jeans / denim.",
+        "ru": "το τζιν — джинсы / джинсовая ткань.",
+        "zh": "το τζιν：牛仔裤／牛仔布。"
+      }
+    },
+    {
+      "id": "dec02-shirt",
+      "collection": "words-nouns",
+      "greek": "πουκάμισο",
+      "prompt": {
+        "en": "Shirt",
+        "ru": "Рубашка",
+        "zh": "衬衫"
+      },
+      "pronunciation": {
+        "en": "pu-KA-mi-so",
+        "ru": "пу-КА-ми-со",
+        "zh": "pu-KA-mi-so"
+      },
+      "labels": [
+        "noun"
+      ],
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "το πουκάμισο",
+      "explanation": {
+        "en": "το πουκάμισο — shirt.",
+        "ru": "το πουκάμισο — рубашка.",
+        "zh": "το πουκάμισο：衬衫。"
+      }
+    },
+    {
+      "id": "dec02-colour",
+      "collection": "words-nouns",
+      "greek": "χρώμα",
+      "prompt": {
+        "en": "Colour",
+        "ru": "Цвет",
+        "zh": "颜色"
+      },
+      "pronunciation": {
+        "en": "KHRO-ma",
+        "ru": "ХРО-ма",
+        "zh": "KHRO-ma"
+      },
+      "labels": [
+        "noun"
+      ],
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "το χρώμα",
+      "explanation": {
+        "en": "το χρώμα — colour.",
+        "ru": "το χρώμα — цвет.",
+        "zh": "το χρώμα：颜色。"
+      }
+    },
+    {
+      "id": "dec02-nature",
+      "collection": "words-nouns",
+      "greek": "φύση",
+      "prompt": {
+        "en": "Nature",
+        "ru": "Природа",
+        "zh": "自然"
+      },
+      "pronunciation": {
+        "en": "FI-si",
+        "ru": "ФИ-си",
+        "zh": "FI-si"
+      },
+      "labels": [
+        "noun"
+      ],
+      "themes": [
+        "places",
+        "weather"
+      ],
+      "answerDisplay": "η φύση",
+      "explanation": {
+        "en": "η φύση — nature.",
+        "ru": "η φύση — природа.",
+        "zh": "η φύση：自然。"
+      }
+    },
+    {
+      "id": "dec02-physics",
+      "collection": "words-nouns",
+      "greek": "φυσική",
+      "prompt": {
+        "en": "Physics",
+        "ru": "Физика",
+        "zh": "物理学"
+      },
+      "pronunciation": {
+        "en": "fi-si-KI",
+        "ru": "фи-си-КИ",
+        "zh": "fi-si-KI"
+      },
+      "labels": [
+        "noun"
+      ],
+      "themes": [
+        "classroom"
+      ],
+      "answerDisplay": "η φυσική",
+      "explanation": {
+        "en": "η φυσική — physics.",
+        "ru": "η φυσική — физика.",
+        "zh": "η φυσική：物理学。"
+      }
+    },
+    {
+      "id": "dec02-new",
+      "collection": "words-adjectives",
+      "greek": "καινούριος",
+      "prompt": {
+        "en": "New / brand-new",
+        "ru": "Новый (недавно приобретённый)",
+        "zh": "新的／崭新的"
+      },
+      "pronunciation": {
+        "en": "ke-NU-rios",
+        "ru": "кэ-НУ-рьос",
+        "zh": "ke-NU-rios"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "home"
+      ],
+      "alternatives": [
+        "καινούρια",
+        "καινούριο",
+        "καινούργιος",
+        "καινούργια",
+        "καινούργιο"
+      ],
+      "explanation": {
+        "en": "καινούριος / καινούρια / καινούριο: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "καινούριος / καινούρια / καινούριο: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "καινούριος / καινούρια / καινούριο：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-high",
+      "collection": "words-adjectives",
+      "greek": "ψηλός",
+      "prompt": {
+        "en": "Tall / high",
+        "ru": "Высокий",
+        "zh": "高的"
+      },
+      "pronunciation": {
+        "en": "psi-LOS",
+        "ru": "пси-ЛОС",
+        "zh": "psi-LOS"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "people",
+        "home"
+      ],
+      "alternatives": [
+        "ψηλή",
+        "ψηλό"
+      ],
+      "explanation": {
+        "en": "ψηλός / ψηλή / ψηλό: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "ψηλός / ψηλή / ψηλό: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "ψηλός / ψηλή / ψηλό：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-green",
+      "collection": "words-adjectives",
+      "greek": "πράσινος",
+      "prompt": {
+        "en": "Green",
+        "ru": "Зелёный",
+        "zh": "绿色的"
+      },
+      "pronunciation": {
+        "en": "PRA-si-nos",
+        "ru": "ПРА-си-нос",
+        "zh": "PRA-si-nos"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "home"
+      ],
+      "alternatives": [
+        "πράσινη",
+        "πράσινο"
+      ],
+      "explanation": {
+        "en": "πράσινος / πράσινη / πράσινο: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "πράσινος / πράσινη / πράσινο: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "πράσινος / πράσινη / πράσινο：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-young",
+      "collection": "words-adjectives",
+      "greek": "νέος",
+      "prompt": {
+        "en": "Young / new",
+        "ru": "Молодой / новый",
+        "zh": "年轻的／新的"
+      },
+      "pronunciation": {
+        "en": "NE-os",
+        "ru": "НЭ-ос",
+        "zh": "NE-os"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "people"
+      ],
+      "alternatives": [
+        "νέα",
+        "νέο"
+      ],
+      "explanation": {
+        "en": "νέος / νέα / νέο: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "νέος / νέα / νέο: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "νέος / νέα / νέο：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-modern",
+      "collection": "words-adjectives",
+      "greek": "μοντέρνος",
+      "prompt": {
+        "en": "Modern / fashionable",
+        "ru": "Современный / модный",
+        "zh": "现代的／时髦的"
+      },
+      "pronunciation": {
+        "en": "mon-DER-nos",
+        "ru": "мон-ДЭР-нос",
+        "zh": "mon-DER-nos"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "home"
+      ],
+      "alternatives": [
+        "μοντέρνα",
+        "μοντέρνο"
+      ],
+      "explanation": {
+        "en": "μοντέρνος / μοντέρνα / μοντέρνο: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "μοντέρνος / μοντέρνα / μοντέρνο: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "μοντέρνος / μοντέρνα / μοντέρνο：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-blond",
+      "collection": "words-adjectives",
+      "greek": "ξανθός",
+      "prompt": {
+        "en": "Blond / fair-haired",
+        "ru": "Светловолосый / блондин",
+        "zh": "金发的／浅色头发的"
+      },
+      "pronunciation": {
+        "en": "ksan-THOS",
+        "ru": "ксан-ТОС",
+        "zh": "ksan-THOS"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "people"
+      ],
+      "alternatives": [
+        "ξανθή",
+        "ξανθό"
+      ],
+      "explanation": {
+        "en": "ξανθός / ξανθή / ξανθό: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "ξανθός / ξανθή / ξανθό: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "ξανθός / ξανθή / ξανθό：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-yellow",
+      "collection": "words-adjectives",
+      "greek": "κίτρινος",
+      "prompt": {
+        "en": "Yellow",
+        "ru": "Жёлтый",
+        "zh": "黄色的"
+      },
+      "pronunciation": {
+        "en": "KI-tri-nos",
+        "ru": "КИ-три-нос",
+        "zh": "KI-tri-nos"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "home"
+      ],
+      "alternatives": [
+        "κίτρινη",
+        "κίτρινο"
+      ],
+      "explanation": {
+        "en": "κίτρινος / κίτρινη / κίτρινο: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "κίτρινος / κίτρινη / κίτρινο: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "κίτρινος / κίτρινη / κίτρινο：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-dark-haired",
+      "collection": "words-adjectives",
+      "greek": "μελαχρινός",
+      "prompt": {
+        "en": "Dark-haired / dark-complexioned",
+        "ru": "Темноволосый / смуглый",
+        "zh": "深色头发的／肤色较深的"
+      },
+      "pronunciation": {
+        "en": "me-la-khri-NOS",
+        "ru": "мэ-ла-хри-НОС",
+        "zh": "me-la-khri-NOS"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "people"
+      ],
+      "alternatives": [
+        "μελαχρινή",
+        "μελαχρινό"
+      ],
+      "explanation": {
+        "en": "μελαχρινός / μελαχρινή / μελαχρινό: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "μελαχρινός / μελαχρινή / μελαχρινό: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "μελαχρινός / μελαχρινή / μελαχρινό：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-quiet",
+      "collection": "words-adjectives",
+      "greek": "ήσυχος",
+      "prompt": {
+        "en": "Quiet / peaceful",
+        "ru": "Тихий / спокойный",
+        "zh": "安静的／平静的"
+      },
+      "pronunciation": {
+        "en": "I-si-khos",
+        "ru": "И-си-хос",
+        "zh": "I-si-khos"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "home",
+        "people"
+      ],
+      "alternatives": [
+        "ήσυχη",
+        "ήσυχο"
+      ],
+      "explanation": {
+        "en": "ήσυχος / ήσυχη / ήσυχο: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "ήσυχος / ήσυχη / ήσυχο: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "ήσυχος / ήσυχη / ήσυχο：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-bad",
+      "collection": "words-adjectives",
+      "greek": "κακός",
+      "prompt": {
+        "en": "Bad",
+        "ru": "Плохой",
+        "zh": "坏的／不好的"
+      },
+      "pronunciation": {
+        "en": "ka-KOS",
+        "ru": "ка-КОС",
+        "zh": "ka-KOS"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "conversation",
+        "weather"
+      ],
+      "alternatives": [
+        "κακή",
+        "κακό"
+      ],
+      "explanation": {
+        "en": "κακός / κακή / κακό: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "κακός / κακή / κακό: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "κακός / κακή / κακό：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-ugly",
+      "collection": "words-adjectives",
+      "greek": "άσχημος",
+      "prompt": {
+        "en": "Ugly / unpleasant",
+        "ru": "Некрасивый / неприятный",
+        "zh": "难看的／糟糕的"
+      },
+      "pronunciation": {
+        "en": "AS-khi-mos",
+        "ru": "АС-хи-мос",
+        "zh": "AS-khi-mos"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "people",
+        "weather"
+      ],
+      "alternatives": [
+        "άσχημη",
+        "άσχημο"
+      ],
+      "explanation": {
+        "en": "άσχημος / άσχημη / άσχημο: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "άσχημος / άσχημη / άσχημο: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "άσχημος / άσχημη / άσχημο：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-expensive",
+      "collection": "words-adjectives",
+      "greek": "ακριβός",
+      "prompt": {
+        "en": "Expensive",
+        "ru": "Дорогой (о цене)",
+        "zh": "昂贵的"
+      },
+      "pronunciation": {
+        "en": "a-kri-VOS",
+        "ru": "а-кри-ВОС",
+        "zh": "a-kri-VOS"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "home"
+      ],
+      "alternatives": [
+        "ακριβή",
+        "ακριβό"
+      ],
+      "explanation": {
+        "en": "ακριβός / ακριβή / ακριβό: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "ακριβός / ακριβή / ακριβό: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "ακριβός / ακριβή / ακριβό：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-short",
+      "collection": "words-adjectives",
+      "greek": "κοντός",
+      "prompt": {
+        "en": "Short (height or length)",
+        "ru": "Невысокий / короткий",
+        "zh": "矮的／短的"
+      },
+      "pronunciation": {
+        "en": "kon-DOS",
+        "ru": "кон-ДОС",
+        "zh": "kon-DOS"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "people",
+        "home"
+      ],
+      "alternatives": [
+        "κοντή",
+        "κοντό"
+      ],
+      "explanation": {
+        "en": "κοντός / κοντή / κοντό: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "κοντός / κοντή / κοντό: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "κοντός / κοντή / κοντό：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-thick",
+      "collection": "words-adjectives",
+      "greek": "χοντρός",
+      "prompt": {
+        "en": "Thick / fat",
+        "ru": "Толстый",
+        "zh": "厚的／胖的"
+      },
+      "pronunciation": {
+        "en": "khon-DROS",
+        "ru": "хон-ДРОС",
+        "zh": "khon-DROS"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "people",
+        "home"
+      ],
+      "alternatives": [
+        "χοντρή",
+        "χοντρό"
+      ],
+      "explanation": {
+        "en": "χοντρός / χοντρή / χοντρό: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "χοντρός / χοντρή / χοντρό: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "χοντρός / χοντρή / χοντρό：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-thin",
+      "collection": "words-adjectives",
+      "greek": "λεπτός",
+      "prompt": {
+        "en": "Thin / fine (not thick)",
+        "ru": "Тонкий",
+        "zh": "薄的／纤细的"
+      },
+      "pronunciation": {
+        "en": "lep-TOS",
+        "ru": "лэп-ТОС",
+        "zh": "lep-TOS"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "people",
+        "home"
+      ],
+      "alternatives": [
+        "λεπτή",
+        "λεπτό"
+      ],
+      "explanation": {
+        "en": "λεπτός / λεπτή / λεπτό: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "λεπτός / λεπτή / λεπτό: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "λεπτός / λεπτή / λεπτό：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-easy",
+      "collection": "words-adjectives",
+      "greek": "εύκολος",
+      "prompt": {
+        "en": "Easy",
+        "ru": "Лёгкий (несложный)",
+        "zh": "容易的"
+      },
+      "pronunciation": {
+        "en": "EF-ko-los",
+        "ru": "ЭФ-ко-лос",
+        "zh": "EF-ko-los"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "classroom"
+      ],
+      "alternatives": [
+        "εύκολη",
+        "εύκολο"
+      ],
+      "explanation": {
+        "en": "εύκολος / εύκολη / εύκολο: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "εύκολος / εύκολη / εύκολο: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "εύκολος / εύκολη / εύκολο：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-old",
+      "collection": "words-adjectives",
+      "greek": "παλιός",
+      "prompt": {
+        "en": "Old (not new)",
+        "ru": "Старый (не новый)",
+        "zh": "旧的／从前的"
+      },
+      "pronunciation": {
+        "en": "pa-LIOS",
+        "ru": "па-ЛЬОС",
+        "zh": "pa-LIOS"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "home"
+      ],
+      "alternatives": [
+        "παλιά",
+        "παλιό"
+      ],
+      "explanation": {
+        "en": "παλιός / παλιά / παλιό: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "παλιός / παλιά / παλιό: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "παλιός / παλιά / παλιό：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-sure",
+      "collection": "words-adjectives",
+      "greek": "σίγουρος",
+      "prompt": {
+        "en": "Sure / certain",
+        "ru": "Уверенный / несомненный",
+        "zh": "确信的／确定的"
+      },
+      "pronunciation": {
+        "en": "SI-ghu-ros",
+        "ru": "СИ-гу-рос",
+        "zh": "SI-ghu-ros"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "conversation"
+      ],
+      "alternatives": [
+        "σίγουρη",
+        "σίγουρο"
+      ],
+      "explanation": {
+        "en": "σίγουρος / σίγουρη / σίγουρο: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "σίγουρος / σίγουρη / σίγουρο: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "σίγουρος / σίγουρη / σίγουρο：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-specific",
+      "collection": "words-adjectives",
+      "greek": "συγκεκριμένος",
+      "prompt": {
+        "en": "Specific / particular",
+        "ru": "Конкретный / определённый",
+        "zh": "特定的／具体的"
+      },
+      "pronunciation": {
+        "en": "sin-ge-kri-ME-nos",
+        "ru": "син-гэ-кри-МЭ-нос",
+        "zh": "sin-ge-kri-ME-nos"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "conversation"
+      ],
+      "alternatives": [
+        "συγκεκριμένη",
+        "συγκεκριμένο"
+      ],
+      "explanation": {
+        "en": "συγκεκριμένος / συγκεκριμένη / συγκεκριμένο: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "συγκεκριμένος / συγκεκριμένη / συγκεκριμένο: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "συγκεκριμένος / συγκεκριμένη / συγκεκριμένο：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-natural",
+      "collection": "words-adjectives",
+      "greek": "φυσικός",
+      "prompt": {
+        "en": "Natural",
+        "ru": "Природный / естественный",
+        "zh": "天然的／自然的"
+      },
+      "pronunciation": {
+        "en": "fi-si-KOS",
+        "ru": "фи-си-КОС",
+        "zh": "fi-si-KOS"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "food",
+        "weather"
+      ],
+      "alternatives": [
+        "φυσική",
+        "φυσικό"
+      ],
+      "explanation": {
+        "en": "φυσικός / φυσική / φυσικό: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "φυσικός / φυσική / φυσικό: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "φυσικός / φυσική / φυσικό：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-amazing",
+      "collection": "words-adjectives",
+      "greek": "καταπληκτικός",
+      "prompt": {
+        "en": "Amazing / fantastic",
+        "ru": "Потрясающий",
+        "zh": "令人赞叹的／极好的"
+      },
+      "pronunciation": {
+        "en": "ka-ta-pli-kti-KOS",
+        "ru": "ка-та-пли-кти-КОС",
+        "zh": "ka-ta-pli-kti-KOS"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "conversation"
+      ],
+      "alternatives": [
+        "καταπληκτική",
+        "καταπληκτικό"
+      ],
+      "explanation": {
+        "en": "καταπληκτικός / καταπληκτική / καταπληκτικό: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "καταπληκτικός / καταπληκτική / καταπληκτικό: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "καταπληκτικός / καταπληκτική / καταπληκτικό：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-light-blue",
+      "collection": "words-adjectives",
+      "greek": "γαλάζιος",
+      "prompt": {
+        "en": "Light blue / sky-blue",
+        "ru": "Голубой",
+        "zh": "浅蓝色的／天蓝色的"
+      },
+      "pronunciation": {
+        "en": "gha-LA-zios",
+        "ru": "га-ЛА-зьос",
+        "zh": "gha-LA-zios"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "home",
+        "weather"
+      ],
+      "alternatives": [
+        "γαλάζια",
+        "γαλάζιο"
+      ],
+      "explanation": {
+        "en": "γαλάζιος / γαλάζια / γαλάζιο: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "γαλάζιος / γαλάζια / γαλάζιο: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "γαλάζιος / γαλάζια / γαλάζιο：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-tight",
+      "collection": "words-adjectives",
+      "greek": "στενός",
+      "prompt": {
+        "en": "Narrow / tight-fitting",
+        "ru": "Узкий / тесный",
+        "zh": "狭窄的／紧身的"
+      },
+      "pronunciation": {
+        "en": "ste-NOS",
+        "ru": "стэ-НОС",
+        "zh": "ste-NOS"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "home"
+      ],
+      "alternatives": [
+        "στενή",
+        "στενό"
+      ],
+      "explanation": {
+        "en": "στενός / στενή / στενό: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "στενός / στενή / στενό: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "στενός / στενή / στενό：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-beige",
+      "collection": "words-adjectives",
+      "greek": "μπεζ",
+      "prompt": {
+        "en": "Beige",
+        "ru": "Бежевый",
+        "zh": "米色的"
+      },
+      "pronunciation": {
+        "en": "bez",
+        "ru": "бэз",
+        "zh": "bez"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "home"
+      ],
+      "explanation": {
+        "en": "μπεζ: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "μπεζ: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "μπεζ：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-previous",
+      "collection": "words-adjectives",
+      "greek": "προηγούμενος",
+      "prompt": {
+        "en": "Previous",
+        "ru": "Предыдущий",
+        "zh": "前一个的"
+      },
+      "pronunciation": {
+        "en": "pro-i-GHU-me-nos",
+        "ru": "про-и-ГУ-мэ-нос",
+        "zh": "pro-i-GHU-me-nos"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "time"
+      ],
+      "alternatives": [
+        "προηγούμενη",
+        "προηγούμενο"
+      ],
+      "explanation": {
+        "en": "προηγούμενος / προηγούμενη / προηγούμενο: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "προηγούμενος / προηγούμενη / προηγούμενο: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "προηγούμενος / προηγούμενη / προηγούμενο：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-low",
+      "collection": "words-adjectives",
+      "greek": "χαμηλός",
+      "prompt": {
+        "en": "Low (height or level)",
+        "ru": "Низкий",
+        "zh": "低的"
+      },
+      "pronunciation": {
+        "en": "kha-mi-LOS",
+        "ru": "ха-ми-ЛОС",
+        "zh": "kha-mi-LOS"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "home",
+        "weather"
+      ],
+      "alternatives": [
+        "χαμηλή",
+        "χαμηλό"
+      ],
+      "explanation": {
+        "en": "χαμηλός / χαμηλή / χαμηλό: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "χαμηλός / χαμηλή / χαμηλό: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "χαμηλός / χαμηλή / χαμηλό：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-plump",
+      "collection": "words-adjectives",
+      "greek": "παχουλός",
+      "prompt": {
+        "en": "Plump / chubby",
+        "ru": "Пухлый / полноватый",
+        "zh": "圆润的／微胖的"
+      },
+      "pronunciation": {
+        "en": "pa-khu-LOS",
+        "ru": "па-ху-ЛОС",
+        "zh": "pa-khu-LOS"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "people"
+      ],
+      "alternatives": [
+        "παχουλή",
+        "παχουλό"
+      ],
+      "explanation": {
+        "en": "παχουλός / παχουλή / παχουλό: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "παχουλός / παχουλή / παχουλό: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "παχουλός / παχουλή / παχουλό：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-dirty",
+      "collection": "words-adjectives",
+      "greek": "βρόμικος",
+      "prompt": {
+        "en": "Dirty",
+        "ru": "Грязный",
+        "zh": "脏的"
+      },
+      "pronunciation": {
+        "en": "VRO-mi-kos",
+        "ru": "ВРО-ми-кос",
+        "zh": "VRO-mi-kos"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "home"
+      ],
+      "alternatives": [
+        "βρόμικη",
+        "βρόμικο",
+        "βρώμικος",
+        "βρώμικη",
+        "βρώμικο"
+      ],
+      "explanation": {
+        "en": "βρόμικος / βρόμικη / βρόμικο: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "βρόμικος / βρόμικη / βρόμικο: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "βρόμικος / βρόμικη / βρόμικο：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-clean",
+      "collection": "words-adjectives",
+      "greek": "καθαρός",
+      "prompt": {
+        "en": "Clean / clear",
+        "ru": "Чистый / ясный",
+        "zh": "干净的／清澈的"
+      },
+      "pronunciation": {
+        "en": "ka-tha-ROS",
+        "ru": "ка-та-РОС",
+        "zh": "ka-tha-ROS"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "home",
+        "weather"
+      ],
+      "alternatives": [
+        "καθαρή",
+        "καθαρό"
+      ],
+      "explanation": {
+        "en": "καθαρός / καθαρή / καθαρό: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "καθαρός / καθαρή / καθαρό: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "καθαρός / καθαρή / καθαρό：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-tasty",
+      "collection": "words-adjectives",
+      "greek": "νόστιμος",
+      "prompt": {
+        "en": "Tasty / delicious",
+        "ru": "Вкусный",
+        "zh": "好吃的／美味的"
+      },
+      "pronunciation": {
+        "en": "NOS-ti-mos",
+        "ru": "НОС-ти-мос",
+        "zh": "NOS-ti-mos"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "food"
+      ],
+      "alternatives": [
+        "νόστιμη",
+        "νόστιμο"
+      ],
+      "explanation": {
+        "en": "νόστιμος / νόστιμη / νόστιμο: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "νόστιμος / νόστιμη / νόστιμο: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "νόστιμος / νόστιμη / νόστιμο：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-bland",
+      "collection": "words-adjectives",
+      "greek": "άνοστος",
+      "prompt": {
+        "en": "Bland / tasteless (food)",
+        "ru": "Безвкусный / пресный (о еде)",
+        "zh": "寡淡无味的"
+      },
+      "pronunciation": {
+        "en": "A-nos-tos",
+        "ru": "А-нос-тос",
+        "zh": "A-nos-tos"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "food"
+      ],
+      "alternatives": [
+        "άνοστη",
+        "άνοστο"
+      ],
+      "explanation": {
+        "en": "άνοστος / άνοστη / άνοστο: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "άνοστος / άνοστη / άνοστο: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "άνοστος / άνοστη / άνοστο：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-clever",
+      "collection": "words-adjectives",
+      "greek": "έξυπνος",
+      "prompt": {
+        "en": "Clever / smart",
+        "ru": "Умный / сообразительный",
+        "zh": "聪明的"
+      },
+      "pronunciation": {
+        "en": "E-ksi-pnos",
+        "ru": "Э-кси-пнос",
+        "zh": "E-ksi-pnos"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "people"
+      ],
+      "alternatives": [
+        "έξυπνη",
+        "έξυπνο"
+      ],
+      "explanation": {
+        "en": "έξυπνος / έξυπνη / έξυπνο: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "έξυπνος / έξυπνη / έξυπνο: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "έξυπνος / έξυπνη / έξυπνο：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-happy",
+      "collection": "words-adjectives",
+      "greek": "χαρούμενος",
+      "prompt": {
+        "en": "Happy / cheerful",
+        "ru": "Радостный / весёлый",
+        "zh": "高兴的／开朗的"
+      },
+      "pronunciation": {
+        "en": "kha-RU-me-nos",
+        "ru": "ха-РУ-мэ-нос",
+        "zh": "kha-RU-me-nos"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "people"
+      ],
+      "alternatives": [
+        "χαρούμενη",
+        "χαρούμενο"
+      ],
+      "explanation": {
+        "en": "χαρούμενος / χαρούμενη / χαρούμενο: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "χαρούμενος / χαρούμενη / χαρούμενο: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "χαρούμενος / χαρούμενη / χαρούμενο：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-strong",
+      "collection": "words-adjectives",
+      "greek": "δυνατός",
+      "prompt": {
+        "en": "Strong / powerful",
+        "ru": "Сильный / мощный",
+        "zh": "强壮的／强劲的"
+      },
+      "pronunciation": {
+        "en": "dhi-na-TOS",
+        "ru": "ди-на-ТОС",
+        "zh": "dhi-na-TOS"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "people",
+        "weather"
+      ],
+      "alternatives": [
+        "δυνατή",
+        "δυνατό"
+      ],
+      "explanation": {
+        "en": "δυνατός / δυνατή / δυνατό: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "δυνατός / δυνατή / δυνατό: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "δυνατός / δυνατή / δυνατό：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-weak",
+      "collection": "words-adjectives",
+      "greek": "αδύνατος",
+      "prompt": {
+        "en": "Weak / slim / impossible",
+        "ru": "Слабый / худой / невозможный",
+        "zh": "虚弱的／瘦的／不可能的"
+      },
+      "pronunciation": {
+        "en": "a-DHI-na-tos",
+        "ru": "а-ДИ-на-тос",
+        "zh": "a-DHI-na-tos"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "people"
+      ],
+      "alternatives": [
+        "αδύνατη",
+        "αδύνατο"
+      ],
+      "explanation": {
+        "en": "αδύνατος / αδύνατη / αδύνατο: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "αδύνατος / αδύνατη / αδύνατο: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "αδύνατος / αδύνατη / αδύνατο：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-rich",
+      "collection": "words-adjectives",
+      "greek": "πλούσιος",
+      "prompt": {
+        "en": "Rich / wealthy",
+        "ru": "Богатый",
+        "zh": "富有的／丰富的"
+      },
+      "pronunciation": {
+        "en": "PLU-sios",
+        "ru": "ПЛУ-сьос",
+        "zh": "PLU-sios"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "people"
+      ],
+      "alternatives": [
+        "πλούσια",
+        "πλούσιο"
+      ],
+      "explanation": {
+        "en": "πλούσιος / πλούσια / πλούσιο: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "πλούσιος / πλούσια / πλούσιο: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "πλούσιος / πλούσια / πλούσιο：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-poor",
+      "collection": "words-adjectives",
+      "greek": "φτωχός",
+      "prompt": {
+        "en": "Poor (not wealthy)",
+        "ru": "Бедный",
+        "zh": "贫穷的"
+      },
+      "pronunciation": {
+        "en": "fto-KHOS",
+        "ru": "фто-ХОС",
+        "zh": "fto-KHOS"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "people"
+      ],
+      "alternatives": [
+        "φτωχή",
+        "φτωχό"
+      ],
+      "explanation": {
+        "en": "φτωχός / φτωχή / φτωχό: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "φτωχός / φτωχή / φτωχό: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "φτωχός / φτωχή / φτωχό：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-warm",
+      "collection": "words-adjectives",
+      "greek": "ζεστός",
+      "prompt": {
+        "en": "Warm / hot",
+        "ru": "Тёплый / горячий",
+        "zh": "温暖的／热的"
+      },
+      "pronunciation": {
+        "en": "ze-STOS",
+        "ru": "зэ-СТОС",
+        "zh": "ze-STOS"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "food",
+        "weather"
+      ],
+      "alternatives": [
+        "ζεστή",
+        "ζεστό"
+      ],
+      "explanation": {
+        "en": "ζεστός / ζεστή / ζεστό: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "ζεστός / ζεστή / ζεστό: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "ζεστός / ζεστή / ζεστό：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-sunny",
+      "collection": "words-adjectives",
+      "greek": "ηλιόλουστος",
+      "prompt": {
+        "en": "Sunny / sunlit",
+        "ru": "Солнечный",
+        "zh": "阳光明媚的"
+      },
+      "pronunciation": {
+        "en": "i-li-O-lus-tos",
+        "ru": "и-ли-О-лус-тос",
+        "zh": "i-li-O-lus-tos"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "weather"
+      ],
+      "alternatives": [
+        "ηλιόλουστη",
+        "ηλιόλουστο"
+      ],
+      "explanation": {
+        "en": "ηλιόλουστος / ηλιόλουστη / ηλιόλουστο: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "ηλιόλουστος / ηλιόλουστη / ηλιόλουστο: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "ηλιόλουστος / ηλιόλουστη / ηλιόλουστο：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-cloudy",
+      "collection": "words-adjectives",
+      "greek": "συννεφιασμένος",
+      "prompt": {
+        "en": "Cloudy / overcast",
+        "ru": "Облачный / пасмурный",
+        "zh": "多云的／阴天的"
+      },
+      "pronunciation": {
+        "en": "si-ne-fia-ZME-nos",
+        "ru": "си-нэ-фья-ЗМЭ-нос",
+        "zh": "si-ne-fia-ZME-nos"
+      },
+      "labels": [
+        "adjective"
+      ],
+      "themes": [
+        "weather"
+      ],
+      "alternatives": [
+        "συννεφιασμένη",
+        "συννεφιασμένο"
+      ],
+      "explanation": {
+        "en": "συννεφιασμένος / συννεφιασμένη / συννεφιασμένο: masculine, feminine and neuter singular. The adjective agrees with the noun it describes.",
+        "ru": "συννεφιασμένος / συννεφιασμένη / συννεφιασμένο: мужской, женский и средний род единственного числа. Прилагательное согласуется с греческим существительным.",
+        "zh": "συννεφιασμένος / συννεφιασμένη / συννεφιασμένο：分别是阳性、阴性和中性单数。希腊语形容词要与所修饰名词的性、数和格一致，不能直接照搬中文不变的修饰语。"
+      }
+    },
+    {
+      "id": "dec02-follow",
+      "collection": "words-verbs",
+      "greek": "ακολουθώ",
+      "prompt": {
+        "en": "I follow",
+        "ru": "Следую / иду за",
+        "zh": "我跟随"
+      },
+      "pronunciation": {
+        "en": "a-ko-lu-THO",
+        "ru": "а-ко-лу-ТО",
+        "zh": "a-ko-lu-THO"
+      },
+      "labels": [
+        "verb"
+      ],
+      "themes": [
+        "classroom",
+        "verbB2"
+      ],
+      "explanation": {
+        "en": "ακολουθώ means “i follow”. The ending already identifies the subject as “I”.",
+        "ru": "ακολουθώ — «следую / иду за». Это форма настоящего времени для «я»; отдельное местоимение обычно не требуется.",
+        "zh": "ακολουθώ 是现在时第一人称单数，词尾已说明主语是“我”，一般不必再加 εγώ。"
+      }
+    },
+    {
+      "id": "dec02-correct",
+      "collection": "words-verbs",
+      "greek": "διορθώνω",
+      "prompt": {
+        "en": "I correct / fix an error",
+        "ru": "Исправляю (ошибку)",
+        "zh": "我改正／纠正"
+      },
+      "pronunciation": {
+        "en": "dhior-THO-no",
+        "ru": "дьор-ТО-но",
+        "zh": "dhior-THO-no"
+      },
+      "labels": [
+        "verb"
+      ],
+      "themes": [
+        "classroom",
+        "verbA"
+      ],
+      "explanation": {
+        "en": "διορθώνω means “i correct / fix an error”. The ending already identifies the subject as “I”.",
+        "ru": "διορθώνω — «исправляю (ошибку)». Это форма настоящего времени для «я»; отдельное местоимение обычно не требуется.",
+        "zh": "διορθώνω 是现在时第一人称单数，词尾已说明主语是“我”，一般不必再加 εγώ。"
+      }
+    },
+    {
+      "id": "dec02-describe",
+      "collection": "words-verbs",
+      "greek": "περιγράφω",
+      "prompt": {
+        "en": "I describe",
+        "ru": "Описываю",
+        "zh": "我描述"
+      },
+      "pronunciation": {
+        "en": "pe-ri-GHRA-fo",
+        "ru": "пэ-ри-ГРА-фо",
+        "zh": "pe-ri-GHRA-fo"
+      },
+      "labels": [
+        "verb"
+      ],
+      "themes": [
+        "classroom",
+        "verbA"
+      ],
+      "explanation": {
+        "en": "περιγράφω means “i describe”. The ending already identifies the subject as “I”.",
+        "ru": "περιγράφω — «описываю». Это форма настоящего времени для «я»; отдельное местоимение обычно не требуется.",
+        "zh": "περιγράφω 是现在时第一人称单数，词尾已说明主语是“我”，一般不必再加 εγώ。"
+      }
+    },
+    {
+      "id": "dec02-bother",
+      "collection": "words-verbs",
+      "greek": "πειράζω",
+      "prompt": {
+        "en": "I bother / tease",
+        "ru": "Мешаю / дразню",
+        "zh": "我打扰／逗弄"
+      },
+      "pronunciation": {
+        "en": "pi-RA-zo",
+        "ru": "пи-РА-зо",
+        "zh": "pi-RA-zo"
+      },
+      "labels": [
+        "verb"
+      ],
+      "themes": [
+        "conversation",
+        "verbA"
+      ],
+      "explanation": {
+        "en": "πειράζω means “i bother / tease”. The ending already identifies the subject as “I”.",
+        "ru": "πειράζω — «мешаю / дразню». Это форма настоящего времени для «я»; отдельное местоимение обычно не требуется.",
+        "zh": "πειράζω 是现在时第一人称单数，词尾已说明主语是“我”，一般不必再加 εγώ。"
+      }
+    },
+    {
+      "id": "dec02-need",
+      "collection": "words-verbs",
+      "greek": "χρειάζομαι",
+      "prompt": {
+        "en": "I need",
+        "ru": "Нуждаюсь",
+        "zh": "我需要"
+      },
+      "pronunciation": {
+        "en": "khri-A-zo-me",
+        "ru": "хри-А-зо-мэ",
+        "zh": "khri-A-zo-me"
+      },
+      "labels": [
+        "verb"
+      ],
+      "themes": [
+        "conversation"
+      ],
+      "explanation": {
+        "en": "χρειάζομαι means “i need”. The ending already identifies the subject as “I”.",
+        "ru": "χρειάζομαι — «нуждаюсь». Это форма настоящего времени для «я»; отдельное местоимение обычно не требуется.",
+        "zh": "χρειάζομαι 是现在时第一人称单数，词尾已说明主语是“我”，一般不必再加 εγώ。"
+      }
+    },
+    {
+      "id": "dec02-wear",
+      "collection": "words-verbs",
+      "greek": "φοράω",
+      "prompt": {
+        "en": "I wear",
+        "ru": "Ношу (одежду)",
+        "zh": "我穿／戴"
+      },
+      "pronunciation": {
+        "en": "fo-RA-o",
+        "ru": "фо-РА-о",
+        "zh": "fo-RA-o"
+      },
+      "labels": [
+        "verb"
+      ],
+      "themes": [
+        "home",
+        "verbB1"
+      ],
+      "explanation": {
+        "en": "φοράω means “i wear”. The ending already identifies the subject as “I”.",
+        "ru": "φοράω — «ношу (одежду)». Это форма настоящего времени для «я»; отдельное местоимение обычно не требуется.",
+        "zh": "φοράω 是现在时第一人称单数，词尾已说明主语是“我”，一般不必再加 εγώ。"
+      },
+      "alternatives": [
+        "φορώ"
+      ]
+    },
+    {
+      "id": "dec02-be-located",
+      "collection": "words-verbs",
+      "greek": "βρίσκομαι",
+      "prompt": {
+        "en": "I am located / find myself",
+        "ru": "Нахожусь",
+        "zh": "我位于／身处"
+      },
+      "pronunciation": {
+        "en": "VRI-sko-me",
+        "ru": "ВРИ-ско-мэ",
+        "zh": "VRI-sko-me"
+      },
+      "labels": [
+        "verb"
+      ],
+      "themes": [
+        "places"
+      ],
+      "explanation": {
+        "en": "βρίσκομαι means “i am located / find myself”. The ending already identifies the subject as “I”.",
+        "ru": "βρίσκομαι — «нахожусь». Это форма настоящего времени для «я»; отдельное местоимение обычно не требуется.",
+        "zh": "βρίσκομαι 是现在时第一人称单数，词尾已说明主语是“我”，一般不必再加 εγώ。"
+      }
+    },
+    {
+      "id": "dec02-come",
+      "collection": "words-verbs",
+      "greek": "έρχομαι",
+      "prompt": {
+        "en": "I come",
+        "ru": "Прихожу / приезжаю",
+        "zh": "我来"
+      },
+      "pronunciation": {
+        "en": "ER-kho-me",
+        "ru": "ЭР-хо-мэ",
+        "zh": "ER-kho-me"
+      },
+      "labels": [
+        "verb"
+      ],
+      "themes": [
+        "travel"
+      ],
+      "explanation": {
+        "en": "έρχομαι means “i come”. The ending already identifies the subject as “I”.",
+        "ru": "έρχομαι — «прихожу / приезжаю». Это форма настоящего времени для «я»; отдельное местоимение обычно не требуется.",
+        "zh": "έρχομαι 是现在时第一人称单数，词尾已说明主语是“我”，一般不必再加 εγώ。"
+      }
+    },
+    {
+      "id": "dec02-some",
+      "collection": "words-pronouns",
+      "greek": "μερικοί",
+      "prompt": {
+        "en": "Some / a few (indefinite quantity)",
+        "ru": "Некоторые / несколько",
+        "zh": "一些／几个"
+      },
+      "pronunciation": {
+        "en": "me-ri-KI",
+        "ru": "мэ-ри-КИ",
+        "zh": "me-ri-KI"
+      },
+      "labels": [
+        "pronoun"
+      ],
+      "themes": [
+        "conversation"
+      ],
+      "alternatives": [
+        "μερικές",
+        "μερικά"
+      ],
+      "explanation": {
+        "en": "The indefinite pronoun meaning some or a few is plural: μερικοί (masculine), μερικές (feminine), μερικά (neuter). For example μερικά δέντρα — some trees. Singular μερικός means partial, a different sense.",
+        "ru": "Местоимение «некоторые / несколько» употребляется во множественном числе: μερικοί — мужской род, μερικές — женский, μερικά — средний. Например, μερικά δέντρα — «несколько деревьев». Единственное μερικός означает «частичный», это другое значение.",
+        "zh": "表示“一些／几个”的不定代词用复数：阳性 μερικοί、阴性 μερικές、中性 μερικά。例如 μερικά δέντρα（几棵树）。单数 μερικός 意思是“部分的”，属于另一词义。"
+      }
+    },
+    {
+      "id": "dec02-that",
+      "collection": "words-pronouns",
+      "greek": "εκείνος",
+      "prompt": {
+        "en": "That one (masculine, farther away)",
+        "ru": "Тот (мужской род)",
+        "zh": "那个（阳性，较远）"
+      },
+      "pronunciation": {
+        "en": "e-KI-nos",
+        "ru": "э-КИ-нос",
+        "zh": "e-KI-nos"
+      },
+      "labels": [
+        "pronoun"
+      ],
+      "themes": [
+        "conversation"
+      ],
+      "explanation": {
+        "en": "Εκείνος points to someone or something farther away; αυτός can mean this one. Feminine εκείνη, neuter εκείνο. Unlike English, the form agrees with the noun’s grammatical gender.",
+        "ru": "Εκείνος — «тот», в отличие от αυτός — «этот». Женский род εκείνη, средний εκείνο; род выбирают по греческому существительному.",
+        "zh": "Εκείνος 指较远的“那个”，αυτός 可指较近的“这个”。阴性是 εκείνη，中性是 εκείνο；要按希腊语名词的语法性选择形式。"
+      },
+      "contextExample": {
+        "en": "___ ο υπολογιστής είναι ακριβός. — That computer over there is expensive.",
+        "ru": "___ ο υπολογιστής είναι ακριβός. — Тот компьютер вон там дорогой.",
+        "zh": "___ ο υπολογιστής είναι ακριβός. — 那边的那台电脑很贵。"
+      }
+    },
+    {
+      "id": "dec02-in-front",
+      "collection": "words-adverbs",
+      "greek": "μπροστά",
+      "prompt": {
+        "en": "In front / ahead",
+        "ru": "Впереди / спереди",
+        "zh": "前面／前方"
+      },
+      "pronunciation": {
+        "en": "bro-STA",
+        "ru": "бро-СТА",
+        "zh": "bro-STA"
+      },
+      "labels": [
+        "adverb"
+      ],
+      "themes": [
+        "places"
+      ],
+      "explanation": {
+        "en": "Μπροστά στο σπίτι means in front of the house. The adverb itself does not change; στο combines σε + το.",
+        "ru": "Μπροστά στο σπίτι — «перед домом». Само наречие не меняется; στο — сочетание σε + το.",
+        "zh": "Μπροστά στο σπίτι 是“在房子前面”。副词本身不变，στο 是 σε + το 的合并形式。"
+      }
+    },
+    {
+      "id": "dec02-naturally",
+      "collection": "words-adverbs",
+      "greek": "φυσικά",
+      "prompt": {
+        "en": "Naturally / of course",
+        "ru": "Естественно / конечно",
+        "zh": "自然地／当然"
+      },
+      "pronunciation": {
+        "en": "fi-si-KA",
+        "ru": "фи-си-КА",
+        "zh": "fi-si-KA"
+      },
+      "labels": [
+        "adverb"
+      ],
+      "themes": [
+        "conversation"
+      ],
+      "explanation": {
+        "en": "Related to φύση (nature) and φυσικός (natural). As an answer, Φυσικά! means Of course! Unlike adjective φυσικός, this adverb does not change for gender.",
+        "ru": "Связано с φύση — «природа» и φυσικός — «естественный». Ответ Φυσικά! означает «Конечно!». Наречие не меняется по родам.",
+        "zh": "与 φύση（自然）和 φυσικός（自然的）同族。回答 Φυσικά! 就是“当然！”。作副词时不随性别变化。"
+      }
+    },
+    {
+      "id": "dec02-in-order-to",
+      "collection": "words-connectors",
+      "greek": "για να",
+      "prompt": {
+        "en": "In order to / so that",
+        "ru": "Чтобы / для того чтобы",
+        "zh": "为了／以便"
+      },
+      "pronunciation": {
+        "en": "ya na",
+        "ru": "я на",
+        "zh": "ya na"
+      },
+      "labels": [
+        "conjunction"
+      ],
+      "themes": [
+        "conversation"
+      ],
+      "explanation": {
+        "en": "Για να introduces a purpose followed by a verb: Πάω στο μαγαζί για να αγοράσω ψωμί — I go to the shop to buy bread. Greek uses a personal verb form after να, not an English-style infinitive.",
+        "ru": "Για να вводит цель: Πάω στο μαγαζί για να αγοράσω ψωμί — «Иду в магазин, чтобы купить хлеб». После να греческий глагол имеет личную форму, а не русский инфинитив.",
+        "zh": "Για να 引出目的：Πάω στο μαγαζί για να αγοράσω ψωμί（我去商店买面包）。να 后面仍是随人称变化的动词形式，并不是中文式不变的“买”。"
+      },
+      "contextExample": {
+        "en": "Πάω στο μαγαζί ___ αγοράσω ψωμί. — I go to the shop in order to buy bread.",
+        "ru": "Πάω στο μαγαζί ___ αγοράσω ψωμί. — Иду в магазин, чтобы купить хлеб.",
+        "zh": "Πάω στο μαγαζί ___ αγοράσω ψωμί. — 我去商店是为了买面包。"
+      }
+    },
+    {
+      "id": "dec02-kalamaria",
+      "collection": "words-names",
+      "greek": "Καλαμαριά",
+      "prompt": {
+        "en": "Kalamaria (Thessaloniki district)",
+        "ru": "Каламарья (район Салоник)",
+        "zh": "卡拉马里亚（塞萨洛尼基城区）"
+      },
+      "pronunciation": {
+        "en": "ka-la-ma-RIA",
+        "ru": "ка-ла-ма-РЬЯ",
+        "zh": "ka-la-ma-RIA"
+      },
+      "labels": [
+        "noun"
+      ],
+      "themes": [
+        "places"
+      ],
+      "answerDisplay": "η Καλαμαριά"
+    },
+    {
+      "id": "dec02-senegal",
+      "collection": "words-names",
+      "greek": "Σενεγάλη",
+      "prompt": {
+        "en": "Senegal",
+        "ru": "Сенегал",
+        "zh": "塞内加尔"
+      },
+      "pronunciation": {
+        "en": "se-ne-GHA-li",
+        "ru": "сэ-нэ-ГА-ли",
+        "zh": "se-ne-GHA-li"
+      },
+      "labels": [
+        "noun"
+      ],
+      "themes": [
+        "places"
+      ],
+      "answerDisplay": "η Σενεγάλη"
+    },
+    {
+      "id": "dec02-keep-company",
+      "collection": "phrases-everyday",
+      "greek": "Κάνω παρέα.",
+      "prompt": {
+        "en": "I spend time with friends / hang out.",
+        "ru": "Провожу время в компании / общаюсь.",
+        "zh": "我和朋友一起玩／相处。"
+      },
+      "pronunciation": {
+        "en": "KA-no pa-RE-a",
+        "ru": "КА-но па-РЭ-а",
+        "zh": "KA-no pa-RE-a"
+      },
+      "explanation": {
+        "en": "Παρέα means company: κάνω παρέα means spending time together, not literally making a friendship.",
+        "ru": "Παρέα — «компания». Кάνω παρέα — «общаюсь, провожу время вместе», а не буквальное «делаю дружбу».",
+        "zh": "Παρέα 指一起相处的人。Κάνω παρέα 是一起玩、交往，不是字面上的“制作友谊”。"
+      },
+      "themes": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "dec02-not-sure",
+      "collection": "phrases-everyday",
+      "greek": "Δεν είμαι σίγουρος.",
+      "prompt": {
+        "en": "I am not sure.",
+        "ru": "Не уверен / не уверена.",
+        "zh": "我不确定。"
+      },
+      "pronunciation": {
+        "en": "dhen I-me SI-ghu-ros",
+        "ru": "дэн И-мэ СИ-гу-рос",
+        "zh": "dhen I-me SI-ghu-ros"
+      },
+      "explanation": {
+        "en": "A man says σίγουρος; a woman says σίγουρη. Both are accepted.",
+        "ru": "Мужчина говорит σίγουρος, женщина — σίγουρη. Принимаются оба варианта.",
+        "zh": "男性说 σίγουρος，女性说 σίγουρη。两种回答都接受。"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "alternatives": [
+        "Δεν είμαι σίγουρη."
+      ]
+    },
+    {
+      "id": "dec02-dont-mind",
+      "collection": "phrases-everyday",
+      "greek": "Δεν με πειράζει.",
+      "prompt": {
+        "en": "I don’t mind.",
+        "ru": "Мне всё равно / я не против.",
+        "zh": "我不介意。"
+      },
+      "pronunciation": {
+        "en": "dhen me pi-RA-zi",
+        "ru": "дэн мэ пи-РА-зи",
+        "zh": "dhen me pi-RA-zi"
+      },
+      "explanation": {
+        "en": "Literally “it does not bother me”. Με is the direct-object pronoun me; πειράζει is third-person singular.",
+        "ru": "Буквально «это меня не беспокоит». Με — «меня», а πειράζει — форма третьего лица единственного числа.",
+        "zh": "字面是“这不打扰我”。Με 是不重读的宾语“我”；πειράζει 用第三人称单数，因为主语是“这件事”。"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "alternatives": [
+        "Δε με πειράζει."
+      ]
+    },
+    {
+      "id": "dec02-what-do-you-think",
+      "collection": "phrases-everyday",
+      "greek": "Τι λες;",
+      "prompt": {
+        "en": "What do you think? (asking one person’s opinion)",
+        "ru": "Что скажешь? (спрашиваем мнение)",
+        "zh": "你觉得呢？（问一个人的意见）"
+      },
+      "pronunciation": {
+        "en": "ti les",
+        "ru": "ти лэс",
+        "zh": "ti les"
+      },
+      "explanation": {
+        "en": "Literally “what do you say?”; used to ask someone’s opinion.",
+        "ru": "Буквально «что говоришь?»; так спрашивают мнение собеседника.",
+        "zh": "字面是“你说什么？”，也用来征求对方意见。"
+      },
+      "themes": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "dec02-your-opinion",
+      "collection": "phrases-everyday",
+      "greek": "Θέλω την γνώμη σου.",
+      "prompt": {
+        "en": "I want your opinion. (informal)",
+        "ru": "Хочу узнать твоё мнение.",
+        "zh": "我想听听你的意见。"
+      },
+      "pronunciation": {
+        "en": "THE-lo tin GHNO-mi su",
+        "ru": "ТЭ-ло тин ГНО-ми су",
+        "zh": "THE-lo tin GHNO-mi su"
+      },
+      "explanation": {
+        "en": "Γνώμη means opinion; γνώση means knowledge. Σου follows the noun because it means your.",
+        "ru": "Γνώμη — «мнение», а γνώση — «знание». Σου стоит после существительного и означает «твоё».",
+        "zh": "Γνώμη 是意见，γνώση 是知识。Σου 放在名词后表示“你的”。"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "alternatives": [
+        "Θέλω τη γνώμη σου."
+      ]
+    },
+    {
+      "id": "dec02-what-size",
+      "collection": "phrases-everyday",
+      "greek": "Τι νούμερο φοράτε;",
+      "prompt": {
+        "en": "What size do you wear? (polite)",
+        "ru": "Какой размер вы носите?",
+        "zh": "您穿多大码？"
+      },
+      "pronunciation": {
+        "en": "ti NU-me-ro fo-RA-te",
+        "ru": "ти НУ-мэ-ро фо-РА-тэ",
+        "zh": "ti NU-me-ro fo-RA-te"
+      },
+      "explanation": {
+        "en": "Νούμερο can mean a clothing or shoe size. Φοράτε is polite or plural you.",
+        "ru": "Νούμερο — также размер одежды или обуви. Φοράτε — форма для «вы».",
+        "zh": "Νούμερο 也表示衣服或鞋子的尺码。Φοράτε 是复数或礼貌的“您穿”。"
+      },
+      "themes": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "dec02-fits-me",
+      "collection": "phrases-everyday",
+      "greek": "Μου κάνει.",
+      "prompt": {
+        "en": "It fits me. (clothing size)",
+        "ru": "Мне подходит по размеру.",
+        "zh": "我穿着合身。"
+      },
+      "pronunciation": {
+        "en": "mu KA-ni",
+        "ru": "му КА-ни",
+        "zh": "mu KA-ni"
+      },
+      "explanation": {
+        "en": "For clothing, μου κάνει means the size is right. Μου ταιριάζει is closer to it suits me or goes well with me.",
+        "ru": "Об одежде μου κάνει означает «подходит по размеру». Μου ταιριάζει скорее значит «мне идёт».",
+        "zh": "买衣服时，μου κάνει 表示尺寸合适；μου ταιριάζει 更接近“适合我、衬我”。"
+      },
+      "themes": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "dec02-too-tight",
+      "collection": "phrases-everyday",
+      "greek": "Μου είναι λίγο στενό.",
+      "prompt": {
+        "en": "It is a little tight on me. (a shirt)",
+        "ru": "Рубашка мне немного тесна.",
+        "zh": "这件衬衫我穿着有点紧。"
+      },
+      "pronunciation": {
+        "en": "mu I-ne LI-gho ste-NO",
+        "ru": "му И-нэ ЛИ-го стэ-НО",
+        "zh": "mu I-ne LI-gho ste-NO"
+      },
+      "explanation": {
+        "en": "Στενό is neuter because πουκάμισο (shirt) is neuter. Μου tells us whom it is tight on.",
+        "ru": "Στενό — средний род, потому что πουκάμισο («рубашка») в греческом среднего рода. Μου указывает, кому тесно.",
+        "zh": "Πουκάμισο（衬衫）是中性名词，所以用 στενό。Μου 表示对谁来说太紧。"
+      },
+      "themes": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "dec02-enjoy-purchase",
+      "collection": "phrases-social",
+      "greek": "Με γεια σας!",
+      "prompt": {
+        "en": "Enjoy your new purchase! (polite)",
+        "ru": "С обновкой! (вежливо)",
+        "zh": "祝您新东西用得开心！"
+      },
+      "pronunciation": {
+        "en": "me ya sas",
+        "ru": "мэ я сас",
+        "zh": "me ya sas"
+      },
+      "explanation": {
+        "en": "A wish said after a purchase or haircut. Γεια is related to υγεία (health): enjoy it in good health.",
+        "ru": "Так поздравляют с покупкой или стрижкой. Γεια связано с υγεία — «здоровье»: пользуйтесь на здоровье!",
+        "zh": "买了新东西或剪了头发时可这样祝贺。Γεια 与 υγεία（健康）相关，相当于祝对方健康愉快地使用。"
+      },
+      "themes": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "dec02-new-camera",
+      "collection": "grammar-gender",
+      "greek": "Η καινούρια φωτογραφική μηχανή.",
+      "prompt": {
+        "en": "The new camera.",
+        "ru": "Новый фотоаппарат.",
+        "zh": "这台新照相机。"
+      },
+      "pronunciation": {
+        "en": "i ke-NU-ria fo-to-ghra-fi-KI mi-kha-NI",
+        "ru": "и кэ-НУ-рья фо-то-гра-фи-КИ ми-ха-НИ",
+        "zh": "i ke-NU-ria fo-to-ghra-fi-KI mi-kha-NI"
+      },
+      "explanation": {
+        "en": "Both adjectives are feminine because μηχανή is feminine: καινούρια, φωτογραφική. English camera does not have grammatical gender.",
+        "ru": "Μηχανή — женского рода, хотя «фотоаппарат» в русском мужского. Поэтому оба определения женского рода: καινούρια, φωτογραφική.",
+        "zh": "Μηχανή 是阴性名词，前面的两个形容词都要用阴性形式 καινούρια、φωτογραφική。中文没有这种词尾配合。"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "alternatives": [
+        "Η καινούργια φωτογραφική μηχανή."
+      ]
+    },
+    {
+      "id": "dec02-expensive-computer",
+      "collection": "grammar-gender",
+      "greek": "Θέλω έναν ακριβό υπολογιστή.",
+      "prompt": {
+        "en": "I want an expensive computer.",
+        "ru": "Хочу дорогой компьютер.",
+        "zh": "我想要一台昂贵的电脑。"
+      },
+      "pronunciation": {
+        "en": "THE-lo E-nan a-kri-VO i-po-lo-ghi-STI",
+        "ru": "ТЭ-ло Э-нан а-кри-ВО и-по-ло-ги-СТИ",
+        "zh": "THE-lo E-nan a-kri-VO i-po-lo-ghi-STI"
+      },
+      "explanation": {
+        "en": "The computer is the direct object: masculine nominative ένας ακριβός υπολογιστής becomes accusative έναν ακριβό υπολογιστή.",
+        "ru": "Компьютер — прямое дополнение. Именительное ένας ακριβός υπολογιστής становится винительным έναν ακριβό υπολογιστή: меняются артикль, прилагательное и существительное.",
+        "zh": "电脑是“想要”的宾语，因此阳性主格 ένας ακριβός υπολογιστής 要变为宾格 έναν ακριβό υπολογιστή；冠词、形容词和名词都要配合。"
+      },
+      "themes": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "dec02-new-apartments",
+      "collection": "grammar-gender",
+      "greek": "Τα καινούρια διαμερίσματα.",
+      "prompt": {
+        "en": "The new apartments.",
+        "ru": "Новые квартиры.",
+        "zh": "这些新公寓。"
+      },
+      "pronunciation": {
+        "en": "ta ke-NU-ria dhia-me-RIZ-ma-ta",
+        "ru": "та кэ-НУ-рья дья-мэ-РИЗ-ма-та",
+        "zh": "ta ke-NU-ria dhia-me-RIZ-ma-ta"
+      },
+      "explanation": {
+        "en": "Neuter plural: το διαμέρισμα becomes τα διαμερίσματα, with stress moving one syllable. Καινούριο becomes καινούρια.",
+        "ru": "Средний род, множественное число: το διαμέρισμα → τα διαμερίσματα. Ударение сдвигается на слог; καινούριο становится καινούρια.",
+        "zh": "中性复数：το διαμέρισμα 变为 τα διαμερίσματα，重音后移一个音节；形容词也从 καινούριο 变成 καινούρια。"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "alternatives": [
+        "Τα καινούργια διαμερίσματα."
+      ]
+    },
+    {
+      "id": "dec02-give-me-id",
+      "collection": "grammar-nouns",
+      "greek": "Μου δίνετε μια ταυτότητα;",
+      "prompt": {
+        "en": "Could you give me an ID card? (polite)",
+        "ru": "Вы дадите мне удостоверение личности?",
+        "zh": "您能给我一张身份证件吗？"
+      },
+      "pronunciation": {
+        "en": "mu DHI-ne-te mia taf-TO-ti-ta",
+        "ru": "му ДИ-нэ-тэ мья таф-ТО-ти-та",
+        "zh": "mu DHI-ne-te mia taf-TO-ti-ta"
+      },
+      "explanation": {
+        "en": "Μου is the recipient, to me; ταυτότητα is the thing given. The short recipient pronoun precedes the verb; compare το βιβλίο μου, my book, where μου follows a noun.",
+        "ru": "Μου перед глаголом означает получателя — «мне»; ταυτότητα — то, что дают. Сравните το βιβλίο μου — «моя книга»: после существительного μου показывает принадлежность.",
+        "zh": "动词前的 μου 是接受者“给我”，ταυτότητα 是给出的东西。相同形式放在名词后，如 το βιβλίο μου（我的书），则表示所属。"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "alternatives": [
+        "Μου δίνετε μία ταυτότητα;"
+      ]
+    },
+    {
+      "id": "dec02-send-her-message",
+      "collection": "grammar-nouns",
+      "greek": "Της στέλνω μήνυμα.",
+      "prompt": {
+        "en": "I send her a message.",
+        "ru": "Отправляю ей сообщение.",
+        "zh": "我给她发消息。"
+      },
+      "pronunciation": {
+        "en": "tis STEL-no MI-ni-ma",
+        "ru": "тис СТЭЛ-но МИ-ни-ма",
+        "zh": "tis STEL-no MI-ni-ma"
+      },
+      "explanation": {
+        "en": "Της means to her, the recipient; την would mean her as a direct object. Greek distinguishes the two short pronoun forms.",
+        "ru": "Της — «ей», получатель сообщения; την — «её» как прямое дополнение. Здесь важна роль местоимения, а не только женский род.",
+        "zh": "Της 是“给她”的接受者形式；την 是直接宾语“她”。中文都能用“她”，希腊语要按动作中的角色选择形式。"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "alternatives": [
+        "Της στέλνω ένα μήνυμα."
+      ]
+    },
+    {
+      "id": "dec02-read-you-letter",
+      "collection": "grammar-nouns",
+      "greek": "Σας διαβάζω το γράμμα.",
+      "prompt": {
+        "en": "I read the letter to you. (polite or plural)",
+        "ru": "Читаю вам письмо.",
+        "zh": "我给您／你们读这封信。"
+      },
+      "pronunciation": {
+        "en": "sas dhia-VA-zo to GHRA-ma",
+        "ru": "сас дья-ВА-зо то ГРА-ма",
+        "zh": "sas dhia-VA-zo to GHRA-ma"
+      },
+      "explanation": {
+        "en": "Σας identifies the recipient, to you; το γράμμα is the direct object. The same σας can also mean your after a noun.",
+        "ru": "Σας перед глаголом — «вам», а το γράμμα — прямое дополнение. После существительного σας может значить «ваш».",
+        "zh": "Σας 在这里是接受者“给您／你们”，το γράμμα 是被读的信。Σας 放在名词后也可以表示“您的／你们的”。"
+      },
+      "themes": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "dec02-camera",
+      "collection": "words-nouns",
+      "greek": "φωτογραφική μηχανή",
+      "prompt": {
+        "en": "Camera (still photography)",
+        "ru": "Фотоаппарат",
+        "zh": "照相机"
+      },
+      "pronunciation": {
+        "en": "fo-to-ghra-fi-KI mi-kha-NI",
+        "ru": "фо-то-гра-фи-КИ ми-ха-НИ",
+        "zh": "fo-to-ghra-fi-KI mi-kha-NI"
+      },
+      "labels": [
+        "noun"
+      ],
+      "themes": [
+        "phone"
+      ],
+      "answerDisplay": "η φωτογραφική μηχανή",
+      "explanation": {
+        "en": "Φωτογραφική μηχανή is literally a photographic machine. Μηχανή alone often means motorcycle; keep the adjective to make camera clear.",
+        "ru": "Φωτογραφική μηχανή — буквально «фотографическая машина». Без определения μηχανή часто означает мотоцикл.",
+        "zh": "Φωτογραφική μηχανή 字面是“摄影机器”。单说 μηχανή 常指摩托车，保留前面的形容词才能明确表示照相机。"
+      }
+    }
+  ]
+}
