@@ -3,8 +3,10 @@
 Run: python tool/generate_greek_audio.py
 Refresh dictionary manifest: flutter test tool/export_dictionary_audio.dart
 Install dependencies: python -m pip install --target .dart_tool/audio_generator edge-tts==7.3.1
-Voice: Microsoft el-GR-AthinaNeural, rate -15%. Only public lesson text
-is sent to the synthesis service. Existing nonempty clips are preserved.
+Default voice: Microsoft el-GR-AthinaNeural, rate -15%. If that voice is
+temporarily unavailable, use --voice el-GR-NestorasNeural for missing clips.
+Only public lesson text is sent to the synthesis service. Existing nonempty
+clips are preserved.
 """
 import asyncio
 import argparse
@@ -21,6 +23,9 @@ async def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--dictionary-only', action='store_true')
     parser.add_argument('--limit', type=int, help='Limit missing clips for a trial run')
+    parser.add_argument('--voice', default='el-GR-AthinaNeural',
+                        choices=['el-GR-AthinaNeural', 'el-GR-NestorasNeural'],
+                        help='Greek voice used only for missing clips')
     args = parser.parse_args()
     destination = ROOT / 'assets/audio/greek'
     destination.mkdir(parents=True, exist_ok=True)
@@ -59,7 +64,7 @@ async def main():
                     temporary = staging / f'{key}.mp3.part'
                     temporary.parent.mkdir(parents=True, exist_ok=True)
                     await edge_tts.Communicate(
-                        text, 'el-GR-AthinaNeural', rate='-15%'
+                        text, args.voice, rate='-15%'
                     ).save(str(temporary))
                     if temporary.stat().st_size <= 1000:
                         raise ValueError(f'Empty or truncated audio: {key}')

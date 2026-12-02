@@ -648,7 +648,8 @@
         "zh": "Έξω 表示“外面”，έξω από 表示“在……外面”。"
       },
       "themes": [
-        "places"
+        "places",
+        "weather"
       ],
       "labels": [
         "adverb"

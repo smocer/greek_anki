@@ -69,3 +69,5 @@ Russian prompts omit «Я» when the verb ending already identifies the first pe
 Alphabet, sound and handwriting practice and grammar tables are available under **Reference**.
 
 Language practice covers asking which languages someone speaks and describing ability, from πολύ καλά to καθόλου. Nationalities share one vocabulary card for their masculine and feminine forms; language names are separate words. Find both in **Names & places**, alongside country and continent names.
+
+The **Weather** topic is available in nouns, adjectives and adverbs. It groups weather conditions, seasons, temperature and sky descriptions, plus useful forecast words such as “outside”, “today” and “tomorrow”. Existing cards retain their original learning history and date added.

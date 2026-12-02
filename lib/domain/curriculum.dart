@@ -16,6 +16,7 @@ enum LearningSection {
 }
 
 enum LearningTheme {
+  weather(LocalizedText(en: 'Weather', ru: 'Погода', zh: '天气')),
   bakery(LocalizedText(en: 'At the bakery', ru: 'В пекарне', zh: '在面包店')),
   kiosk(
     LocalizedText(

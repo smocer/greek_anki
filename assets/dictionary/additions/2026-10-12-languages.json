@@ -185,7 +185,8 @@
         "zh": "om-BRE-la"
       },
       "themes": [
-        "home"
+        "home",
+        "weather"
       ],
       "labels": [
         "noun"
@@ -212,7 +213,8 @@
         "zh": "vro-KHI"
       },
       "themes": [
-        "home"
+        "home",
+        "weather"
       ],
       "labels": [
         "noun"
@@ -740,7 +742,8 @@
         "zh": "vre-GHME-nos / vre-GHME-ni / vre-GHME-no"
       },
       "themes": [
-        "home"
+        "home",
+        "weather"
       ],
       "labels": [
         "adjective"

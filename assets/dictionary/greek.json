@@ -32404,12 +32404,13 @@
         "zh": "i-po-lo-yi-STIS"
       },
       "explanation": {
-        "en": "Masculine noun in -τής, like μαθητής. Accusative: τον υπολογιστή; genitive: του υπολογιστή; plural: οι υπολογιστές.",
-        "ru": "Мужской род, как русское «компьютер». Перед ι буква γ звучит близко к «й». Ударение на последнем слоге.",
-        "zh": "阳性名词：ο υπολογιστής；宾格 τον υπολογιστή，属格 του υπολογιστή，复数 οι υπολογιστές。"
+        "en": "Ο υπολογιστής is masculine, like ο μαθητής (the pupil). As a direct object it is τον υπολογιστή; plural οι υπολογιστές. The English loanword το κομπιούτερ is neuter and does not change its ending. Both words mean computer.",
+        "ru": "Мужской род, как русское «компьютер». Перед ι буква γ звучит близко к «й». Ударение на последнем слоге. Κομπιούτερ — распространённое заимствование из английского для того же предмета.",
+        "zh": "Ο υπολογιστής 是阳性名词，复数 οι υπολογιστές。也可用英语借词 το κομπιούτερ；这个同义词却是中性，复数 τα κομπιούτερ。意思相同不等于语法性相同，搭配冠词时要分别记住。"
       },
       "acceptedAnswers": [
-        "ο υπολογιστής"
+        "ο υπολογιστής",
+        "το κομπιούτερ"
       ],
       "reviewIdentity": {
         "deckId": "words-nouns",
@@ -32419,7 +32420,10 @@
         "noun"
       ],
       "addedWeek": "2026-09-28",
-      "answerDisplay": "ο υπολογιστής"
+      "answerDisplay": "ο υπολογιστής",
+      "alternatives": [
+        "κομπιούτερ"
+      ]
     },
     "words-nouns/everyday-nouns.girl": {
       "id": "everyday-nouns.girl",
@@ -61795,10 +61799,12 @@
           "places"
         ],
         "nature-geography.sky": [
-          "places"
+          "places",
+          "weather"
         ],
         "nature-geography.sun": [
-          "places"
+          "places",
+          "weather"
         ],
         "pets-home.dog": [
           "home"
@@ -62648,10 +62654,12 @@
           "conversation"
         ],
         "small-words.today": [
-          "time"
+          "time",
+          "weather"
         ],
         "small-words.tomorrow": [
-          "time"
+          "time",
+          "weather"
         ],
         "again": [
           "conversation"

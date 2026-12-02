@@ -694,7 +694,8 @@
         "zh": "ka-lo-KE-ri"
       },
       "themes": [
-        "time"
+        "time",
+        "weather"
       ],
       "answerDisplay": "το καλοκαίρι",
       "labels": [
