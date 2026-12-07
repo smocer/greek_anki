@@ -1,0 +1,2512 @@
+{
+  "schemaVersion": 1,
+  "addedWeek": "2026-12-07",
+  "words": [
+    {
+      "id": "dec07-dress",
+      "collection": "words-nouns",
+      "greek": "φόρεμα",
+      "prompt": {
+        "en": "Dress (garment)",
+        "ru": "Платье",
+        "zh": "连衣裙"
+      },
+      "pronunciation": {
+        "en": "FO-re-ma",
+        "ru": "ФО-рэ-ма",
+        "zh": "FO-re-ma"
+      },
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "το φόρεμα",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-shop-window",
+      "collection": "words-nouns",
+      "greek": "βιτρίνα",
+      "prompt": {
+        "en": "Shop window / display window",
+        "ru": "Витрина магазина",
+        "zh": "商店橱窗"
+      },
+      "pronunciation": {
+        "en": "vi-TRI-na",
+        "ru": "ви-ТРИ-на",
+        "zh": "vi-TRI-na"
+      },
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "η βιτρίνα",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-fitting-room",
+      "collection": "words-nouns",
+      "greek": "δοκιμαστήριο",
+      "prompt": {
+        "en": "Fitting room",
+        "ru": "Примерочная",
+        "zh": "试衣间"
+      },
+      "pronunciation": {
+        "en": "dho-ki-ma-STI-ri-o",
+        "ru": "до-ки-ма-СТИ-ри-о",
+        "zh": "dho-ki-ma-STI-ri-o"
+      },
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "το δοκιμαστήριο",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-shop",
+      "collection": "words-nouns",
+      "greek": "κατάστημα",
+      "prompt": {
+        "en": "Store (the more formal term)",
+        "ru": "Магазин (более официальное слово)",
+        "zh": "店铺（较正式的说法）"
+      },
+      "pronunciation": {
+        "en": "ka-TA-sti-ma",
+        "ru": "ка-ТА-сти-ма",
+        "zh": "ka-TA-sti-ma"
+      },
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "το κατάστημα",
+      "labels": [
+        "noun"
+      ],
+      "explanation": {
+        "en": "Το κατάστημα is the word you’ll often see on signs or in formal writing. Το μαγαζί also means “shop” and is common in conversation.",
+        "ru": "Το κατάστημα («магазин») часто встречается на вывесках и в официальных текстах. В разговоре часто говорят το μαγαζί («магазин»).",
+        "zh": "Το κατάστημα 和 το μαγαζί 都表示“商店”。前者常见于招牌、正式介绍，后者在日常对话中更常用。"
+      }
+    },
+    {
+      "id": "dec07-top",
+      "collection": "words-nouns",
+      "greek": "μπλούζα",
+      "prompt": {
+        "en": "Top / blouse (clothing)",
+        "ru": "Кофта / блузка",
+        "zh": "上衣"
+      },
+      "pronunciation": {
+        "en": "BLU-za",
+        "ru": "БЛУ-за",
+        "zh": "BLU-za"
+      },
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "η μπλούζα",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-shoe",
+      "collection": "words-nouns",
+      "greek": "παπούτσι",
+      "prompt": {
+        "en": "Shoe",
+        "ru": "Туфля или ботинок (обувь любого вида)",
+        "zh": "鞋"
+      },
+      "pronunciation": {
+        "en": "pa-PU-tsi",
+        "ru": "па-ПУ-ци",
+        "zh": "pa-PU-tsi"
+      },
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "το παπούτσι",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-blazer",
+      "collection": "words-nouns",
+      "greek": "σακάκι",
+      "prompt": {
+        "en": "Blazer / suit jacket",
+        "ru": "Пиджак",
+        "zh": "西装外套"
+      },
+      "pronunciation": {
+        "en": "sa-KA-ki",
+        "ru": "са-КА-ки",
+        "zh": "sa-KA-ki"
+      },
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "το σακάκι",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-tie",
+      "collection": "words-nouns",
+      "greek": "γραβάτα",
+      "prompt": {
+        "en": "Necktie",
+        "ru": "Галстук",
+        "zh": "领带"
+      },
+      "pronunciation": {
+        "en": "ghra-VA-ta",
+        "ru": "гра-ВА-та",
+        "zh": "ghra-VA-ta"
+      },
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "η γραβάτα",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-suit",
+      "collection": "words-nouns",
+      "greek": "κοστούμι",
+      "prompt": {
+        "en": "Suit (clothing)",
+        "ru": "Костюм (пиджак с брюками или юбкой)",
+        "zh": "西装"
+      },
+      "pronunciation": {
+        "en": "ko-STU-mi",
+        "ru": "ко-СТУ-ми",
+        "zh": "ko-STU-mi"
+      },
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "το κοστούμι",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-sweater",
+      "collection": "words-nouns",
+      "greek": "πουλόβερ",
+      "prompt": {
+        "en": "Pullover / sweater",
+        "ru": "Пуловер / свитер",
+        "zh": "套头毛衣"
+      },
+      "pronunciation": {
+        "en": "pu-LO-ver",
+        "ru": "пу-ЛО-вэр",
+        "zh": "pu-LO-ver"
+      },
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "το πουλόβερ",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-undershirt",
+      "collection": "words-nouns",
+      "greek": "φανέλα",
+      "prompt": {
+        "en": "Undershirt",
+        "ru": "Нательная майка",
+        "zh": "贴身汗衫"
+      },
+      "pronunciation": {
+        "en": "fa-NE-la",
+        "ru": "фа-НЭ-ла",
+        "zh": "fa-NE-la"
+      },
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "η φανέλα",
+      "labels": [
+        "noun"
+      ],
+      "explanation": {
+        "ru": "Η φανέλα — нательная майка. В быту встречается и уменьшительное το φανελάκι («маечка»).",
+        "en": "Η φανέλα is an undershirt. The diminutive το φανελάκι is also common in this sense.",
+        "zh": "Η φανέλα 指贴身穿的汗衫。日常也常用它的指小形式 το φανελάκι。"
+      }
+    },
+    {
+      "id": "dec07-underwear",
+      "collection": "words-nouns",
+      "greek": "εσώρουχο",
+      "prompt": {
+        "en": "Underwear (one item)",
+        "ru": "Нижнее бельё (один предмет)",
+        "zh": "一件内衣"
+      },
+      "pronunciation": {
+        "en": "e-SO-ru-ho",
+        "ru": "э-СО-ру-хо",
+        "zh": "e-SO-ru-ho"
+      },
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "το εσώρουχο",
+      "labels": [
+        "noun"
+      ],
+      "explanation": {
+        "en": "English usually uses “underwear” as an uncountable noun. Greek can count pieces: το εσώρουχο (one undergarment), τα εσώρουχα (underwear).",
+        "ru": "По-русски «бельё» — собирательное слово. По-гречески το εσώρουχο — один предмет нижнего белья, а τα εσώρουχα — несколько предметов или нижнее бельё вообще.",
+        "zh": "Το εσώρουχο 表示“一件内衣”，复数是 τα εσώρουχα（内衣）。汉语用“一件、几件”来数，希腊语还会变词形。"
+      }
+    },
+    {
+      "id": "dec07-skirt",
+      "collection": "words-nouns",
+      "greek": "φούστα",
+      "prompt": {
+        "en": "Skirt",
+        "ru": "Юбка",
+        "zh": "半身裙"
+      },
+      "pronunciation": {
+        "en": "FU-sta",
+        "ru": "ФУ-ста",
+        "zh": "FU-sta"
+      },
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "η φούστα",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-pair",
+      "collection": "words-nouns",
+      "greek": "ζευγάρι",
+      "prompt": {
+        "en": "Pair / couple",
+        "ru": "Пара",
+        "zh": "一对／一双"
+      },
+      "pronunciation": {
+        "en": "zev-GHA-ri",
+        "ru": "зэв-ГА-ри",
+        "zh": "zev-GHA-ri"
+      },
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "το ζευγάρι",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-boot",
+      "collection": "words-nouns",
+      "greek": "μπότα",
+      "prompt": {
+        "en": "Boot",
+        "ru": "Сапог",
+        "zh": "靴子"
+      },
+      "pronunciation": {
+        "en": "BO-ta",
+        "ru": "БО-та",
+        "zh": "BO-ta"
+      },
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "η μπότα",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-slipper",
+      "collection": "words-nouns",
+      "greek": "παντόφλα",
+      "prompt": {
+        "en": "Slipper",
+        "ru": "Тапочка",
+        "zh": "拖鞋"
+      },
+      "pronunciation": {
+        "en": "pan-DO-fla",
+        "ru": "пан-ДО-фла",
+        "zh": "pan-DO-fla"
+      },
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "η παντόφλα",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-sandal",
+      "collection": "words-nouns",
+      "greek": "πέδιλο",
+      "prompt": {
+        "en": "Sandal",
+        "ru": "Сандалия / босоножка",
+        "zh": "凉鞋"
+      },
+      "pronunciation": {
+        "en": "PE-dhi-lo",
+        "ru": "ПЭ-ди-ло",
+        "zh": "PE-dhi-lo"
+      },
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "το πέδιλο",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-sock",
+      "collection": "words-nouns",
+      "greek": "κάλτσα",
+      "prompt": {
+        "en": "Sock",
+        "ru": "Носок",
+        "zh": "袜子"
+      },
+      "pronunciation": {
+        "en": "KAL-tsa",
+        "ru": "КАЛ-ца",
+        "zh": "KAL-tsa"
+      },
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "η κάλτσα",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-glove",
+      "collection": "words-nouns",
+      "greek": "γάντι",
+      "prompt": {
+        "en": "Glove",
+        "ru": "Перчатка",
+        "zh": "手套"
+      },
+      "pronunciation": {
+        "en": "GHAN-di",
+        "ru": "ГАН-ди",
+        "zh": "GHAN-di"
+      },
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "το γάντι",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-hat",
+      "collection": "words-nouns",
+      "greek": "καπέλο",
+      "prompt": {
+        "en": "Hat (such as a sun hat)",
+        "ru": "Шляпа",
+        "zh": "帽子（通称）"
+      },
+      "pronunciation": {
+        "en": "ka-PE-lo",
+        "ru": "ка-ПЭ-ло",
+        "zh": "ka-PE-lo"
+      },
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "το καπέλο",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-beanie",
+      "collection": "words-nouns",
+      "greek": "σκούφος",
+      "prompt": {
+        "en": "Beanie / knit cap",
+        "ru": "Вязаная шапка",
+        "zh": "针织帽"
+      },
+      "pronunciation": {
+        "en": "SKU-fos",
+        "ru": "СКУ-фос",
+        "zh": "SKU-fos"
+      },
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "ο σκούφος",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-shorts",
+      "collection": "words-nouns",
+      "greek": "σορτς",
+      "prompt": {
+        "en": "Shorts",
+        "ru": "Шорты",
+        "zh": "短裤"
+      },
+      "pronunciation": {
+        "en": "sorts",
+        "ru": "сортс",
+        "zh": "sorts"
+      },
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "το σορτς",
+      "labels": [
+        "noun"
+      ],
+      "explanation": {
+        "en": "In English, “shorts” is plural. In Greek, το σορτς is one pair and τα σορτς is more than one pair. The word σορτς keeps the same form.",
+        "ru": "По-русски «шорты» всегда во множественном числе. В греческом το σορτς — одни шорты, τα σορτς — несколько пар. Форма σορτς остаётся прежней.",
+        "zh": "一条短裤是 το σορτς，多条短裤是 τα σορτς。冠词变了，σορτς 本身保持原样。"
+      }
+    },
+    {
+      "id": "dec07-outer-jacket",
+      "collection": "words-nouns",
+      "greek": "μπουφάν",
+      "prompt": {
+        "en": "Jacket (outerwear)",
+        "ru": "Куртка",
+        "zh": "夹克／短外套"
+      },
+      "pronunciation": {
+        "en": "bu-FAN",
+        "ru": "бу-ФАН",
+        "zh": "bu-FAN"
+      },
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "το μπουφάν",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-coat",
+      "collection": "words-nouns",
+      "greek": "παλτό",
+      "prompt": {
+        "en": "Coat / overcoat",
+        "ru": "Пальто",
+        "zh": "大衣"
+      },
+      "pronunciation": {
+        "en": "pal-TO",
+        "ru": "пал-ТО",
+        "zh": "pal-TO"
+      },
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "το παλτό",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-scarf",
+      "collection": "words-nouns",
+      "greek": "κασκόλ",
+      "prompt": {
+        "en": "Scarf (for warmth)",
+        "ru": "Тёплый шарф",
+        "zh": "保暖围巾"
+      },
+      "pronunciation": {
+        "en": "kas-KOL",
+        "ru": "кас-КОЛ",
+        "zh": "kas-KOL"
+      },
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "το κασκόλ",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-tights",
+      "collection": "words-nouns",
+      "greek": "καλσόν",
+      "prompt": {
+        "en": "Tights / pantyhose",
+        "ru": "Колготки",
+        "zh": "连裤袜"
+      },
+      "pronunciation": {
+        "en": "kal-SON",
+        "ru": "кал-СОН",
+        "zh": "kal-SON"
+      },
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "το καλσόν",
+      "labels": [
+        "noun"
+      ],
+      "explanation": {
+        "en": "One pair of tights is το καλσόν. For several pairs, use τα καλσόν. The article changes and καλσόν stays the same.",
+        "ru": "Το καλσόν — одни колготки, τα καλσόν — несколько пар. Число видно по артиклю, а καλσόν сохраняет ту же форму.",
+        "zh": "一条连裤袜是 το καλσόν，多条连裤袜是 τα καλσόν。冠词随数量变化，καλσόν 本身保持原样。"
+      }
+    },
+    {
+      "id": "dec07-accessory",
+      "collection": "words-nouns",
+      "greek": "αξεσουάρ",
+      "prompt": {
+        "en": "Accessory",
+        "ru": "Аксессуар",
+        "zh": "配饰"
+      },
+      "pronunciation": {
+        "en": "a-kse-su-AR",
+        "ru": "а-ксэ-су-АР",
+        "zh": "a-kse-su-AR"
+      },
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "το αξεσουάρ",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-price",
+      "collection": "words-nouns",
+      "greek": "τιμή",
+      "prompt": {
+        "en": "Price",
+        "ru": "Цена",
+        "zh": "价格"
+      },
+      "pronunciation": {
+        "en": "ti-MI",
+        "ru": "ти-МИ",
+        "zh": "ti-MI"
+      },
+      "themes": [
+        "home"
+      ],
+      "answerDisplay": "η τιμή",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-noise",
+      "collection": "words-nouns",
+      "greek": "θόρυβος",
+      "prompt": {
+        "en": "Noise",
+        "ru": "Шум",
+        "zh": "噪声"
+      },
+      "pronunciation": {
+        "en": "THO-ri-vos",
+        "ru": "ФО-ри-вос",
+        "zh": "THO-ri-vos"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "answerDisplay": "ο θόρυβος",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-veranda",
+      "collection": "words-nouns",
+      "greek": "βεράντα",
+      "prompt": {
+        "en": "Veranda / terrace",
+        "ru": "Веранда / терраса",
+        "zh": "露台／有顶门廊"
+      },
+      "pronunciation": {
+        "en": "ve-RAN-da",
+        "ru": "вэ-РАН-да",
+        "zh": "ve-RAN-da"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "answerDisplay": "η βεράντα",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-depth",
+      "collection": "words-nouns",
+      "greek": "βάθος",
+      "prompt": {
+        "en": "Depth",
+        "ru": "Глубина",
+        "zh": "深度"
+      },
+      "pronunciation": {
+        "en": "VA-thos",
+        "ru": "ВА-фос",
+        "zh": "VA-thos"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "answerDisplay": "το βάθος",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-glance",
+      "collection": "words-nouns",
+      "greek": "ματιά",
+      "prompt": {
+        "en": "Glance",
+        "ru": "Быстрый взгляд",
+        "zh": "一瞥"
+      },
+      "pronunciation": {
+        "en": "ma-TYA",
+        "ru": "ма-ТЬЯ",
+        "zh": "ma-TYA"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "answerDisplay": "η ματιά",
+      "labels": [
+        "noun"
+      ],
+      "explanation": {
+        "en": "A useful expression is ρίχνω μια ματιά (I take a quick look). Ρίχνω means “I throw” and ματιά means “glance.”",
+        "ru": "Ρίχνω μια ματιά — «бросаю взгляд». По отдельности ρίχνω значит «бросаю», а ματιά — «взгляд».",
+        "zh": "Ρίχνω μια ματιά 是“扫一眼”。Ρίχνω 本义是“我扔”，ματιά 是“一瞥”，合起来就像“投去一瞥”。"
+      }
+    },
+    {
+      "id": "dec07-new-year",
+      "collection": "words-nouns",
+      "greek": "Πρωτοχρονιά",
+      "prompt": {
+        "en": "New Year’s Day",
+        "ru": "Новый год (1 января)",
+        "zh": "元旦"
+      },
+      "pronunciation": {
+        "en": "pro-to-hro-NYA",
+        "ru": "про-то-хро-НЬЯ",
+        "zh": "pro-to-hro-NYA"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "answerDisplay": "η Πρωτοχρονιά",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-reading",
+      "collection": "words-nouns",
+      "greek": "διάβασμα",
+      "prompt": {
+        "en": "Reading / studying (noun)",
+        "ru": "Чтение / подготовка к занятиям",
+        "zh": "阅读／看书学习"
+      },
+      "pronunciation": {
+        "en": "DHYA-va-zma",
+        "ru": "ДЬЯ-ва-зма",
+        "zh": "DHYA-va-zma"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "answerDisplay": "το διάβασμα",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-drums",
+      "collection": "words-nouns",
+      "greek": "ντραμς",
+      "prompt": {
+        "en": "Drum kit",
+        "ru": "Ударная установка",
+        "zh": "架子鼓"
+      },
+      "pronunciation": {
+        "en": "drams",
+        "ru": "драмс",
+        "zh": "drams"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "answerDisplay": "τα ντραμς",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-rock",
+      "collection": "words-nouns",
+      "greek": "ροκ",
+      "prompt": {
+        "en": "Rock music",
+        "ru": "Рок (музыка)",
+        "zh": "摇滚乐"
+      },
+      "pronunciation": {
+        "en": "rok",
+        "ru": "рок",
+        "zh": "rok"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "answerDisplay": "το ροκ",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-band",
+      "collection": "words-nouns",
+      "greek": "μπάντα",
+      "prompt": {
+        "en": "Band (music group)",
+        "ru": "Музыкальная группа",
+        "zh": "乐队"
+      },
+      "pronunciation": {
+        "en": "BAN-da",
+        "ru": "БАН-да",
+        "zh": "BAN-da"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "answerDisplay": "η μπάντα",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-clinic",
+      "collection": "words-nouns",
+      "greek": "κλινική",
+      "prompt": {
+        "en": "Clinic",
+        "ru": "Клиника",
+        "zh": "诊所／医院科室"
+      },
+      "pronunciation": {
+        "en": "kli-ni-KI",
+        "ru": "кли-ни-КИ",
+        "zh": "kli-ni-KI"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "answerDisplay": "η κλινική",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-record",
+      "collection": "words-nouns",
+      "greek": "δίσκος",
+      "prompt": {
+        "en": "Record (a disc for playing music)",
+        "ru": "Грампластинка",
+        "zh": "唱片"
+      },
+      "pronunciation": {
+        "en": "DHI-skos",
+        "ru": "ДИ-скос",
+        "zh": "DHI-skos"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "answerDisplay": "ο δίσκος",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-love",
+      "collection": "words-nouns",
+      "greek": "αγάπη",
+      "prompt": {
+        "en": "Love (noun)",
+        "ru": "Любовь",
+        "zh": "爱（名词）"
+      },
+      "pronunciation": {
+        "en": "a-GHA-pi",
+        "ru": "а-ГА-пи",
+        "zh": "a-GHA-pi"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "answerDisplay": "η αγάπη",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-psychology",
+      "collection": "words-nouns",
+      "greek": "ψυχολογία",
+      "prompt": {
+        "en": "Psychology",
+        "ru": "Психология",
+        "zh": "心理学"
+      },
+      "pronunciation": {
+        "en": "psi-ho-lo-GHI-a",
+        "ru": "пси-хо-ло-ГИ-а",
+        "zh": "psi-ho-lo-GHI-a"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "answerDisplay": "η ψυχολογία",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-talent",
+      "collection": "words-nouns",
+      "greek": "ταλέντο",
+      "prompt": {
+        "en": "Talent",
+        "ru": "Талант",
+        "zh": "才华／天赋"
+      },
+      "pronunciation": {
+        "en": "ta-LEN-do",
+        "ru": "та-ЛЭН-до",
+        "zh": "ta-LEN-do"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "answerDisplay": "το ταλέντο",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-adventure",
+      "collection": "words-nouns",
+      "greek": "περιπέτεια",
+      "prompt": {
+        "en": "Adventure",
+        "ru": "Приключение",
+        "zh": "冒险经历"
+      },
+      "pronunciation": {
+        "en": "pe-ri-PE-ti-a",
+        "ru": "пэ-ри-ПЭ-ти-а",
+        "zh": "pe-ri-PE-ti-a"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "answerDisplay": "η περιπέτεια",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-pane",
+      "collection": "words-nouns",
+      "greek": "τζάμι",
+      "prompt": {
+        "en": "Window glass / pane of glass",
+        "ru": "Оконное стекло",
+        "zh": "窗玻璃"
+      },
+      "pronunciation": {
+        "en": "DZA-mi",
+        "ru": "ДЗА-ми",
+        "zh": "DZA-mi"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "answerDisplay": "το τζάμι",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-jazz",
+      "collection": "words-nouns",
+      "greek": "τζαζ",
+      "prompt": {
+        "en": "Jazz",
+        "ru": "Джаз",
+        "zh": "爵士乐"
+      },
+      "pronunciation": {
+        "en": "dzaz",
+        "ru": "дзаз",
+        "zh": "dzaz"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "answerDisplay": "η τζαζ",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-circus",
+      "collection": "words-nouns",
+      "greek": "τσίρκο",
+      "prompt": {
+        "en": "Circus",
+        "ru": "Цирк",
+        "zh": "马戏团"
+      },
+      "pronunciation": {
+        "en": "TSIR-ko",
+        "ru": "ЦИР-ко",
+        "zh": "TSIR-ko"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "answerDisplay": "το τσίρκο",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-cup",
+      "collection": "words-nouns",
+      "greek": "φλιτζάνι",
+      "prompt": {
+        "en": "Cup (for tea or coffee)",
+        "ru": "Чашка (для чая или кофе)",
+        "zh": "茶杯／咖啡杯"
+      },
+      "pronunciation": {
+        "en": "fli-DZA-ni",
+        "ru": "фли-ДЗА-ни",
+        "zh": "fli-DZA-ni"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "answerDisplay": "το φλιτζάνι",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-suitcase",
+      "collection": "words-nouns",
+      "greek": "βαλίτσα",
+      "prompt": {
+        "en": "Suitcase",
+        "ru": "Чемодан",
+        "zh": "行李箱"
+      },
+      "pronunciation": {
+        "en": "va-LI-tsa",
+        "ru": "ва-ЛИ-ца",
+        "zh": "va-LI-tsa"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "answerDisplay": "η βαλίτσα",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-list",
+      "collection": "words-nouns",
+      "greek": "λίστα",
+      "prompt": {
+        "en": "List",
+        "ru": "Список",
+        "zh": "清单"
+      },
+      "pronunciation": {
+        "en": "LI-sta",
+        "ru": "ЛИ-ста",
+        "zh": "LI-sta"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "answerDisplay": "η λίστα",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-camping",
+      "collection": "words-nouns",
+      "greek": "κάμπινγκ",
+      "prompt": {
+        "en": "Camping",
+        "ru": "Отдых с палаткой",
+        "zh": "露营"
+      },
+      "pronunciation": {
+        "en": "KAM-bing",
+        "ru": "КАМ-бинг",
+        "zh": "KAM-bing"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "answerDisplay": "το κάμπινγκ",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-wine",
+      "collection": "words-nouns",
+      "greek": "κρασί",
+      "prompt": {
+        "en": "Wine",
+        "ru": "Вино",
+        "zh": "葡萄酒"
+      },
+      "pronunciation": {
+        "en": "kra-SI",
+        "ru": "кра-СИ",
+        "zh": "kra-SI"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "answerDisplay": "το κρασί",
+      "labels": [
+        "noun"
+      ]
+    },
+    {
+      "id": "dec07-specialist",
+      "collection": "words-nouns",
+      "greek": "ειδικός",
+      "prompt": {
+        "en": "Expert / specialist",
+        "ru": "Специалист / эксперт",
+        "zh": "专家"
+      },
+      "pronunciation": {
+        "en": "i-dhi-KOS",
+        "ru": "и-ди-КОС",
+        "zh": "i-dhi-KOS"
+      },
+      "themes": [
+        "people"
+      ],
+      "answerDisplay": "ο ειδικός / η ειδικός",
+      "labels": [
+        "noun"
+      ],
+      "wordGroup": "dec07-specialist",
+      "forms": [
+        {
+          "greek": "ειδικός",
+          "answerDisplay": "ο ειδικός",
+          "pronunciation": {
+            "en": "i-dhi-KOS",
+            "ru": "и-ди-КОС",
+            "zh": "i-dhi-KOS"
+          }
+        },
+        {
+          "greek": "ειδικός",
+          "answerDisplay": "η ειδικός",
+          "pronunciation": {
+            "en": "i-dhi-KOS",
+            "ru": "и-ди-КОС",
+            "zh": "i-dhi-KOS"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dec07-psychologist",
+      "collection": "words-nouns",
+      "greek": "ψυχολόγος",
+      "prompt": {
+        "en": "Psychologist",
+        "ru": "Психолог",
+        "zh": "心理学家／心理咨询师"
+      },
+      "pronunciation": {
+        "en": "psi-ho-LO-ghos",
+        "ru": "пси-хо-ЛО-гос",
+        "zh": "psi-ho-LO-ghos"
+      },
+      "themes": [
+        "people"
+      ],
+      "answerDisplay": "ο ψυχολόγος / η ψυχολόγος",
+      "labels": [
+        "noun"
+      ],
+      "wordGroup": "dec07-psychologist",
+      "forms": [
+        {
+          "greek": "ψυχολόγος",
+          "answerDisplay": "ο ψυχολόγος",
+          "pronunciation": {
+            "en": "psi-ho-LO-ghos",
+            "ru": "пси-хо-ЛО-гос",
+            "zh": "psi-ho-LO-ghos"
+          }
+        },
+        {
+          "greek": "ψυχολόγος",
+          "answerDisplay": "η ψυχολόγος",
+          "pronunciation": {
+            "en": "psi-ho-LO-ghos",
+            "ru": "пси-хо-ЛО-гос",
+            "zh": "psi-ho-LO-ghos"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dec07-female-customer",
+      "collection": "words-nouns",
+      "greek": "πελάτισσα",
+      "prompt": {
+        "en": "Customer / client",
+        "ru": "Клиент / покупатель",
+        "zh": "顾客"
+      },
+      "pronunciation": {
+        "en": "pe-LA-ti-sa",
+        "ru": "пэ-ЛА-ти-са",
+        "zh": "pe-LA-ti-sa"
+      },
+      "themes": [
+        "people"
+      ],
+      "answerDisplay": "η πελάτισσα",
+      "labels": [
+        "noun"
+      ],
+      "wordGroup": "customer"
+    },
+    {
+      "id": "dec07-sit",
+      "collection": "words-verbs",
+      "greek": "κάθομαι",
+      "prompt": {
+        "en": "I sit / am sitting",
+        "ru": "Сижу",
+        "zh": "我坐着"
+      },
+      "pronunciation": {
+        "en": "KA-tho-me",
+        "ru": "КА-фо-мэ",
+        "zh": "KA-tho-me"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "labels": [
+        "verb"
+      ]
+    },
+    {
+      "id": "dec07-remember",
+      "collection": "words-verbs",
+      "greek": "θυμάμαι",
+      "prompt": {
+        "en": "I remember",
+        "ru": "Помню",
+        "zh": "我记得"
+      },
+      "pronunciation": {
+        "en": "thi-MA-me",
+        "ru": "фи-МА-мэ",
+        "zh": "thi-MA-me"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "labels": [
+        "verb"
+      ]
+    },
+    {
+      "id": "dec07-get-tired",
+      "collection": "words-verbs",
+      "greek": "κουράζομαι",
+      "prompt": {
+        "en": "I get tired",
+        "ru": "Устаю",
+        "zh": "我感到疲倦"
+      },
+      "pronunciation": {
+        "en": "ku-RA-zo-me",
+        "ru": "ку-РА-зо-мэ",
+        "zh": "ku-RA-zo-me"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "labels": [
+        "verb"
+      ]
+    },
+    {
+      "id": "dec07-rest",
+      "collection": "words-verbs",
+      "greek": "ξεκουράζομαι",
+      "prompt": {
+        "en": "I rest",
+        "ru": "Отдыхаю",
+        "zh": "我休息"
+      },
+      "pronunciation": {
+        "en": "kse-ku-RA-zo-me",
+        "ru": "ксэ-ку-РА-зо-мэ",
+        "zh": "kse-ku-RA-zo-me"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "labels": [
+        "verb"
+      ]
+    },
+    {
+      "id": "dec07-stand",
+      "collection": "words-verbs",
+      "greek": "στέκομαι",
+      "prompt": {
+        "en": "I stand / am standing",
+        "ru": "Стою",
+        "zh": "我站着"
+      },
+      "pronunciation": {
+        "en": "STE-ko-me",
+        "ru": "СТЭ-ко-мэ",
+        "zh": "STE-ko-me"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "labels": [
+        "verb"
+      ]
+    },
+    {
+      "id": "dec07-get-up",
+      "collection": "words-verbs",
+      "greek": "σηκώνομαι",
+      "prompt": {
+        "en": "I get up",
+        "ru": "Встаю",
+        "zh": "我起身／起床"
+      },
+      "pronunciation": {
+        "en": "si-KO-no-me",
+        "ru": "си-КО-но-мэ",
+        "zh": "si-KO-no-me"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "labels": [
+        "verb"
+      ]
+    },
+    {
+      "id": "dec07-hurry",
+      "collection": "words-verbs",
+      "greek": "βιάζομαι",
+      "prompt": {
+        "en": "I am in a hurry",
+        "ru": "Спешу",
+        "zh": "我赶时间"
+      },
+      "pronunciation": {
+        "en": "VYA-zo-me",
+        "ru": "ВЬЯ-зо-мэ",
+        "zh": "VYA-zo-me"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "labels": [
+        "verb"
+      ]
+    },
+    {
+      "id": "dec07-become",
+      "collection": "words-verbs",
+      "greek": "γίνομαι",
+      "prompt": {
+        "en": "I become",
+        "ru": "Становлюсь",
+        "zh": "我变成／成为"
+      },
+      "pronunciation": {
+        "en": "YI-no-me",
+        "ru": "ЙИ-но-мэ",
+        "zh": "YI-no-me"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "labels": [
+        "verb"
+      ],
+      "explanation": {
+        "ru": "Γίνομαι значит «становлюсь». Когда речь о событии, γίνεται может означать «происходит». Например, Τι γίνεται εδώ; — «Что здесь происходит?».",
+        "en": "Γίνομαι means “I become.” For an event, Τι γίνεται εδώ; means “What’s going on here?”",
+        "zh": "Γίνομαι 是“我变成／成为”。说事情时，Τι γίνεται εδώ; 是“这里发生什么事了？”。"
+      }
+    },
+    {
+      "id": "dec07-fear",
+      "collection": "words-verbs",
+      "greek": "φοβάμαι",
+      "prompt": {
+        "en": "I am afraid",
+        "ru": "Боюсь",
+        "zh": "我害怕"
+      },
+      "pronunciation": {
+        "en": "fo-VA-me",
+        "ru": "фо-ВА-мэ",
+        "zh": "fo-VA-me"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "labels": [
+        "verb"
+      ]
+    },
+    {
+      "id": "dec07-regret",
+      "collection": "words-verbs",
+      "greek": "λυπάμαι",
+      "prompt": {
+        "en": "I am sorry / I feel sad",
+        "ru": "Сожалею / мне грустно",
+        "zh": "我感到难过／遗憾"
+      },
+      "pronunciation": {
+        "en": "li-PA-me",
+        "ru": "ли-ПА-мэ",
+        "zh": "li-PA-me"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "labels": [
+        "verb"
+      ]
+    },
+    {
+      "id": "dec07-marry",
+      "collection": "words-verbs",
+      "greek": "παντρεύομαι",
+      "prompt": {
+        "en": "I am getting married",
+        "ru": "Женюсь / выхожу замуж",
+        "zh": "我结婚"
+      },
+      "pronunciation": {
+        "en": "pan-DRE-vo-me",
+        "ru": "пан-ДРЭ-во-мэ",
+        "zh": "pan-DRE-vo-me"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "labels": [
+        "verb"
+      ]
+    },
+    {
+      "id": "dec07-throw",
+      "collection": "words-verbs",
+      "greek": "ρίχνω",
+      "prompt": {
+        "en": "I throw",
+        "ru": "Бросаю",
+        "zh": "我扔"
+      },
+      "pronunciation": {
+        "en": "RI-hno",
+        "ru": "РИ-хно",
+        "zh": "RI-hno"
+      },
+      "themes": [
+        "conversation",
+        "verbA"
+      ],
+      "labels": [
+        "verb"
+      ]
+    },
+    {
+      "id": "dec07-combine",
+      "collection": "words-verbs",
+      "greek": "συνδυάζω",
+      "prompt": {
+        "en": "I combine / put things together",
+        "ru": "Сочетаю",
+        "zh": "我组合／搭配"
+      },
+      "pronunciation": {
+        "en": "sin-dhi-A-zo",
+        "ru": "син-ди-А-зо",
+        "zh": "sin-dhi-A-zo"
+      },
+      "themes": [
+        "conversation",
+        "verbA"
+      ],
+      "labels": [
+        "verb"
+      ]
+    },
+    {
+      "id": "dec07-plan",
+      "collection": "words-verbs",
+      "greek": "προγραμματίζω",
+      "prompt": {
+        "en": "I plan / schedule",
+        "ru": "Планирую",
+        "zh": "我计划／安排"
+      },
+      "pronunciation": {
+        "en": "pro-ghra-ma-TI-zo",
+        "ru": "про-гра-ма-ТИ-зо",
+        "zh": "pro-ghra-ma-TI-zo"
+      },
+      "themes": [
+        "conversation",
+        "verbA"
+      ],
+      "labels": [
+        "verb"
+      ]
+    },
+    {
+      "id": "dec07-inside",
+      "collection": "words-adverbs",
+      "greek": "μέσα",
+      "prompt": {
+        "en": "Inside",
+        "ru": "Внутри",
+        "zh": "在里面"
+      },
+      "pronunciation": {
+        "en": "ME-sa",
+        "ru": "МЭ-са",
+        "zh": "ME-sa"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "labels": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "dec07-immediately",
+      "collection": "words-adverbs",
+      "greek": "αμέσως",
+      "prompt": {
+        "en": "Immediately / right away",
+        "ru": "Сразу же",
+        "zh": "立刻"
+      },
+      "pronunciation": {
+        "en": "a-ME-sos",
+        "ru": "а-МЭ-сос",
+        "zh": "a-ME-sos"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "labels": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "dec07-probably",
+      "collection": "words-adverbs",
+      "greek": "μάλλον",
+      "prompt": {
+        "en": "Probably / most likely",
+        "ru": "Скорее всего",
+        "zh": "大概／多半"
+      },
+      "pronunciation": {
+        "en": "MA-lon",
+        "ru": "МА-лон",
+        "zh": "MA-lon"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "labels": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "dec07-elsewhere",
+      "collection": "words-adverbs",
+      "greek": "αλλού",
+      "prompt": {
+        "en": "Elsewhere",
+        "ru": "Где-то ещё / куда-то ещё",
+        "zh": "在别处／去别处"
+      },
+      "pronunciation": {
+        "en": "a-LU",
+        "ru": "а-ЛУ",
+        "zh": "a-LU"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "labels": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "dec07-simply",
+      "collection": "words-adverbs",
+      "greek": "απλά",
+      "prompt": {
+        "en": "Simply / plainly",
+        "ru": "Просто / без затей",
+        "zh": "简单地／朴素地"
+      },
+      "pronunciation": {
+        "en": "a-PLA",
+        "ru": "а-ПЛА",
+        "zh": "a-PLA"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "labels": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "dec07-carefully",
+      "collection": "words-adverbs",
+      "greek": "προσεκτικά",
+      "prompt": {
+        "en": "Carefully / attentively",
+        "ru": "Внимательно / осторожно",
+        "zh": "仔细地／小心地"
+      },
+      "pronunciation": {
+        "en": "pro-se-kti-KA",
+        "ru": "про-сэ-кти-КА",
+        "zh": "pro-se-kti-KA"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "labels": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "dec07-therefore",
+      "collection": "words-connectors",
+      "greek": "άρα",
+      "prompt": {
+        "en": "Therefore / so (a conclusion)",
+        "ru": "Следовательно / значит",
+        "zh": "所以／因此（引出结论）"
+      },
+      "pronunciation": {
+        "en": "A-ra",
+        "ru": "А-ра",
+        "zh": "A-ra"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "labels": [
+        "conjunction"
+      ],
+      "contextExample": {
+        "en": "Σκέφτομαι, ___ υπάρχω. — I think, therefore I am.",
+        "ru": "Σκέφτομαι, ___ υπάρχω. — Мыслю, следовательно, существую.",
+        "zh": "Σκέφτομαι, ___ υπάρχω. — 我思故我在。"
+      },
+      "explanation": {
+        "en": "Άρα introduces a conclusion, as “therefore” does in Σκέφτομαι, άρα υπάρχω (I think, therefore I am).",
+        "ru": "Άρα вводит вывод, как «следовательно» в Σκέφτομαι, άρα υπάρχω («Мыслю, следовательно, существую»).",
+        "zh": "Άρα 相当于“所以／因此”，用于引出推论。Σκέφτομαι, άρα υπάρχω 就是“我思故我在”。"
+      }
+    },
+    {
+      "id": "dec07-however",
+      "collection": "words-connectors",
+      "greek": "όμως",
+      "prompt": {
+        "en": "However / though",
+        "ru": "Однако / но",
+        "zh": "不过／可是"
+      },
+      "pronunciation": {
+        "en": "O-mos",
+        "ru": "О-мос",
+        "zh": "O-mos"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "labels": [
+        "conjunction"
+      ],
+      "contextExample": {
+        "en": "Θέλω να έρθω, δεν μπορώ ___. — I want to come. I can’t, though.",
+        "ru": "Θέλω να έρθω, δεν μπορώ ___. — Хочу прийти, но всё-таки не могу.",
+        "zh": "Θέλω να έρθω, δεν μπορώ ___. — 我想来，不过来不了。"
+      },
+      "explanation": {
+        "en": "Όμως introduces a contrast, like “however” or “though.” In Δεν μπορώ όμως (I can’t, though), it comes after the verb.",
+        "ru": "Όμως выражает противопоставление, как «однако». В δεν μπορώ όμως («однако не могу») оно стоит после глагола.",
+        "zh": "Όμως 表示转折，相当于“不过”。希腊语可把它放在动词后面，如 Δεν μπορώ όμως（不过我不能）。"
+      }
+    },
+    {
+      "id": "dec07-dark",
+      "collection": "words-adjectives",
+      "greek": "σκούρος",
+      "prompt": {
+        "en": "Dark (shade)",
+        "ru": "Тёмный (об оттенке)",
+        "zh": "深色的"
+      },
+      "pronunciation": {
+        "en": "SKU-ros",
+        "ru": "СКУ-рос",
+        "zh": "SKU-ros"
+      },
+      "themes": [
+        "home"
+      ],
+      "labels": [
+        "adjective"
+      ],
+      "acceptedAnswers": [
+        "σκούρα",
+        "σκούρο"
+      ]
+    },
+    {
+      "id": "dec07-light",
+      "collection": "words-adjectives",
+      "greek": "ανοιχτός",
+      "prompt": {
+        "en": "Light (in colour) / open",
+        "ru": "Светлый (об оттенке) / открытый",
+        "zh": "浅色的／打开的"
+      },
+      "pronunciation": {
+        "en": "a-nih-TOS",
+        "ru": "а-них-ТОС",
+        "zh": "a-nih-TOS"
+      },
+      "themes": [
+        "home"
+      ],
+      "labels": [
+        "adjective"
+      ],
+      "acceptedAnswers": [
+        "ανοιχτή",
+        "ανοιχτό",
+        "ανοικτή",
+        "ανοικτό"
+      ],
+      "alternatives": [
+        "ανοικτός"
+      ]
+    },
+    {
+      "id": "dec07-gray",
+      "collection": "words-adjectives",
+      "greek": "γκρίζος",
+      "prompt": {
+        "en": "Grey / gray",
+        "ru": "Серый",
+        "zh": "灰色的"
+      },
+      "pronunciation": {
+        "en": "GRI-zos",
+        "ru": "ГРИ-зос",
+        "zh": "GRI-zos"
+      },
+      "themes": [
+        "home"
+      ],
+      "labels": [
+        "adjective"
+      ],
+      "acceptedAnswers": [
+        "γκρίζα",
+        "γκρίζο"
+      ],
+      "alternatives": [
+        "γκρι"
+      ]
+    },
+    {
+      "id": "dec07-perfect",
+      "collection": "words-adjectives",
+      "greek": "τέλειος",
+      "prompt": {
+        "en": "Perfect / excellent",
+        "ru": "Идеальный / отличный",
+        "zh": "完美的／极好的"
+      },
+      "pronunciation": {
+        "en": "TE-li-os",
+        "ru": "ТЭ-ли-ос",
+        "zh": "TE-li-os"
+      },
+      "themes": [
+        "home"
+      ],
+      "labels": [
+        "adjective"
+      ],
+      "acceptedAnswers": [
+        "τέλεια",
+        "τέλειο"
+      ]
+    },
+    {
+      "id": "dec07-awful",
+      "collection": "words-adjectives",
+      "greek": "απαίσιος",
+      "prompt": {
+        "en": "Awful",
+        "ru": "Ужасный",
+        "zh": "糟糕透顶的"
+      },
+      "pronunciation": {
+        "en": "a-PE-si-os",
+        "ru": "а-ПЭ-си-ос",
+        "zh": "a-PE-si-os"
+      },
+      "themes": [
+        "home"
+      ],
+      "labels": [
+        "adjective"
+      ],
+      "acceptedAnswers": [
+        "απαίσια",
+        "απαίσιο"
+      ]
+    },
+    {
+      "id": "dec07-sporty",
+      "collection": "words-adjectives",
+      "greek": "αθλητικός",
+      "prompt": {
+        "en": "Athletic / sports-related",
+        "ru": "Спортивный",
+        "zh": "运动的／爱运动的"
+      },
+      "pronunciation": {
+        "en": "a-thli-ti-KOS",
+        "ru": "а-фли-ти-КОС",
+        "zh": "a-thli-ti-KOS"
+      },
+      "themes": [
+        "home"
+      ],
+      "labels": [
+        "adjective"
+      ],
+      "acceptedAnswers": [
+        "αθλητική",
+        "αθλητικό"
+      ]
+    },
+    {
+      "id": "dec07-arabic",
+      "collection": "words-adjectives",
+      "greek": "αραβικός",
+      "prompt": {
+        "en": "Arab / Arabic (adjective)",
+        "ru": "Арабский (прилагательное)",
+        "zh": "阿拉伯的（形容词）"
+      },
+      "pronunciation": {
+        "en": "a-ra-vi-KOS",
+        "ru": "а-ра-ви-КОС",
+        "zh": "a-ra-vi-KOS"
+      },
+      "themes": [
+        "home"
+      ],
+      "labels": [
+        "adjective"
+      ],
+      "acceptedAnswers": [
+        "αραβική",
+        "αραβικό"
+      ]
+    },
+    {
+      "id": "dec07-tourist-adjective",
+      "collection": "words-adjectives",
+      "greek": "τουριστικός",
+      "prompt": {
+        "en": "Tourist / tourism-related (describing something)",
+        "ru": "Туристический",
+        "zh": "旅游的"
+      },
+      "pronunciation": {
+        "en": "tu-ri-sti-KOS",
+        "ru": "ту-ри-сти-КОС",
+        "zh": "tu-ri-sti-KOS"
+      },
+      "themes": [
+        "home"
+      ],
+      "labels": [
+        "adjective"
+      ],
+      "acceptedAnswers": [
+        "τουριστική",
+        "τουριστικό"
+      ]
+    },
+    {
+      "id": "dec07-orange-colour",
+      "collection": "words-adjectives",
+      "greek": "πορτοκαλί",
+      "prompt": {
+        "en": "Orange (colour)",
+        "ru": "Оранжевый",
+        "zh": "橙色的"
+      },
+      "pronunciation": {
+        "en": "por-to-ka-LI",
+        "ru": "пор-то-ка-ЛИ",
+        "zh": "por-to-ka-LI"
+      },
+      "themes": [
+        "home"
+      ],
+      "labels": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "dec07-blue",
+      "collection": "words-adjectives",
+      "greek": "μπλε",
+      "prompt": {
+        "en": "Blue",
+        "ru": "Синий",
+        "zh": "蓝色的"
+      },
+      "pronunciation": {
+        "en": "ble",
+        "ru": "блэ",
+        "zh": "ble"
+      },
+      "themes": [
+        "home"
+      ],
+      "labels": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "dec07-brown",
+      "collection": "words-adjectives",
+      "greek": "καφέ",
+      "prompt": {
+        "en": "Brown (colour)",
+        "ru": "Коричневый",
+        "zh": "棕色的"
+      },
+      "pronunciation": {
+        "en": "ka-FE",
+        "ru": "ка-ФЭ",
+        "zh": "ka-FE"
+      },
+      "themes": [
+        "home"
+      ],
+      "labels": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "dec07-purple",
+      "collection": "words-adjectives",
+      "greek": "μοβ",
+      "prompt": {
+        "en": "Purple",
+        "ru": "Фиолетовый",
+        "zh": "紫色的"
+      },
+      "pronunciation": {
+        "en": "mov",
+        "ru": "мов",
+        "zh": "mov"
+      },
+      "themes": [
+        "home"
+      ],
+      "labels": [
+        "adjective"
+      ],
+      "alternatives": [
+        "μωβ"
+      ]
+    },
+    {
+      "id": "dec07-pink",
+      "collection": "words-adjectives",
+      "greek": "ροζ",
+      "prompt": {
+        "en": "Pink",
+        "ru": "Розовый",
+        "zh": "粉色的"
+      },
+      "pronunciation": {
+        "en": "roz",
+        "ru": "роз",
+        "zh": "roz"
+      },
+      "themes": [
+        "home"
+      ],
+      "labels": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "dec07-both",
+      "collection": "phrases-everyday",
+      "greek": "Και οι δύο.",
+      "prompt": {
+        "en": "Both of them. (two men or a mixed pair)",
+        "ru": "Оба. (о двух мужчинах или о мужчине и женщине)",
+        "zh": "他俩都。（两名男性或一男一女）"
+      },
+      "pronunciation": {
+        "en": "ke i DHI-o",
+        "ru": "кэ и ДИ-о",
+        "zh": "ke i DHI-o"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "acceptedAnswers": [
+        "Και οι δυο."
+      ]
+    },
+    {
+      "id": "dec07-suits-me",
+      "collection": "phrases-everyday",
+      "greek": "Μου πάει.",
+      "prompt": {
+        "en": "It looks good on me. (clothes)",
+        "ru": "Мне идёт. (об одежде)",
+        "zh": "这件衣服很衬我。"
+      },
+      "pronunciation": {
+        "en": "mu PA-i",
+        "ru": "му ПА-и",
+        "zh": "mu PA-i"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "explanation": {
+        "en": "Μου πάει is about how it looks on me. Μου κάνει is about whether it fits.",
+        "ru": "Μου πάει значит «мне идёт». Если подходит размер, говорят μου κάνει («мне по размеру»).",
+        "zh": "Μου πάει 是“这件衣服很衬我”，说的是穿起来好不好看。Μου κάνει 是“我穿着合身”，说的是尺码是否合适。"
+      },
+      "acceptedAnswers": [
+        "Μου ταιριάζει.",
+        "Μου πηγαίνει."
+      ]
+    },
+    {
+      "id": "dec07-looks-good",
+      "collection": "phrases-everyday",
+      "greek": "Σου πάει πολύ.",
+      "prompt": {
+        "en": "It looks really good on you. (clothes, informal singular)",
+        "ru": "Тебе очень идёт. (об одежде)",
+        "zh": "这件衣服很衬你。（对一人，非正式）"
+      },
+      "pronunciation": {
+        "en": "su PA-i po-LI",
+        "ru": "су ПА-и по-ЛИ",
+        "zh": "su PA-i po-LI"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "acceptedAnswers": [
+        "Σου ταιριάζει πολύ.",
+        "Σου πηγαίνει πολύ."
+      ]
+    },
+    {
+      "id": "dec07-look",
+      "collection": "phrases-everyday",
+      "greek": "Ρίχνω μια ματιά.",
+      "prompt": {
+        "en": "I take a quick look. (use the expression with “glance”)",
+        "ru": "Бросаю взгляд.",
+        "zh": "我扫一眼。（用“投去一瞥”的说法）"
+      },
+      "pronunciation": {
+        "en": "RI-hno mia ma-TYA",
+        "ru": "РИ-хно мья ма-ТЬЯ",
+        "zh": "RI-hno mia ma-TYA"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "acceptedAnswers": [
+        "Ρίχνω μία ματιά."
+      ]
+    },
+    {
+      "id": "dec07-size",
+      "collection": "phrases-everyday",
+      "greek": "Το έχετε στο νούμερό μου;",
+      "prompt": {
+        "en": "Do you have it in my size? (polite)",
+        "ru": "У вас есть такая вещь моего размера?",
+        "zh": "请问这款有我的尺码吗？"
+      },
+      "pronunciation": {
+        "en": "to E-he-te sto NU-me-RO mu",
+        "ru": "то Э-хэ-тэ сто НУ-мэ-РО му",
+        "zh": "to E-he-te sto NU-me-RO mu"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "acceptedAnswers": [
+        "Το έχετε στο μέγεθός μου;"
+      ]
+    },
+    {
+      "id": "dec07-fitting-at-back",
+      "collection": "phrases-everyday",
+      "greek": "Το δοκιμαστήριο είναι στο βάθος.",
+      "prompt": {
+        "en": "The fitting room is at the back.",
+        "ru": "Примерочная в глубине магазина.",
+        "zh": "试衣间在店里最里面。"
+      },
+      "pronunciation": {
+        "en": "to dho-ki-ma-STI-ri-o I-ne sto VA-thos",
+        "ru": "то до-ки-ма-СТИ-ри-о И-нэ сто ВА-фос",
+        "zh": "to dho-ki-ma-STI-ri-o I-ne sto VA-thos"
+      },
+      "themes": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "dec07-right",
+      "collection": "phrases-everyday",
+      "greek": "Έχεις δίκιο.",
+      "prompt": {
+        "en": "You’re right. (informal singular)",
+        "ru": "Ты прав (права).",
+        "zh": "你说得对。（对一人，非正式）"
+      },
+      "pronunciation": {
+        "en": "E-his DHI-ki-o",
+        "ru": "Э-хис ДИ-ки-о",
+        "zh": "E-his DHI-ki-o"
+      },
+      "themes": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "dec07-whats-going-on",
+      "collection": "phrases-everyday",
+      "greek": "Τι γίνεται εδώ;",
+      "prompt": {
+        "en": "What’s going on here?",
+        "ru": "Что здесь происходит?",
+        "zh": "这里是怎么回事？"
+      },
+      "pronunciation": {
+        "en": "ti YI-ne-te e-DHO",
+        "ru": "ти ЙИ-нэ-тэ э-ДО",
+        "zh": "ti YI-ne-te e-DHO"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "acceptedAnswers": [
+        "Τι συμβαίνει εδώ;"
+      ]
+    },
+    {
+      "id": "dec07-colour-preference",
+      "collection": "phrases-everyday",
+      "greek": "Τι χρώμα σας αρέσει;",
+      "prompt": {
+        "en": "What colour do you like? (polite)",
+        "ru": "Какой цвет вам нравится?",
+        "zh": "您喜欢什么颜色？"
+      },
+      "pronunciation": {
+        "en": "ti HRO-ma sas a-RE-si",
+        "ru": "ти ХРО-ма сас а-РЭ-си",
+        "zh": "ti HRO-ma sas a-RE-si"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "acceptedAnswers": [
+        "Ποιο χρώμα σας αρέσει;"
+      ]
+    },
+    {
+      "id": "dec07-which-size-larger",
+      "collection": "phrases-everyday",
+      "greek": "Έχετε πιο μεγάλο νούμερο;",
+      "prompt": {
+        "en": "Do you have a larger size? (polite)",
+        "ru": "У вас есть размер побольше?",
+        "zh": "请问有更大的尺码吗？"
+      },
+      "pronunciation": {
+        "en": "E-he-te pyo me-GHA-lo NU-me-ro",
+        "ru": "Э-хэ-тэ пьо мэ-ГА-ло НУ-мэ-ро",
+        "zh": "E-he-te pyo me-GHA-lo NU-me-ro"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "acceptedAnswers": [
+        "Έχετε μεγαλύτερο νούμερο;",
+        "Έχετε μεγαλύτερο μέγεθος;"
+      ]
+    },
+    {
+      "id": "dec07-its-my-turn",
+      "collection": "phrases-everyday",
+      "greek": "Η σειρά μου τώρα.",
+      "prompt": {
+        "en": "My turn now.",
+        "ru": "Теперь моя очередь.",
+        "zh": "现在轮到我了。"
+      },
+      "pronunciation": {
+        "en": "i si-RA mu TO-ra",
+        "ru": "и си-РА му ТО-ра",
+        "zh": "i si-RA mu TO-ra"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "acceptedAnswers": [
+        "Τώρα είναι η σειρά μου.",
+        "Τώρα η σειρά μου."
+      ]
+    },
+    {
+      "id": "dec07-new-year-soon",
+      "collection": "phrases-everyday",
+      "greek": "Σε λίγο είναι Πρωτοχρονιά.",
+      "prompt": {
+        "en": "It’ll be New Year’s Day soon.",
+        "ru": "Скоро Новый год.",
+        "zh": "快到元旦了。"
+      },
+      "pronunciation": {
+        "en": "se LI-gho I-ne pro-to-hro-NYA",
+        "ru": "сэ ЛИ-го И-нэ про-то-хро-НЬЯ",
+        "zh": "se LI-gho I-ne pro-to-hro-NYA"
+      },
+      "themes": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "dec07-no-skirt",
+      "collection": "grammar-questions",
+      "greek": "Δεν υπάρχει καμία μπλε φούστα.",
+      "prompt": {
+        "en": "There’s no blue skirt. (use the feminine form of “any”)",
+        "ru": "Нет ни одной синей юбки.",
+        "zh": "一条蓝色半身裙也没有。（用阴性形式表达“一条也没有”）"
+      },
+      "pronunciation": {
+        "en": "dhen i-PAR-hi ka-MI-a ble FU-sta",
+        "ru": "дэн и-ПАР-хи ка-МИ-а блэ ФУ-ста",
+        "zh": "dhen i-PAR-hi ka-MI-a ble FU-sta"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "explanation": {
+        "en": "Καμία agrees with φούστα (skirt), which is feminine. The combination δεν … καμία expresses one negation: “not any.” In a question, καμία can mean “any.” Μπλε (blue) has the same form for every gender.",
+        "ru": "Καμία согласуется с φούστα («юбка»). В сочетании с δεν оно означает «ни одна», а в вопросе может означать «какая-нибудь». Цвет μπλε («синий») пишется одинаково при любом роде.",
+        "zh": "Φούστα（半身裙）是阴性，所以用 καμία。Καμία 和 δεν 搭配表示“一条也没有”；在疑问句里则可用来问“有没有”。Μπλε（蓝色）在各种性和数里都保持原样。"
+      },
+      "acceptedAnswers": [
+        "Δεν υπάρχει καμιά μπλε φούστα."
+      ]
+    },
+    {
+      "id": "dec07-any-shoe-store",
+      "collection": "grammar-questions",
+      "greek": "Υπάρχει κανένα κατάστημα με παπούτσια εδώ κοντά;",
+      "prompt": {
+        "en": "Is there a shoe shop nearby? (say “any shop with shoes”)",
+        "ru": "Поблизости есть какой-нибудь обувной магазин? (буквально «магазин с обувью»)",
+        "zh": "这附近有鞋店吗？（把“鞋店”说成“卖鞋的商店”，并用相应的词问“有没有一家”）"
+      },
+      "pronunciation": {
+        "en": "i-PAR-hi ka-NE-na ka-TA-sti-ma me pa-PU-tsya e-DHO kon-DA",
+        "ru": "и-ПАР-хи ка-НЭ-на ка-ТА-сти-ма мэ па-ПУ-цья э-ДО кон-ДА",
+        "zh": "i-PAR-hi ka-NE-na ka-TA-sti-ma me pa-PU-tsya e-DHO kon-DA"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "explanation": {
+        "en": "Κανένα means “any” here and agrees with κατάστημα (shop), which is neuter. In a negative statement, δεν … κανένα means “not any.”",
+        "ru": "Κανένα («какой-нибудь») согласуется с κατάστημα («магазин»). По-русски «магазин» мужского рода, а по-гречески κατάστημα среднего.",
+        "zh": "Κατάστημα（商店）是中性，所以这里用 κανένα 来问“有没有一家”。同一个词与 δεν 搭配时可表示“一家也没有”。"
+      },
+      "acceptedAnswers": [
+        "Υπάρχει κανένα κατάστημα με παπούτσια κοντά εδώ;",
+        "Υπάρχει εδώ κοντά κανένα κατάστημα με παπούτσια;"
+      ]
+    },
+    {
+      "id": "dec07-white-socks",
+      "collection": "grammar-gender",
+      "greek": "Έχω άσπρες κάλτσες.",
+      "prompt": {
+        "en": "I have white socks.",
+        "ru": "У меня белые носки.",
+        "zh": "我有白袜子。"
+      },
+      "pronunciation": {
+        "en": "E-ho A-spres KAL-tses",
+        "ru": "Э-хо А-спрэс КАЛ-цэс",
+        "zh": "E-ho A-spres KAL-tses"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "explanation": {
+        "en": "Κάλτσες (socks) is feminine plural, so use άσπρες (white). The singular is η άσπρη κάλτσα (the white sock).",
+        "ru": "Греческое κάλτσες («носки») — женский род, хотя «носок» по-русски мужского рода. Во множественном числе нужно άσπρες («белые»).",
+        "zh": "Κάλτσες（袜子）是阴性复数，所以要用阴性复数的 άσπρες（白色的）。说一只白袜子，用 η άσπρη κάλτσα。"
+      },
+      "acceptedAnswers": [
+        "Έχω λευκές κάλτσες."
+      ]
+    },
+    {
+      "id": "dec07-boots-fit-you",
+      "collection": "grammar-verbs",
+      "greek": "Σου κάνουν αυτές οι μπότες;",
+      "prompt": {
+        "en": "Do these boots fit you? (size, informal)",
+        "ru": "Тебе эти сапоги по размеру?",
+        "zh": "这双靴子你穿着合脚吗？（对一人，非正式）"
+      },
+      "pronunciation": {
+        "en": "su KA-nun af-TES i BO-tes",
+        "ru": "су КА-нун аф-ТЭС и БО-тэс",
+        "zh": "su KA-nun af-TES i BO-tes"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "explanation": {
+        "en": "Αυτές οι μπότες (these boots) is the subject, so the verb is plural: κάνουν (they fit). With one boot, use κάνει (it fits). Σου tells you who the boots fit.",
+        "ru": "Σου значит «тебе». Подлежащее — μπότες («сапоги»), поэтому глагол стоит во множественном числе: κάνουν («подходят по размеру»). Об одном сапоге сказали бы κάνει («подходит по размеру»).",
+        "zh": "这些靴子（οι μπότες）是复数主语，所以“合脚”用 κάνουν。Σου 表示是你穿着合脚。只说一只靴子时则用 κάνει。"
+      },
+      "acceptedAnswers": [
+        "Αυτές οι μπότες σου κάνουν;",
+        "Σου κάνουνε αυτές οι μπότες;",
+        "Αυτές οι μπότες σου κάνουνε;"
+      ]
+    },
+    {
+      "id": "dec07-shoes-suit-her",
+      "collection": "grammar-verbs",
+      "greek": "Της πάνε τα παπούτσια.",
+      "prompt": {
+        "en": "The shoes look good on her. (use the everyday verb for “go”)",
+        "ru": "Туфли ей идут.",
+        "zh": "这双鞋很衬她。（用“去”这个常用动词）"
+      },
+      "pronunciation": {
+        "en": "tis PA-ne ta pa-PU-tsya",
+        "ru": "тис ПА-нэ та па-ПУ-цья",
+        "zh": "tis PA-ne ta pa-PU-tsya"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "explanation": {
+        "en": "Τα παπούτσια (the shoes) is the subject, so use the plural πάνε (they look good). Της tells you who they look good on.",
+        "ru": "Της значит «ей». Подлежащее τα παπούτσια («туфли») стоит во множественном числе, поэтому здесь πάνε («идут»).",
+        "zh": "Τα παπούτσια 表示“一双鞋”时，在希腊语里也是复数，所以用 πάνε。Της 表示鞋衬的是她。"
+      },
+      "acceptedAnswers": [
+        "Τα παπούτσια της πάνε.",
+        "Της πηγαίνουν τα παπούτσια.",
+        "Τα παπούτσια της πηγαίνουν."
+      ]
+    },
+    {
+      "id": "dec07-she-gives-me-the-dress",
+      "collection": "grammar-nouns",
+      "greek": "Μου δίνει το φόρεμα.",
+      "prompt": {
+        "en": "She gives me the dress.",
+        "ru": "Она даёт мне платье.",
+        "zh": "她把连衣裙给我。"
+      },
+      "pronunciation": {
+        "en": "mu DHI-ni to FO-re-ma",
+        "ru": "му ДИ-ни то ФО-рэ-ма",
+        "zh": "mu DHI-ni to FO-re-ma"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "explanation": {
+        "en": "Μου marks the recipient (“to me”). Το φόρεμα (the dress) is what she gives. In Με βλέπει (She sees me), με instead marks the person directly affected by seeing.",
+        "ru": "Μου здесь значит «мне»: оно указывает, кому дают платье. Сравните Με βλέπει («видит меня»), где με — прямое дополнение.",
+        "zh": "Μου 表示衣服是给谁的（给我），το φόρεμα（连衣裙）是给的东西。对比 Με βλέπει（她看见我），με 表示被看见的人。"
+      },
+      "acceptedAnswers": [
+        "Αυτή μου δίνει το φόρεμα."
+      ]
+    },
+    {
+      "id": "dec07-she-sees-me",
+      "collection": "grammar-nouns",
+      "greek": "Με βλέπει.",
+      "prompt": {
+        "en": "She sees me.",
+        "ru": "Она видит меня.",
+        "zh": "她看见我。"
+      },
+      "pronunciation": {
+        "en": "me VLE-pi",
+        "ru": "мэ ВЛЭ-пи",
+        "zh": "me VLE-pi"
+      },
+      "themes": [
+        "conversation"
+      ],
+      "explanation": {
+        "en": "Με is the direct object of βλέπει (sees): it means “me,” the person she sees. In Μου δίνει το φόρεμα (She gives me the dress), μου marks the recipient, meaning “to me.”",
+        "ru": "Με здесь соответствует «меня»: видит кого? Сравните Μου δίνει το φόρεμα («даёт мне платье»), где μου отвечает на вопрос «кому?».",
+        "zh": "Με 表示被 βλέπει（看见）的人，直接作宾语。在 Μου δίνει το φόρεμα（她把连衣裙给我）里，μου 则表示收到连衣裙的人。"
+      },
+      "acceptedAnswers": [
+        "Αυτή με βλέπει."
+      ]
+    }
+  ]
+}

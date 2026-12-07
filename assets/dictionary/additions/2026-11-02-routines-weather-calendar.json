@@ -140,7 +140,8 @@
       "themes": [
         "people"
       ],
-      "answerDisplay": "ο πελάτης"
+      "answerDisplay": "ο πελάτης",
+      "wordGroup": "customer"
     },
     {
       "id": "nov05-breakfast",

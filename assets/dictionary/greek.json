@@ -60068,6 +60068,442 @@
         "ru": "Πρέπει — безличное «нужно»: πρέπει να φύγω — «мне нужно уйти». В прошлом: έπρεπε να φύγω — «мне нужно было уйти». Лицо выражает глагол после να.",
         "zh": "Έπρεπε 是无人称 πρέπει 的过去式：έπρεπε να φύγω（我当时必须／本应离开）。Έπρεπε 不随人称变化，人物由 να 后的动词说明。它本身不保证事情实际做了；是否含“本应却没做”由上下文决定。"
       }
+    },
+    "grammar-verbs-gamma/dec07-g1-i": {
+      "id": "dec07-g1-i",
+      "greek": "έρχομαι",
+      "prompt": {
+        "en": "I am coming",
+        "ru": "Иду сюда",
+        "zh": "我过来"
+      },
+      "pronunciation": {
+        "en": "ER-ho-me",
+        "ru": "ЭР-хо-мэ",
+        "zh": "ER-ho-me"
+      },
+      "explanation": {
+        "en": "The Γ1 ending -ομαι in έρχομαι means the subject is “I.” The verb translates as “I come” or “I’m coming.”",
+        "ru": "Сравните έρχομαι («иду сюда») и έρχονται («идут сюда»). В форме ερχόμαστε («идём сюда») ударение падает на окончание.",
+        "zh": "Έρχομαι（我来）是 Γ1 类的第一人称单数。希腊语可以省略 εγώ（我），因为词尾 -ομαι 已经标出了人称。"
+      },
+      "acceptedAnswers": [
+        "εγώ έρχομαι"
+      ],
+      "meaning": {
+        "en": "Present tense. Translate the verb form. The subject pronoun is optional.",
+        "ru": "Напишите форму глагола в настоящем времени. Подлежащее-местоимение можно опустить.",
+        "zh": "写出指定人称的现在时动词形式，主语代词可省略。"
+      },
+      "labels": [
+        "verb"
+      ],
+      "addedWeek": "2026-12-07",
+      "reviewIdentity": {
+        "deckId": "grammar-verbs-gamma",
+        "cardId": "dec07-g1-i"
+      }
+    },
+    "grammar-verbs-gamma/dec07-g1-you": {
+      "id": "dec07-g1-you",
+      "greek": "έρχεσαι",
+      "prompt": {
+        "en": "You are coming (one person, informal)",
+        "ru": "Идёшь сюда (на «ты»)",
+        "zh": "你过来（对一人，非正式）"
+      },
+      "pronunciation": {
+        "en": "ER-he-se",
+        "ru": "ЭР-хэ-сэ",
+        "zh": "ER-he-se"
+      },
+      "explanation": {
+        "en": "The Γ1 ending -εσαι addresses one person informally. The ending already tells you who is coming, so εσύ (you) is optional.",
+        "ru": "Сравните έρχομαι («иду сюда») и έρχονται («идут сюда»). В форме ερχόμαστε («идём сюда») ударение падает на окончание.",
+        "zh": "Έρχεσαι（你来）用词尾 -εσαι，表示第二人称单数。对多人说“你们来”，可以用 έρχεστε。"
+      },
+      "acceptedAnswers": [
+        "εσύ έρχεσαι"
+      ],
+      "meaning": {
+        "en": "Present tense. Translate the verb form. The subject pronoun is optional.",
+        "ru": "Напишите форму глагола в настоящем времени. Подлежащее-местоимение можно опустить.",
+        "zh": "写出指定人称的现在时动词形式，主语代词可省略。"
+      },
+      "labels": [
+        "verb"
+      ],
+      "addedWeek": "2026-12-07",
+      "reviewIdentity": {
+        "deckId": "grammar-verbs-gamma",
+        "cardId": "dec07-g1-you"
+      }
+    },
+    "grammar-verbs-gamma/dec07-g1-he": {
+      "id": "dec07-g1-he",
+      "greek": "έρχεται",
+      "prompt": {
+        "en": "He or she is coming",
+        "ru": "Он или она идёт сюда",
+        "zh": "他或她过来"
+      },
+      "pronunciation": {
+        "en": "ER-he-te",
+        "ru": "ЭР-хэ-тэ",
+        "zh": "ER-he-te"
+      },
+      "explanation": {
+        "en": "The Γ1 ending -εται marks a singular subject. Έρχεται can mean “he’s coming” or “she’s coming”; the context tells you who.",
+        "ru": "Сравните έρχομαι («иду сюда») и έρχονται («идут сюда»). В форме ερχόμαστε («идём сюда») ударение падает на окончание.",
+        "zh": "Έρχεται 表示“他来”或“她来”。像汉语的“来”一样，这个动词形式不分“他”和“她”；词尾 -εται 表示第三人称单数。"
+      },
+      "acceptedAnswers": [
+        "αυτός έρχεται",
+        "αυτή έρχεται"
+      ],
+      "meaning": {
+        "en": "Present tense. Translate the verb form. The subject pronoun is optional.",
+        "ru": "Напишите форму глагола в настоящем времени. Подлежащее-местоимение можно опустить.",
+        "zh": "写出指定人称的现在时动词形式，主语代词可省略。"
+      },
+      "labels": [
+        "verb"
+      ],
+      "addedWeek": "2026-12-07",
+      "reviewIdentity": {
+        "deckId": "grammar-verbs-gamma",
+        "cardId": "dec07-g1-he"
+      }
+    },
+    "grammar-verbs-gamma/dec07-g1-we": {
+      "id": "dec07-g1-we",
+      "greek": "ερχόμαστε",
+      "prompt": {
+        "en": "We are coming",
+        "ru": "Идём сюда",
+        "zh": "我们过来"
+      },
+      "pronunciation": {
+        "en": "er-HO-ma-ste",
+        "ru": "эр-ХО-ма-стэ",
+        "zh": "er-HO-ma-ste"
+      },
+      "explanation": {
+        "en": "The Γ1 ending -όμαστε marks “we.” Notice where the stress falls in ερχόμαστε (we’re coming).",
+        "ru": "Сравните έρχομαι («иду сюда») и έρχονται («идут сюда»). В форме ερχόμαστε («идём сюда») ударение падает на окончание.",
+        "zh": "从 έρχομαι（我来）变为 ερχόμαστε（我们来）时，重音移到词尾的 ό 上。"
+      },
+      "acceptedAnswers": [
+        "εμείς ερχόμαστε"
+      ],
+      "meaning": {
+        "en": "Present tense. Translate the verb form. The subject pronoun is optional.",
+        "ru": "Напишите форму глагола в настоящем времени. Подлежащее-местоимение можно опустить.",
+        "zh": "写出指定人称的现在时动词形式，主语代词可省略。"
+      },
+      "labels": [
+        "verb"
+      ],
+      "addedWeek": "2026-12-07",
+      "reviewIdentity": {
+        "deckId": "grammar-verbs-gamma",
+        "cardId": "dec07-g1-we"
+      }
+    },
+    "grammar-verbs-gamma/dec07-g1-you-plural": {
+      "id": "dec07-g1-you-plural",
+      "greek": "έρχεστε",
+      "prompt": {
+        "en": "You are coming (plural or polite)",
+        "ru": "Идёте сюда (ко всем или вежливо к одному)",
+        "zh": "你们过来／您过来"
+      },
+      "pronunciation": {
+        "en": "ER-he-ste",
+        "ru": "ЭР-хэ-стэ",
+        "zh": "ER-he-ste"
+      },
+      "explanation": {
+        "en": "Έρχεστε and ερχόσαστε both mean “you’re coming,” addressed to several people or to one person politely.",
+        "ru": "Сравните έρχομαι («иду сюда») и έρχονται («идут сюда»). В форме ερχόμαστε («идём сюда») ударение падает на окончание.",
+        "zh": "Έρχεστε 和 ερχόσαστε 都可以表示“你们来”，也可用于对一个人客气地说“您来”。两种形式的重音位置不同。"
+      },
+      "acceptedAnswers": [
+        "εσείς έρχεστε",
+        "εσείς ερχόσαστε"
+      ],
+      "alternatives": [
+        "ερχόσαστε"
+      ],
+      "meaning": {
+        "en": "Present tense. Translate the verb form. The subject pronoun is optional.",
+        "ru": "Напишите форму глагола в настоящем времени. Подлежащее-местоимение можно опустить.",
+        "zh": "写出指定人称的现在时动词形式，主语代词可省略。"
+      },
+      "labels": [
+        "verb"
+      ],
+      "addedWeek": "2026-12-07",
+      "reviewIdentity": {
+        "deckId": "grammar-verbs-gamma",
+        "cardId": "dec07-g1-you-plural"
+      }
+    },
+    "grammar-verbs-gamma/dec07-g1-they": {
+      "id": "dec07-g1-they",
+      "greek": "έρχονται",
+      "prompt": {
+        "en": "They are coming",
+        "ru": "Они идут сюда",
+        "zh": "他们过来"
+      },
+      "pronunciation": {
+        "en": "ER-hon-de",
+        "ru": "ЭР-хон-дэ",
+        "zh": "ER-hon-de"
+      },
+      "explanation": {
+        "en": "The Γ1 ending -ονται marks “they” in έρχονται (they’re coming). The stress stays on the first syllable in this form.",
+        "ru": "Сравните έρχομαι («иду сюда») и έρχονται («идут сюда»). В форме ερχόμαστε («идём сюда») ударение падает на окончание.",
+        "zh": "Έρχονται（他们来）的词尾是 -ονται；一个人来则用 έρχεται（他或她来）。汉语用“他／他们”来区分，希腊语的动词词尾也随之变化。"
+      },
+      "acceptedAnswers": [
+        "αυτοί έρχονται",
+        "αυτές έρχονται"
+      ],
+      "meaning": {
+        "en": "Present tense. Translate the verb form. The subject pronoun is optional.",
+        "ru": "Напишите форму глагола в настоящем времени. Подлежащее-местоимение можно опустить.",
+        "zh": "写出指定人称的现在时动词形式，主语代词可省略。"
+      },
+      "labels": [
+        "verb"
+      ],
+      "addedWeek": "2026-12-07",
+      "reviewIdentity": {
+        "deckId": "grammar-verbs-gamma",
+        "cardId": "dec07-g1-they"
+      }
+    },
+    "grammar-verbs-gamma/dec07-g2-i": {
+      "id": "dec07-g2-i",
+      "greek": "φοβάμαι",
+      "prompt": {
+        "en": "I am afraid",
+        "ru": "Боюсь",
+        "zh": "我害怕"
+      },
+      "pronunciation": {
+        "en": "fo-VA-me",
+        "ru": "фо-ВА-мэ",
+        "zh": "fo-VA-me"
+      },
+      "explanation": {
+        "en": "The Γ2 ending -άμαι marks “I” in φοβάμαι (I’m afraid). Φοβούμαι is another form with the same meaning.",
+        "ru": "У Γ2 ударные окончания. Сравните φοβάμαι («боюсь») и φοβούνται («боятся»). Как и в русском, по окончанию понятно, о ком речь.",
+        "zh": "Φοβάμαι（我害怕）是 Γ2 类的第一人称单数，重音落在词尾 -άμαι。φοβούμαι 也表示“我害怕”。"
+      },
+      "acceptedAnswers": [
+        "εγώ φοβάμαι",
+        "εγώ φοβούμαι"
+      ],
+      "alternatives": [
+        "φοβούμαι"
+      ],
+      "meaning": {
+        "en": "Present tense. Translate the verb form. The subject pronoun is optional.",
+        "ru": "Напишите форму глагола в настоящем времени. Подлежащее-местоимение можно опустить.",
+        "zh": "写出指定人称的现在时动词形式，主语代词可省略。"
+      },
+      "labels": [
+        "verb"
+      ],
+      "addedWeek": "2026-12-07",
+      "reviewIdentity": {
+        "deckId": "grammar-verbs-gamma",
+        "cardId": "dec07-g2-i"
+      }
+    },
+    "grammar-verbs-gamma/dec07-g2-you": {
+      "id": "dec07-g2-you",
+      "greek": "φοβάσαι",
+      "prompt": {
+        "en": "You are afraid (one person, informal)",
+        "ru": "Боишься (на «ты»)",
+        "zh": "你害怕（对一人，非正式）"
+      },
+      "pronunciation": {
+        "en": "fo-VA-se",
+        "ru": "фо-ВА-сэ",
+        "zh": "fo-VA-se"
+      },
+      "explanation": {
+        "en": "The stressed Γ2 ending -άσαι addresses one person informally. Φοβάσαι means “you’re afraid.”",
+        "ru": "У Γ2 ударные окончания. Сравните φοβάμαι («боюсь») и φοβούνται («боятся»). Как и в русском, по окончанию понятно, о ком речь.",
+        "zh": "Φοβάσαι（你害怕）用词尾 -άσαι，表示第二人称单数。对多人说“你们害怕”，可以用 φοβάστε。"
+      },
+      "acceptedAnswers": [
+        "εσύ φοβάσαι"
+      ],
+      "meaning": {
+        "en": "Present tense. Translate the verb form. The subject pronoun is optional.",
+        "ru": "Напишите форму глагола в настоящем времени. Подлежащее-местоимение можно опустить.",
+        "zh": "写出指定人称的现在时动词形式，主语代词可省略。"
+      },
+      "labels": [
+        "verb"
+      ],
+      "addedWeek": "2026-12-07",
+      "reviewIdentity": {
+        "deckId": "grammar-verbs-gamma",
+        "cardId": "dec07-g2-you"
+      }
+    },
+    "grammar-verbs-gamma/dec07-g2-he": {
+      "id": "dec07-g2-he",
+      "greek": "φοβάται",
+      "prompt": {
+        "en": "He or she is afraid",
+        "ru": "Он или она боится",
+        "zh": "他或她害怕"
+      },
+      "pronunciation": {
+        "en": "fo-VA-te",
+        "ru": "фо-ВА-тэ",
+        "zh": "fo-VA-te"
+      },
+      "explanation": {
+        "en": "The Γ2 ending -άται marks a singular subject. Φοβάται can mean “he’s afraid” or “she’s afraid.”",
+        "ru": "У Γ2 ударные окончания. Сравните φοβάμαι («боюсь») и φοβούνται («боятся»). Как и в русском, по окончанию понятно, о ком речь.",
+        "zh": "Φοβάται（他或她害怕）用词尾 -άται。说“我害怕”则用 φοβάμαι；希腊语会用不同词尾来区分人称。"
+      },
+      "acceptedAnswers": [
+        "αυτός φοβάται",
+        "αυτή φοβάται"
+      ],
+      "meaning": {
+        "en": "Present tense. Translate the verb form. The subject pronoun is optional.",
+        "ru": "Напишите форму глагола в настоящем времени. Подлежащее-местоимение можно опустить.",
+        "zh": "写出指定人称的现在时动词形式，主语代词可省略。"
+      },
+      "labels": [
+        "verb"
+      ],
+      "addedWeek": "2026-12-07",
+      "reviewIdentity": {
+        "deckId": "grammar-verbs-gamma",
+        "cardId": "dec07-g2-he"
+      }
+    },
+    "grammar-verbs-gamma/dec07-g2-we": {
+      "id": "dec07-g2-we",
+      "greek": "φοβόμαστε",
+      "prompt": {
+        "en": "We are afraid",
+        "ru": "Боимся",
+        "zh": "我们害怕"
+      },
+      "pronunciation": {
+        "en": "fo-VO-ma-ste",
+        "ru": "фо-ВО-ма-стэ",
+        "zh": "fo-VO-ma-ste"
+      },
+      "explanation": {
+        "en": "The Γ2 ending -όμαστε marks “we.” The stress in φοβόμαστε (we’re afraid) falls on -ό-.",
+        "ru": "У Γ2 ударные окончания. Сравните φοβάμαι («боюсь») и φοβούνται («боятся»). Как и в русском, по окончанию понятно, о ком речь.",
+        "zh": "从 φοβάμαι（我害怕）变为 φοβόμαστε（我们害怕）时，带重音的元音从 ά 变为 ό。"
+      },
+      "acceptedAnswers": [
+        "εμείς φοβόμαστε"
+      ],
+      "meaning": {
+        "en": "Present tense. Translate the verb form. The subject pronoun is optional.",
+        "ru": "Напишите форму глагола в настоящем времени. Подлежащее-местоимение можно опустить.",
+        "zh": "写出指定人称的现在时动词形式，主语代词可省略。"
+      },
+      "labels": [
+        "verb"
+      ],
+      "addedWeek": "2026-12-07",
+      "reviewIdentity": {
+        "deckId": "grammar-verbs-gamma",
+        "cardId": "dec07-g2-we"
+      }
+    },
+    "grammar-verbs-gamma/dec07-g2-you-plural": {
+      "id": "dec07-g2-you-plural",
+      "greek": "φοβάστε",
+      "prompt": {
+        "en": "You are afraid (plural or polite)",
+        "ru": "Боитесь (ко всем или вежливо к одному)",
+        "zh": "你们害怕／您害怕"
+      },
+      "pronunciation": {
+        "en": "fo-VA-ste",
+        "ru": "фо-ВА-стэ",
+        "zh": "fo-VA-ste"
+      },
+      "explanation": {
+        "en": "Φοβάστε and φοβόσαστε both mean “you’re afraid,” addressed to several people or to one person politely.",
+        "ru": "У Γ2 ударные окончания. Сравните φοβάμαι («боюсь») и φοβούνται («боятся»). Как и в русском, по окончанию понятно, о ком речь.",
+        "zh": "Φοβάστε 和 φοβόσαστε 都可以表示“你们害怕”，也可用于客气地对一个人说“您害怕”。"
+      },
+      "acceptedAnswers": [
+        "εσείς φοβάστε",
+        "εσείς φοβόσαστε"
+      ],
+      "alternatives": [
+        "φοβόσαστε"
+      ],
+      "meaning": {
+        "en": "Present tense. Translate the verb form. The subject pronoun is optional.",
+        "ru": "Напишите форму глагола в настоящем времени. Подлежащее-местоимение можно опустить.",
+        "zh": "写出指定人称的现在时动词形式，主语代词可省略。"
+      },
+      "labels": [
+        "verb"
+      ],
+      "addedWeek": "2026-12-07",
+      "reviewIdentity": {
+        "deckId": "grammar-verbs-gamma",
+        "cardId": "dec07-g2-you-plural"
+      }
+    },
+    "grammar-verbs-gamma/dec07-g2-they": {
+      "id": "dec07-g2-they",
+      "greek": "φοβούνται",
+      "prompt": {
+        "en": "They are afraid",
+        "ru": "Они боятся",
+        "zh": "他们害怕"
+      },
+      "pronunciation": {
+        "en": "fo-VUN-de",
+        "ru": "фо-ВУН-дэ",
+        "zh": "fo-VUN-de"
+      },
+      "explanation": {
+        "en": "The stressed Γ2 ending -ούνται marks “they” in φοβούνται (they’re afraid).",
+        "ru": "У Γ2 ударные окончания. Сравните φοβάμαι («боюсь») и φοβούνται («боятся»). Как и в русском, по окончанию понятно, о ком речь.",
+        "zh": "Φοβούνται（他们害怕）的词尾是 -ούνται；一个人害怕则用 φοβάται（他或她害怕）。汉语的“害怕”词形不变，希腊语用词尾区分单复数。"
+      },
+      "acceptedAnswers": [
+        "αυτοί φοβούνται",
+        "αυτές φοβούνται"
+      ],
+      "meaning": {
+        "en": "Present tense. Translate the verb form. The subject pronoun is optional.",
+        "ru": "Напишите форму глагола в настоящем времени. Подлежащее-местоимение можно опустить.",
+        "zh": "写出指定人称的现在时动词形式，主语代词可省略。"
+      },
+      "labels": [
+        "verb"
+      ],
+      "addedWeek": "2026-12-07",
+      "reviewIdentity": {
+        "deckId": "grammar-verbs-gamma",
+        "cardId": "dec07-g2-they"
+      }
     }
   },
   "decks": [
@@ -64444,6 +64880,80 @@
         ],
         "b2-can-they": [
           "classroom"
+        ]
+      }
+    },
+    {
+      "section": "grammar",
+      "deck": {
+        "id": "grammar-verbs-gamma",
+        "title": {
+          "en": "Γ1 & Γ2 verb forms",
+          "ru": "Спряжение глаголов Γ1 и Γ2",
+          "zh": "Γ1 与 Γ2 动词变位"
+        },
+        "subtitle": {
+          "en": "Present tense of “come” and “be afraid”",
+          "ru": "«Идти» и «бояться» · по шесть форм",
+          "zh": "来、害怕 · 现在时的六种人称形式"
+        },
+        "cover": "ερχόμαστε / φοβόμαστε",
+        "note": {
+          "en": "Write the requested present-tense form. You can leave out the subject pronoun.",
+          "ru": "Напишите форму глагола в настоящем времени. Подлежащее-местоимение можно опустить.",
+          "zh": "写出指定人称的现在时动词形式，主语代词可省略。"
+        },
+        "cards": [
+          "grammar-verbs-gamma/dec07-g1-i",
+          "grammar-verbs-gamma/dec07-g1-you",
+          "grammar-verbs-gamma/dec07-g1-he",
+          "grammar-verbs-gamma/dec07-g1-we",
+          "grammar-verbs-gamma/dec07-g1-you-plural",
+          "grammar-verbs-gamma/dec07-g1-they",
+          "grammar-verbs-gamma/dec07-g2-i",
+          "grammar-verbs-gamma/dec07-g2-you",
+          "grammar-verbs-gamma/dec07-g2-he",
+          "grammar-verbs-gamma/dec07-g2-we",
+          "grammar-verbs-gamma/dec07-g2-you-plural",
+          "grammar-verbs-gamma/dec07-g2-they"
+        ]
+      },
+      "themes": {
+        "dec07-g1-i": [
+          "conversation"
+        ],
+        "dec07-g1-you": [
+          "conversation"
+        ],
+        "dec07-g1-he": [
+          "conversation"
+        ],
+        "dec07-g1-we": [
+          "conversation"
+        ],
+        "dec07-g1-you-plural": [
+          "conversation"
+        ],
+        "dec07-g1-they": [
+          "conversation"
+        ],
+        "dec07-g2-i": [
+          "conversation"
+        ],
+        "dec07-g2-you": [
+          "conversation"
+        ],
+        "dec07-g2-he": [
+          "conversation"
+        ],
+        "dec07-g2-we": [
+          "conversation"
+        ],
+        "dec07-g2-you-plural": [
+          "conversation"
+        ],
+        "dec07-g2-they": [
+          "conversation"
         ]
       }
     },
