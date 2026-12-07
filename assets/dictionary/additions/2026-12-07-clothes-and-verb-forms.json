@@ -29,7 +29,7 @@
       "collection": "words-nouns",
       "greek": "βιτρίνα",
       "prompt": {
-        "en": "Shop display window",
+        "en": "Shop window / display window",
         "ru": "Витрина магазина",
         "zh": "商店橱窗"
       },
@@ -73,9 +73,9 @@
       "collection": "words-nouns",
       "greek": "κατάστημα",
       "prompt": {
-        "en": "Store (standard term)",
-        "ru": "Магазин (нейтральное официальное слово)",
-        "zh": "商店（较正式的说法）"
+        "en": "Store (the more formal term)",
+        "ru": "Магазин (более официальное слово)",
+        "zh": "店铺（较正式的说法）"
       },
       "pronunciation": {
         "en": "ka-TA-sti-ma",
@@ -88,14 +88,19 @@
       "answerDisplay": "το κατάστημα",
       "labels": [
         "noun"
-      ]
+      ],
+      "explanation": {
+        "en": "Το κατάστημα is the word you’ll often see on signs or in formal writing. Το μαγαζί also means “shop” and is common in conversation.",
+        "ru": "Το κατάστημα («магазин») часто встречается на вывесках и в официальных текстах. В разговоре часто говорят το μαγαζί («магазин»).",
+        "zh": "Το κατάστημα 和 το μαγαζί 都表示“商店”。前者常见于招牌、正式介绍，后者在日常对话中更常用。"
+      }
     },
     {
       "id": "dec07-top",
       "collection": "words-nouns",
       "greek": "μπλούζα",
       "prompt": {
-        "en": "Top (clothing)",
+        "en": "Top / blouse (clothing)",
         "ru": "Кофта / блузка",
         "zh": "上衣"
       },
@@ -118,7 +123,7 @@
       "greek": "παπούτσι",
       "prompt": {
         "en": "Shoe",
-        "ru": "Туфля / ботинок (обувь в общем)",
+        "ru": "Туфля или ботинок (обувь любого вида)",
         "zh": "鞋"
       },
       "pronunciation": {
@@ -184,7 +189,7 @@
       "greek": "κοστούμι",
       "prompt": {
         "en": "Suit (clothing)",
-        "ru": "Костюм (комплект одежды)",
+        "ru": "Костюм (пиджак с брюками или юбкой)",
         "zh": "西装"
       },
       "pronunciation": {
@@ -242,15 +247,20 @@
       "answerDisplay": "η φανέλα",
       "labels": [
         "noun"
-      ]
+      ],
+      "explanation": {
+        "ru": "Η φανέλα — нательная майка. В быту встречается и уменьшительное το φανελάκι («маечка»).",
+        "en": "Η φανέλα is an undershirt. The diminutive το φανελάκι is also common in this sense.",
+        "zh": "Η φανέλα 指贴身穿的汗衫。日常也常用它的指小形式 το φανελάκι。"
+      }
     },
     {
       "id": "dec07-underwear",
       "collection": "words-nouns",
       "greek": "εσώρουχο",
       "prompt": {
-        "en": "An undergarment",
-        "ru": "Предмет нижнего белья",
+        "en": "Underwear (one item)",
+        "ru": "Нижнее бельё (один предмет)",
         "zh": "一件内衣"
       },
       "pronunciation": {
@@ -264,7 +274,12 @@
       "answerDisplay": "το εσώρουχο",
       "labels": [
         "noun"
-      ]
+      ],
+      "explanation": {
+        "en": "English usually uses “underwear” as an uncountable noun. Greek can count pieces: το εσώρουχο (one undergarment), τα εσώρουχα (underwear).",
+        "ru": "По-русски «бельё» — собирательное слово. По-гречески το εσώρουχο — один предмет нижнего белья, а τα εσώρουχα — несколько предметов или нижнее бельё вообще.",
+        "zh": "Το εσώρουχο 表示“一件内衣”，复数是 τα εσώρουχα（内衣）。汉语用“一件、几件”来数，希腊语还会变词形。"
+      }
     },
     {
       "id": "dec07-skirt",
@@ -360,7 +375,7 @@
       "greek": "πέδιλο",
       "prompt": {
         "en": "Sandal",
-        "ru": "Сандалия",
+        "ru": "Сандалия / босоножка",
         "zh": "凉鞋"
       },
       "pronunciation": {
@@ -425,8 +440,8 @@
       "collection": "words-nouns",
       "greek": "καπέλο",
       "prompt": {
-        "en": "Hat (general term)",
-        "ru": "Головной убор / шляпа",
+        "en": "Hat (such as a sun hat)",
+        "ru": "Шляпа",
         "zh": "帽子（通称）"
       },
       "pronunciation": {
@@ -447,7 +462,7 @@
       "collection": "words-nouns",
       "greek": "σκούφος",
       "prompt": {
-        "en": "Beanie / knitted hat",
+        "en": "Beanie / knit cap",
         "ru": "Вязаная шапка",
         "zh": "针织帽"
       },
@@ -484,7 +499,12 @@
       "answerDisplay": "το σορτς",
       "labels": [
         "noun"
-      ]
+      ],
+      "explanation": {
+        "en": "In English, “shorts” is plural. In Greek, το σορτς is one pair and τα σορτς is more than one pair. The word σορτς keeps the same form.",
+        "ru": "По-русски «шорты» всегда во множественном числе. В греческом το σορτς — одни шорты, τα σορτς — несколько пар. Форма σορτς остаётся прежней.",
+        "zh": "一条短裤是 το σορτς，多条短裤是 τα σορτς。冠词变了，σορτς 本身保持原样。"
+      }
     },
     {
       "id": "dec07-outer-jacket",
@@ -572,7 +592,12 @@
       "answerDisplay": "το καλσόν",
       "labels": [
         "noun"
-      ]
+      ],
+      "explanation": {
+        "en": "One pair of tights is το καλσόν. For several pairs, use τα καλσόν. The article changes and καλσόν stays the same.",
+        "ru": "Το καλσόν — одни колготки, τα καλσόν — несколько пар. Число видно по артиклю, а καλσόν сохраняет ту же форму.",
+        "zh": "一条连裤袜是 το καλσόν，多条连裤袜是 τα καλσόν。冠词随数量变化，καλσόν 本身保持原样。"
+      }
     },
     {
       "id": "dec07-accessory",
@@ -647,7 +672,7 @@
       "prompt": {
         "en": "Veranda / terrace",
         "ru": "Веранда / терраса",
-        "zh": "露台／游廊"
+        "zh": "露台／有顶门廊"
       },
       "pronunciation": {
         "en": "ve-RAN-da",
@@ -704,7 +729,12 @@
       "answerDisplay": "η ματιά",
       "labels": [
         "noun"
-      ]
+      ],
+      "explanation": {
+        "en": "A useful expression is ρίχνω μια ματιά (I take a quick look). Ρίχνω means “I throw” and ματιά means “glance.”",
+        "ru": "Ρίχνω μια ματιά — «бросаю взгляд». По отдельности ρίχνω значит «бросаю», а ματιά — «взгляд».",
+        "zh": "Ρίχνω μια ματιά 是“扫一眼”。Ρίχνω 本义是“我扔”，ματιά 是“一瞥”，合起来就像“投去一瞥”。"
+      }
     },
     {
       "id": "dec07-new-year",
@@ -733,9 +763,9 @@
       "collection": "words-nouns",
       "greek": "διάβασμα",
       "prompt": {
-        "en": "Reading / studying",
-        "ru": "Чтение / занятия за книгами",
-        "zh": "阅读／读书学习"
+        "en": "Reading / studying (noun)",
+        "ru": "Чтение / подготовка к занятиям",
+        "zh": "阅读／看书学习"
       },
       "pronunciation": {
         "en": "DHYA-va-zma",
@@ -843,7 +873,7 @@
       "collection": "words-nouns",
       "greek": "δίσκος",
       "prompt": {
-        "en": "Record (music disc)",
+        "en": "Record (a disc for playing music)",
         "ru": "Грампластинка",
         "zh": "唱片"
       },
@@ -953,9 +983,9 @@
       "collection": "words-nouns",
       "greek": "τζάμι",
       "prompt": {
-        "en": "Pane of glass",
+        "en": "Window glass / pane of glass",
         "ru": "Оконное стекло",
-        "zh": "玻璃窗上的玻璃"
+        "zh": "窗玻璃"
       },
       "pronunciation": {
         "en": "DZA-mi",
@@ -1282,7 +1312,7 @@
       "prompt": {
         "en": "I get tired",
         "ru": "Устаю",
-        "zh": "我会累"
+        "zh": "我感到疲倦"
       },
       "pronunciation": {
         "en": "ku-RA-zo-me",
@@ -1399,7 +1429,12 @@
       ],
       "labels": [
         "verb"
-      ]
+      ],
+      "explanation": {
+        "ru": "Γίνομαι значит «становлюсь». Когда речь о событии, γίνεται может означать «происходит». Например, Τι γίνεται εδώ; — «Что здесь происходит?».",
+        "en": "Γίνομαι means “I become.” For an event, Τι γίνεται εδώ; means “What’s going on here?”",
+        "zh": "Γίνομαι 是“我变成／成为”。说事情时，Τι γίνεται εδώ; 是“这里发生什么事了？”。"
+      }
     },
     {
       "id": "dec07-fear",
@@ -1429,7 +1464,7 @@
       "prompt": {
         "en": "I am sorry / I feel sad",
         "ru": "Сожалею / мне грустно",
-        "zh": "我感到抱歉／难过"
+        "zh": "我感到难过／遗憾"
       },
       "pronunciation": {
         "en": "li-PA-me",
@@ -1448,9 +1483,9 @@
       "collection": "words-verbs",
       "greek": "παντρεύομαι",
       "prompt": {
-        "en": "I am getting married",
+        "en": "I’m getting married",
         "ru": "Женюсь / выхожу замуж",
-        "zh": "我要结婚／我结婚"
+        "zh": "我结婚"
       },
       "pronunciation": {
         "en": "pan-DRE-vo-me",
@@ -1491,7 +1526,7 @@
       "collection": "words-verbs",
       "greek": "συνδυάζω",
       "prompt": {
-        "en": "I combine / match",
+        "en": "I combine / put things together",
         "ru": "Сочетаю",
         "zh": "我组合／搭配"
       },
@@ -1579,7 +1614,7 @@
       "prompt": {
         "en": "Probably / most likely",
         "ru": "Скорее всего",
-        "zh": "大概／很可能"
+        "zh": "大概／多半"
       },
       "pronunciation": {
         "en": "MA-lon",
@@ -1599,7 +1634,7 @@
       "greek": "αλλού",
       "prompt": {
         "en": "Elsewhere",
-        "ru": "В другом месте / в другое место",
+        "ru": "Где-то ещё / куда-то ещё",
         "zh": "在别处／去别处"
       },
       "pronunciation": {
@@ -1704,7 +1739,7 @@
       ],
       "contextExample": {
         "en": "Θέλω να έρθω, δεν μπορώ ___. — I want to come. I can’t, though.",
-        "ru": "Θέλω να έρθω, δεν μπορώ ___. — Хочу прийти, однако не могу.",
+        "ru": "Θέλω να έρθω, δεν μπορώ ___. — Хочу прийти, но всё-таки не могу.",
         "zh": "Θέλω να έρθω, δεν μπορώ ___. — 我想来，不过来不了。"
       }
     },
@@ -1738,7 +1773,7 @@
       "collection": "words-adjectives",
       "greek": "ανοιχτός",
       "prompt": {
-        "en": "Light (shade) / open",
+        "en": "Light (in colour) / open",
         "ru": "Светлый (об оттенке) / открытый",
         "zh": "浅色的／打开的"
       },
@@ -1846,7 +1881,7 @@
       "collection": "words-adjectives",
       "greek": "αθλητικός",
       "prompt": {
-        "en": "Athletic / sports (adjective)",
+        "en": "Athletic / sports-related",
         "ru": "Спортивный",
         "zh": "运动的／爱运动的"
       },
@@ -1873,7 +1908,7 @@
       "prompt": {
         "en": "Arab / Arabic (adjective)",
         "ru": "Арабский (прилагательное)",
-        "zh": "阿拉伯的"
+        "zh": "阿拉伯的（形容词）"
       },
       "pronunciation": {
         "en": "a-ra-vi-KOS",
@@ -1896,7 +1931,7 @@
       "collection": "words-adjectives",
       "greek": "τουριστικός",
       "prompt": {
-        "en": "Tourist / tourism-related (adjective)",
+        "en": "Tourist / tourism-related (describing something)",
         "ru": "Туристический",
         "zh": "旅游的"
       },
@@ -2029,9 +2064,9 @@
       "collection": "phrases-everyday",
       "greek": "Και οι δύο.",
       "prompt": {
-        "en": "Both of them. (two people, masculine or mixed group)",
-        "ru": "Оба. (о двух людях, мужской род или смешанная пара)",
-        "zh": "他们俩。（两名男性或一男一女）"
+        "en": "Both of them. (two men or a mixed pair)",
+        "ru": "Оба. (о двух мужчинах или о мужчине и женщине)",
+        "zh": "他俩都。（两名男性或一男一女）"
       },
       "pronunciation": {
         "en": "ke i DHI-o",
@@ -2064,11 +2099,12 @@
       ],
       "explanation": {
         "en": "Μου πάει is about how it looks on me. Μου κάνει is about whether it fits.",
-        "ru": "Μου πάει значит «мне идёт»; μου κάνει — «мне по размеру».",
-        "zh": "Μου πάει 指穿着好看；μου κάνει 指尺码合身。"
+        "ru": "Μου πάει значит «мне идёт». Если подходит размер, говорят μου κάνει («мне по размеру»).",
+        "zh": "Μου πάει 是“这件衣服很衬我”，说的是穿起来好不好看。Μου κάνει 是“我穿着合身”，说的是尺码是否合适。"
       },
       "acceptedAnswers": [
-        "Μου ταιριάζει."
+        "Μου ταιριάζει.",
+        "Μου πηγαίνει."
       ]
     },
     {
@@ -2078,7 +2114,7 @@
       "prompt": {
         "en": "It looks really good on you. (clothes, informal singular)",
         "ru": "Тебе очень идёт. (об одежде)",
-        "zh": "这件衣服很衬你。（对一人，非敬语）"
+        "zh": "这件衣服很衬你。（对一人，非正式）"
       },
       "pronunciation": {
         "en": "su PA-i po-LI",
@@ -2089,7 +2125,8 @@
         "conversation"
       ],
       "acceptedAnswers": [
-        "Σου ταιριάζει πολύ."
+        "Σου ταιριάζει πολύ.",
+        "Σου πηγαίνει πολύ."
       ]
     },
     {
@@ -2097,8 +2134,8 @@
       "collection": "phrases-everyday",
       "greek": "Ρίχνω μια ματιά.",
       "prompt": {
-        "en": "I take a quick look. (literally, I cast a glance)",
-        "ru": "Бросаю беглый взгляд.",
+        "en": "I take a quick look. (use the expression with “glance”)",
+        "ru": "Бросаю взгляд.",
         "zh": "我扫一眼。（用“投去一瞥”的说法）"
       },
       "pronunciation": {
@@ -2119,7 +2156,7 @@
       "greek": "Το έχετε στο νούμερό μου;",
       "prompt": {
         "en": "Do you have it in my size? (polite)",
-        "ru": "У вас есть это моего размера?",
+        "ru": "У вас есть такая вещь моего размера?",
         "zh": "请问这款有我的尺码吗？"
       },
       "pronunciation": {
@@ -2129,6 +2166,9 @@
       },
       "themes": [
         "conversation"
+      ],
+      "acceptedAnswers": [
+        "Το έχετε στο μέγεθός μου;"
       ]
     },
     {
@@ -2138,7 +2178,7 @@
       "prompt": {
         "en": "The fitting room is at the back.",
         "ru": "Примерочная в глубине магазина.",
-        "zh": "试衣间在店里头。"
+        "zh": "试衣间在店里最里面。"
       },
       "pronunciation": {
         "en": "to dho-ki-ma-STI-ri-o I-ne sto VA-thos",
@@ -2155,8 +2195,8 @@
       "greek": "Έχεις δίκιο.",
       "prompt": {
         "en": "You’re right. (informal singular)",
-        "ru": "Ты прав. / Ты права.",
-        "zh": "你说得对。（对一人，非敬语）"
+        "ru": "Ты прав (права).",
+        "zh": "你说得对。（对一人，非正式）"
       },
       "pronunciation": {
         "en": "E-his DHI-ki-o",
@@ -2174,7 +2214,7 @@
       "prompt": {
         "en": "What’s going on here?",
         "ru": "Что здесь происходит?",
-        "zh": "这里发生什么事了？"
+        "zh": "这里是怎么回事？"
       },
       "pronunciation": {
         "en": "ti YI-ne-te e-DHO",
@@ -2216,7 +2256,7 @@
       "prompt": {
         "en": "Do you have a larger size? (polite)",
         "ru": "У вас есть размер побольше?",
-        "zh": "请问有大一号的吗？"
+        "zh": "请问有更大的尺码吗？"
       },
       "pronunciation": {
         "en": "E-he-te pyo me-GHA-lo NU-me-ro",
@@ -2227,7 +2267,8 @@
         "conversation"
       ],
       "acceptedAnswers": [
-        "Έχετε μεγαλύτερο νούμερο;"
+        "Έχετε μεγαλύτερο νούμερο;",
+        "Έχετε μεγαλύτερο μέγεθος;"
       ]
     },
     {
@@ -2237,7 +2278,7 @@
       "prompt": {
         "en": "My turn now.",
         "ru": "Теперь моя очередь.",
-        "zh": "现在 轮到我了。"
+        "zh": "现在轮到我了。"
       },
       "pronunciation": {
         "en": "i si-RA mu TO-ra",
@@ -2257,7 +2298,7 @@
       "collection": "phrases-everyday",
       "greek": "Σε λίγο είναι Πρωτοχρονιά.",
       "prompt": {
-        "en": "It’s New Year’s Day soon.",
+        "en": "It’ll be New Year’s Day soon.",
         "ru": "Скоро Новый год.",
         "zh": "快到元旦了。"
       },
@@ -2275,9 +2316,9 @@
       "collection": "grammar-questions",
       "greek": "Δεν υπάρχει καμία μπλε φούστα.",
       "prompt": {
-        "en": "There isn’t any blue skirt. (use the feminine form of “any”)",
+        "en": "There’s no blue skirt. (use the feminine form of “any”)",
         "ru": "Нет ни одной синей юбки.",
-        "zh": "一条蓝色半身裙也没有。（用阴性形式表示“任何一条”）"
+        "zh": "一条蓝色半身裙也没有。（用阴性形式表达“一条也没有”）"
       },
       "pronunciation": {
         "en": "dhen i-PAR-hi ka-MI-a ble FU-sta",
@@ -2288,9 +2329,9 @@
         "conversation"
       ],
       "explanation": {
-        "en": "Καμία agrees with feminine φούστα (skirt). With δεν it means “not any”; in a question it can mean “any.” Μπλε stays the same in all genders.",
-        "ru": "Καμία согласуется с φούστα («юбка»). В отрицании с δεν это «ни одна», а в вопросе — «какая-нибудь». Μπλε («синий») по родам не меняется.",
-        "zh": "Φούστα（半身裙）是阴性，所以用 καμία。它和 δεν 一起表示“一条也没有”，在疑问句里则可表示“有没有”。Μπλε（蓝色）不随名词的性变化。"
+        "en": "Καμία agrees with φούστα (skirt), which is feminine. The combination δεν … καμία expresses one negation: “not any.” In a question, καμία can mean “any.” Μπλε (blue) has the same form for every gender.",
+        "ru": "Καμία согласуется с φούστα («юбка»). В сочетании с δεν оно означает «ни одна», а в вопросе может означать «какая-нибудь». Цвет μπλε («синий») пишется одинаково при любом роде.",
+        "zh": "Φούστα（半身裙）是阴性，所以用 καμία。Καμία 和 δεν 搭配表示“一条也没有”；在疑问句里则可用来问“有没有”。Μπλε（蓝色）在各种性和数里都保持原样。"
       },
       "acceptedAnswers": [
         "Δεν υπάρχει καμιά μπλε φούστα."
@@ -2301,9 +2342,9 @@
       "collection": "grammar-questions",
       "greek": "Υπάρχει κανένα κατάστημα με παπούτσια εδώ κοντά;",
       "prompt": {
-        "en": "Is there any shoe shop nearby? (say “shop with shoes”)",
+        "en": "Is there a shoe shop nearby? (say “any shop with shoes”)",
         "ru": "Поблизости есть какой-нибудь обувной магазин? (буквально «магазин с обувью»)",
-        "zh": "这附近有鞋店吗？（直译用“卖鞋的商店”，并用表示“任何一家”的词）"
+        "zh": "这附近有鞋店吗？（把“鞋店”说成“卖鞋的商店”，并用相应的词问“有没有一家”）"
       },
       "pronunciation": {
         "en": "i-PAR-hi ka-NE-na ka-TA-sti-ma me pa-PU-tsya e-DHO kon-DA",
@@ -2314,9 +2355,9 @@
         "conversation"
       ],
       "explanation": {
-        "en": "Κανένα matches neuter κατάστημα (shop). In this question it means “any.”",
-        "ru": "Κανένα согласуется с κατάστημα («магазин», средний род). В вопросе это «какой-нибудь».",
-        "zh": "Kατάστημα（商店）是中性，所以这里用 κανένα 来问“有没有一家”。"
+        "en": "Κανένα means “any” here and agrees with κατάστημα (shop), which is neuter. In a negative statement, δεν … κανένα means “not any.”",
+        "ru": "Κανένα («какой-нибудь») согласуется с κατάστημα («магазин»). По-русски «магазин» мужского рода, а по-гречески κατάστημα среднего.",
+        "zh": "Κατάστημα（商店）是中性，所以这里用 κανένα 来问“有没有一家”。同一个词与 δεν 搭配时可表示“一家也没有”。"
       },
       "acceptedAnswers": [
         "Υπάρχει κανένα κατάστημα με παπούτσια κοντά εδώ;",
@@ -2330,7 +2371,7 @@
       "prompt": {
         "en": "I have white socks.",
         "ru": "У меня белые носки.",
-        "zh": "我有白色的袜子。"
+        "zh": "我有白袜子。"
       },
       "pronunciation": {
         "en": "E-ho A-spres KAL-tses",
@@ -2343,7 +2384,7 @@
       "explanation": {
         "en": "Κάλτσες (socks) is feminine plural, so use άσπρες (white). The singular is η άσπρη κάλτσα (the white sock).",
         "ru": "Греческое κάλτσες («носки») — женский род, хотя «носок» по-русски мужского рода. Во множественном числе нужно άσπρες («белые»).",
-        "zh": "Κάλτσες（袜子）是阴性复数，“白色的”也要用阴性复数 άσπρες。单数是 η άσπρη κάλτσα（这只白袜子）。"
+        "zh": "Κάλτσες（袜子）是阴性复数，所以要用阴性复数的 άσπρες（白色的）。说一只白袜子，用 η άσπρη κάλτσα。"
       },
       "acceptedAnswers": [
         "Έχω λευκές κάλτσες."
@@ -2356,7 +2397,7 @@
       "prompt": {
         "en": "Do these boots fit you? (size, informal)",
         "ru": "Тебе эти сапоги по размеру?",
-        "zh": "这双靴子你穿着合身吗？（对一人，非敬语）"
+        "zh": "这双靴子你穿着合脚吗？（对一人，非正式）"
       },
       "pronunciation": {
         "en": "su KA-nun af-TES i BO-tes",
@@ -2367,9 +2408,9 @@
         "conversation"
       ],
       "explanation": {
-        "en": "The boots are the subject, so use plural κάνουν. Σου tells us who is trying them on. With one boot, use κάνει.",
-        "ru": "Σου здесь значит «тебе». Подлежащее — μπότες («сапоги»), поэтому глагол во множественном числе: κάνουν. С одним сапогом было бы κάνει.",
-        "zh": "主语是 μπότες（靴子，复数），所以用 κάνουν；σου 表示“对你来说”。说一只靴子时用 κάνει。"
+        "en": "Αυτές οι μπότες (these boots) is the subject, so the verb is plural: κάνουν (they fit). With one boot, use κάνει (it fits). Σου tells you who the boots fit.",
+        "ru": "Σου значит «тебе». Подлежащее — μπότες («сапоги»), поэтому глагол стоит во множественном числе: κάνουν («подходят по размеру»). Об одном сапоге сказали бы κάνει («подходит по размеру»).",
+        "zh": "这些靴子（οι μπότες）是复数主语，所以“合脚”用 κάνουν。Σου 表示是你穿着合脚。只说一只靴子时则用 κάνει。"
       },
       "acceptedAnswers": [
         "Αυτές οι μπότες σου κάνουν;",
@@ -2395,9 +2436,9 @@
         "conversation"
       ],
       "explanation": {
-        "en": "Τα παπούτσια (the shoes) is the subject, so use plural πάνε. Της means “on her” here.",
-        "ru": "Της здесь значит «ей». Подлежащее — τα παπούτσια («туфли»), поэтому πάνε во множественном числе.",
-        "zh": "主语是 τα παπούτσια（这双鞋，复数），所以用 πάνε。Της 在这里指出鞋衬的是谁。"
+        "en": "Τα παπούτσια (the shoes) is the subject, so use the plural πάνε (they look good). Της tells you who they look good on.",
+        "ru": "Της значит «ей». Подлежащее τα παπούτσια («туфли») стоит во множественном числе, поэтому здесь πάνε («идут»).",
+        "zh": "Τα παπούτσια 表示“一双鞋”时，在希腊语里也是复数，所以用 πάνε。Της 表示鞋衬的是她。"
       },
       "acceptedAnswers": [
         "Τα παπούτσια της πάνε.",
@@ -2423,9 +2464,9 @@
         "conversation"
       ],
       "explanation": {
-        "en": "Μου marks the recipient (“to me”); το φόρεμα is the thing she gives. Compare Με βλέπει (She sees me), where με is the direct object.",
+        "en": "Μου marks the recipient (“to me”). Το φόρεμα (the dress) is what she gives. In Με βλέπει (She sees me), με instead marks the person directly affected by seeing.",
         "ru": "Μου здесь значит «мне»: оно указывает, кому дают платье. Сравните Με βλέπει («видит меня»), где με — прямое дополнение.",
-        "zh": "Μου 表示接受者“给我”，το φόρεμα（连衣裙）是给的东西。对比 Με βλέπει（她看见我），με 是“看见”的直接宾语。"
+        "zh": "Μου 表示衣服是给谁的（给我），το φόρεμα（连衣裙）是给的东西。对比 Με βλέπει（她看见我），με 表示被看见的人。"
       },
       "acceptedAnswers": [
         "Αυτή μου δίνει το φόρεμα."
@@ -2449,9 +2490,9 @@
         "conversation"
       ],
       "explanation": {
-        "en": "Με is the direct object of βλέπει (sees). Compare Μου δίνει το φόρεμα (She gives me the dress), where μου marks the recipient.",
+        "en": "Με is the direct object of βλέπει (sees): it means “me,” the person she sees. In Μου δίνει το φόρεμα (She gives me the dress), μου marks the recipient, meaning “to me.”",
         "ru": "Με здесь соответствует «меня»: видит кого? Сравните Μου δίνει το φόρεμα («даёт мне платье»), где μου отвечает на вопрос «кому?».",
-        "zh": "Με 是 βλέπει（看见）的直接宾语。对比 Μου δίνει το φόρεμα（她把连衣裙给我），μου 表示接受者“给我”。"
+        "zh": "Με 表示被 βλέπει（看见）的人，直接作宾语。在 Μου δίνει το φόρεμα（她把连衣裙给我）里，μου 则表示收到连衣裙的人。"
       },
       "acceptedAnswers": [
         "Αυτή με βλέπει."
