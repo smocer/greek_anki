@@ -763,7 +763,8 @@
       },
       "themes": [
         "home",
-        "time"
+        "time",
+        "verbGamma"
       ],
       "labels": [
         "verb"

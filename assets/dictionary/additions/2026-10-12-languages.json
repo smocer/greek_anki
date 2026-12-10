@@ -2947,7 +2947,8 @@
         "ru": "ВРЭ-хо-мэ"
       },
       "themes": [
-        "home"
+        "home",
+        "verbGamma"
       ],
       "labels": [
         "verb"

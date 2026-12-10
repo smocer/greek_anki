@@ -2080,7 +2080,8 @@
         "verb"
       ],
       "themes": [
-        "conversation"
+        "conversation",
+        "verbGamma"
       ]
     },
     {
@@ -2145,7 +2146,8 @@
         "verb"
       ],
       "themes": [
-        "conversation"
+        "conversation",
+        "verbGamma"
       ],
       "explanation": {
         "en": "Σκέφτομαι describes thinking or reflecting. Νομίζω expresses an opinion or supposition.",
