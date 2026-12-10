@@ -35,6 +35,7 @@ enum LearningTheme {
   verbB1(LocalizedText(en: 'B1', ru: 'B1', zh: 'B1')),
   verbB2(LocalizedText(en: 'B2', ru: 'B2', zh: 'B2')),
   verbAB(LocalizedText(en: 'AB', ru: 'AB', zh: 'AB')),
+  verbGamma(LocalizedText(en: 'Γ1 & Γ2', ru: 'Γ1 и Γ2', zh: 'Γ1 与 Γ2')),
   people(LocalizedText(en: 'People', ru: 'Люди', zh: '人物')),
   family(LocalizedText(en: 'Family', ru: 'Семья', zh: '家庭')),
   classroom(LocalizedText(en: 'Classroom', ru: 'Учёба', zh: '课堂')),

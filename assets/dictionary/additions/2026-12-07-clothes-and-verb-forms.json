@@ -1278,7 +1278,8 @@
         "zh": "KA-tho-me"
       },
       "themes": [
-        "conversation"
+        "conversation",
+        "verbGamma"
       ],
       "labels": [
         "verb"
@@ -1299,7 +1300,8 @@
         "zh": "thi-MA-me"
       },
       "themes": [
-        "conversation"
+        "conversation",
+        "verbGamma"
       ],
       "labels": [
         "verb"
@@ -1320,7 +1322,8 @@
         "zh": "ku-RA-zo-me"
       },
       "themes": [
-        "conversation"
+        "conversation",
+        "verbGamma"
       ],
       "labels": [
         "verb"
@@ -1341,7 +1344,8 @@
         "zh": "kse-ku-RA-zo-me"
       },
       "themes": [
-        "conversation"
+        "conversation",
+        "verbGamma"
       ],
       "labels": [
         "verb"
@@ -1362,7 +1366,8 @@
         "zh": "STE-ko-me"
       },
       "themes": [
-        "conversation"
+        "conversation",
+        "verbGamma"
       ],
       "labels": [
         "verb"
@@ -1383,7 +1388,8 @@
         "zh": "si-KO-no-me"
       },
       "themes": [
-        "conversation"
+        "conversation",
+        "verbGamma"
       ],
       "labels": [
         "verb"
@@ -1404,7 +1410,8 @@
         "zh": "VYA-zo-me"
       },
       "themes": [
-        "conversation"
+        "conversation",
+        "verbGamma"
       ],
       "labels": [
         "verb"
@@ -1425,7 +1432,8 @@
         "zh": "YI-no-me"
       },
       "themes": [
-        "conversation"
+        "conversation",
+        "verbGamma"
       ],
       "labels": [
         "verb"
@@ -1451,7 +1459,8 @@
         "zh": "fo-VA-me"
       },
       "themes": [
-        "conversation"
+        "conversation",
+        "verbGamma"
       ],
       "labels": [
         "verb"
@@ -1472,7 +1481,8 @@
         "zh": "li-PA-me"
       },
       "themes": [
-        "conversation"
+        "conversation",
+        "verbGamma"
       ],
       "labels": [
         "verb"
@@ -1493,7 +1503,8 @@
         "zh": "pan-DRE-vo-me"
       },
       "themes": [
-        "conversation"
+        "conversation",
+        "verbGamma"
       ],
       "labels": [
         "verb"

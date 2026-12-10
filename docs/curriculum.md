@@ -54,11 +54,10 @@ Ten groups organise practice by skill:
 - **Γ1 & Γ2 verb forms:** practise all six present-tense persons of έρχομαι (come) and φοβάμαι (be afraid). The second-person plural accepts έρχεστε / ερχόσαστε and φοβάστε / φοβόσαστε. See the [Deltos conjugation reference](https://deltos.gr/app/uploads/2025/09/pes_to_ellinika_b1_anakefalaiotika.pdf#page=10).
 - **Past & future:** a separate notebook-based set for κάνω, έχω, είμαι, πάω, λέω and θέλω, plus impersonal έπρεπε. These tense forms stay in grammar and do not enter the vocabulary verb collection.
 
-In Words → Verbs → Filters, the topic list also offers **A, B1, B2 and AB**.
+In Words → Verbs → Filters, the topic list also offers **A, B1, B2, AB and Γ1 & Γ2**.
 AB includes ακούω, λέω, πάω and τρώω, following the class terminology in
 [Deltos's verb reference](https://deltos.gr/app/uploads/2025/09/pes_to_ellinika_b1_anakefalaiotika.pdf).
-Cards with forms from two classes appear in both filters. Other verb types,
-including λέγομαι and κοιμάμαι, remain available under All themes.
+Cards with forms from two active classes appear in both filters. **Γ1 & Γ2** groups verbs like λέγομαι, έρχομαι, and κοιμάμαι by their present-tense patterns.
 - **Location and origin:** σε with articles, από, residence and addresses.
 - **Possession:** short phrases and complete sentences with μου / σου / του / της / μας / σας / τους. Distinguish the gender of the thing from the owner: Αυτή είναι η τσάντα του. Practise the additional accent in το τηλέφωνό του, το νούμερό της and η οικογένειά μου.
 - **Questions and negation:** asking for information and forming negative statements; ποιος (who does the action) versus ποιον (whom it affects), and πότε in a question versus όταν joining clauses.

@@ -62695,7 +62695,8 @@
           "verbA"
         ],
         "called-present.i-called": [
-          "conversation"
+          "conversation",
+          "verbGamma"
         ],
         "close-present.i": [
           "conversation",

@@ -2215,7 +2215,8 @@
         "verb"
       ],
       "themes": [
-        "conversation"
+        "conversation",
+        "verbGamma"
       ],
       "explanation": {
         "en": "Χρειάζομαι means I need, despite its -ομαι ending: χρειάζομαι βοήθεια, I need help. Greek -ομαι forms are not always passive; this one does not mean I am needed.",
@@ -2271,7 +2272,8 @@
         "verb"
       ],
       "themes": [
-        "places"
+        "places",
+        "verbGamma"
       ],
       "explanation": {
         "en": "Βρίσκομαι means I am located or find myself somewhere: βρίσκομαι στο σπίτι, I am at home. Compare βρίσκω (I find something). The -ομαι form changes who is being located.",
@@ -2297,7 +2299,8 @@
         "verb"
       ],
       "themes": [
-        "travel"
+        "travel",
+        "verbGamma"
       ],
       "explanation": {
         "en": "Έρχομαι means I come, towards the speaker or another reference point. Πάω means I go. Although έρχομαι ends in -ομαι, its everyday meaning is not passive.",
