@@ -185,11 +185,12 @@ class _HomeScreenState extends State<HomeScreen> with WidgetsBindingObserver {
             builder: (context, _) => ListView(
               padding: const EdgeInsets.fromLTRB(24, 16, 24, 24),
               children: [
-                Row(
+                Wrap(
+                  alignment: WrapAlignment.spaceBetween,
+                  crossAxisAlignment: WrapCrossAlignment.center,
+                  spacing: 12,
                   children: [
-                    const Expanded(
-                      child: Eyebrow('Greek Anki', color: Palette.ink),
-                    ),
+                    const Eyebrow('Greek Anki', color: Palette.ink),
                     TextButton.icon(
                       onPressed: _reference,
                       icon: const Icon(Icons.menu_book_outlined, size: 18),

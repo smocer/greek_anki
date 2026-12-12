@@ -35,9 +35,11 @@ class AdditionLegend extends StatelessWidget {
           children: [
             Icon(Icons.circle, size: 8, color: entry.$1),
             const SizedBox(width: 5),
-            Text(
-              entry.$2,
-              style: const TextStyle(fontSize: 11, color: Palette.muted),
+            Flexible(
+              child: Text(
+                entry.$2,
+                style: const TextStyle(fontSize: 11, color: Palette.muted),
+              ),
             ),
           ],
         ),

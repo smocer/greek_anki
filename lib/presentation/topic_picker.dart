@@ -78,11 +78,6 @@ class _TopicPickerState extends State<TopicPicker> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            Text(
-              context.localize(deck.title),
-              style: Theme.of(context).textTheme.headlineMedium,
-            ),
-            const SizedBox(height: 14),
             Expanded(
               child: VocabularyPreview(
                 cards: deck.cards,
@@ -91,6 +86,11 @@ class _TopicPickerState extends State<TopicPicker> {
                 header: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
+                    Text(
+                      context.localize(deck.title),
+                      style: Theme.of(context).textTheme.headlineMedium,
+                    ),
+                    const SizedBox(height: 14),
                     LabeledField(
                       label: context.strings.themeFilter,
                       child: DropdownButtonFormField<LearningTheme?>(

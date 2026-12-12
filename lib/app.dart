@@ -114,7 +114,7 @@ class _GreekAnkiAppState extends State<GreekAnkiApp> {
           );
         }
         return HomeScreen(
-          collections: learningCollections,
+          collections: practiceCollections,
           progress: _progress,
           sessionStore: _sessionStore,
           onLanguageChanged: _changeLanguage,
