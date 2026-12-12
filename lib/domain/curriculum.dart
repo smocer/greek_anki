@@ -17,6 +17,22 @@ enum LearningSection {
 
 enum LearningTheme {
   weather(LocalizedText(en: 'Weather', ru: 'Погода', zh: '天气')),
+  clothing(LocalizedText(en: 'Clothes', ru: 'Одежда', zh: '衣着')),
+  produceAndMeat(
+    LocalizedText(
+      en: 'Meat, vegetables & fruit',
+      ru: 'Мясо, овощи и фрукты',
+      zh: '肉类与蔬果',
+    ),
+  ),
+  hairColour(LocalizedText(en: 'Hair colours', ru: 'Цвета волос', zh: '发色')),
+  everydayExpressions(
+    LocalizedText(
+      en: 'Everyday expressions',
+      ru: 'Повседневные выражения',
+      zh: '日常表达',
+    ),
+  ),
   bakery(LocalizedText(en: 'At the bakery', ru: 'В пекарне', zh: '在面包店')),
   kiosk(
     LocalizedText(
